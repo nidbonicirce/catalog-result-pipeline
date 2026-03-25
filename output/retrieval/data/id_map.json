@@ -1,0 +1,4587 @@
+[
+  {
+    "faiss_row": 0,
+    "item_id": "olend-nico-large-nylon-shoulder-bag-in-chocolate-b-f488a7d378",
+    "embedding_id": "fa3147c312c37d686117b2fea2479e9ea47a41f4"
+  },
+  {
+    "faiss_row": 1,
+    "item_id": "abercrombie-fitch-3-pack-icon-logo-henley-collar-t-4b79c7b61c",
+    "embedding_id": "9070a23e7299c4a3f03b426c694d268a620f254e"
+  },
+  {
+    "faiss_row": 2,
+    "item_id": "47-brand-ny-yankees-clean-up-baseball-cap-in-realt-1-01bda82f0f",
+    "embedding_id": "4b42155367443267392449a915c8c5d3778c4bc1"
+  },
+  {
+    "faiss_row": 3,
+    "item_id": "adidas-originals-logo-cap-in-light-brown-view-2-77ea0ab7a5",
+    "embedding_id": "b00ff5c45e5d74fa57831a08edfdf936100d8064"
+  },
+  {
+    "faiss_row": 4,
+    "item_id": "jack-jones-eddie-loose-jeans-in-washed-black-vie-e62f4efa49",
+    "embedding_id": "c036b3acdc1b76bcbdb5f20b7684c2ea7ea1faf1"
+  },
+  {
+    "faiss_row": 5,
+    "item_id": "nike-training-everyday-cushioned-3-pack-crew-socks-1-29b028c5b0",
+    "embedding_id": "456a58ba307b2da98be3f1c6842519d1cf818c89"
+  },
+  {
+    "faiss_row": 6,
+    "item_id": "polo-ralph-lauren-sports-capsule-logo-baseball-cap-1-a3f410071b",
+    "embedding_id": "d26062f7685931f6df3861df12396e2e60087d3e"
+  },
+  {
+    "faiss_row": 7,
+    "item_id": "adidas-originals-boucle-firebird-track-top-in-brow-7c45cbcf37",
+    "embedding_id": "f06a0dcc019de995112419739bb15b638528e0f1"
+  },
+  {
+    "faiss_row": 8,
+    "item_id": "adidas-training-washed-dad-cap-in-faded-black-vi-1-e1a18ba64c",
+    "embedding_id": "30f699a9f5956f515b1c30ff3481474fdd58bd09"
+  },
+  {
+    "faiss_row": 9,
+    "item_id": "columbia-helvetia-half-snap-fleece-in-swirl-print-f54b5ed780",
+    "embedding_id": "7cda7cf0d68184f5934a1d49b7d5becebb68087d"
+  },
+  {
+    "faiss_row": 10,
+    "item_id": "adidas-running-adi365-shorts-with-3-sripes-in-dusk-1-b9c56b0c14",
+    "embedding_id": "03c9e42154c8b0bcbf0fff63436f9e64afc1ae90"
+  },
+  {
+    "faiss_row": 11,
+    "item_id": "topman-funnel-neck-check-track-jacket-in-brown-v-e397297f30",
+    "embedding_id": "088c4a05323b757a82a3c9e6ce790d2bcef609da"
+  },
+  {
+    "faiss_row": 12,
+    "item_id": "liquor-n-poker-boxy-check-shirt-in-blue-view-1-f08b2dfb9c",
+    "embedding_id": "931ff9e7c53f75418febd6b9fbeda314bcc95b41"
+  },
+  {
+    "faiss_row": 13,
+    "item_id": "polo-ralph-lauren-icon-logo-baseball-cap-in-branch-2ba8dc7cdc",
+    "embedding_id": "2ae6d24c6f321e1582324efa23b15ddb0aed2fb0"
+  },
+  {
+    "faiss_row": 14,
+    "item_id": "adidas-originals-firebird-oversized-track-top-in-r-9b0236c8c3",
+    "embedding_id": "9d01c3e9ffee1e106ee14643cb7344907943fa11"
+  },
+  {
+    "faiss_row": 15,
+    "item_id": "adidas-originals-classic-track-top-in-red-view-1-125dd4c027",
+    "embedding_id": "4e0c7026c49984c541837141d0130cb21ba1a108"
+  },
+  {
+    "faiss_row": 16,
+    "item_id": "asos-design-loose-jeans-in-dark-wash-blue-view-2-57ad100791",
+    "embedding_id": "6f0be12fbbd790cb70d81a314de65557a1925067"
+  },
+  {
+    "faiss_row": 17,
+    "item_id": "jack-jones-glenn-slim-tapered-jeans-in-black-vie-1-5e199d8210",
+    "embedding_id": "7efe9a4f688c376a2a8748df27e435e421f9dcbc"
+  },
+  {
+    "faiss_row": 18,
+    "item_id": "adidas-originals-firebird-track-top-in-maroon-and-8c0ee89142",
+    "embedding_id": "b9aa96f89dd775ca2f05f7aa26fdfa9f3370f138"
+  },
+  {
+    "faiss_row": 19,
+    "item_id": "topman-5-pack-classic-fit-t-shirt-in-black-white-n-da6cf561ec",
+    "embedding_id": "5b01e7003f66c179cfcdbf14abc5e10ab3f5c2b6"
+  },
+  {
+    "faiss_row": 20,
+    "item_id": "reclaimed-vintage-x-stranger-things-unisex-oversiz-3-6a02ebc816",
+    "embedding_id": "c47b626ad70ce5ee0e36fbf97a9b178291221a51"
+  },
+  {
+    "faiss_row": 21,
+    "item_id": "reclaimed-vintage-x-stranger-things-unisex-oversiz-2-2fc6859ef2",
+    "embedding_id": "4f016fca3dd588328bea9a1f30a1d046a0cb25ad"
+  },
+  {
+    "faiss_row": 22,
+    "item_id": "asos-design-tapered-chinos-in-black-view-2-c22a33c70a",
+    "embedding_id": "adda1deae59d5d8cf3e884c9ce3a7c8fee43f838"
+  },
+  {
+    "faiss_row": 23,
+    "item_id": "asos-design-flip-flops-with-grosgrain-strap-in-bla-a5d524379c",
+    "embedding_id": "8a224bb560c3a9a136a49a0b4095746de6eafbdb"
+  },
+  {
+    "faiss_row": 24,
+    "item_id": "4505-icon-5-inch-quick-dry-training-shorts-with-zi-5758061a12",
+    "embedding_id": "7552a6f93a479196e37dc63cf4fe8e6d8658dd2e"
+  },
+  {
+    "faiss_row": 25,
+    "item_id": "adidas-originals-adicolor-sprinter-shorts-in-red-18578d3c6d",
+    "embedding_id": "98d61a2781719903197fc1c9c5af9b7c5e259d7f"
+  },
+  {
+    "faiss_row": 26,
+    "item_id": "nike-training-form-dri-fit-7-inch-shorts-in-burgun-1-57696e879e",
+    "embedding_id": "0367c0d4c7ed3d073400e5c3105b250a55269b58"
+  },
+  {
+    "faiss_row": 27,
+    "item_id": "collusion-unisex-tailored-jort-in-pinstripe-view-8e4edd3661",
+    "embedding_id": "209deee8cf429b564c3af6973f6db31f2782bb9e"
+  },
+  {
+    "faiss_row": 28,
+    "item_id": "the-north-face-1966-flora-backprint-relaxed-t-shir-7be95bae08",
+    "embedding_id": "3c7f5f802d6f0bafc40c2d6f0fe0ca62e896dca9"
+  },
+  {
+    "faiss_row": 29,
+    "item_id": "adidas-originals-adicolor-sprinter-shorts-in-red-1-8e98933587",
+    "embedding_id": "5c04ab943fb8cfed251fa9e93cc0f41ed10fa0fd"
+  },
+  {
+    "faiss_row": 30,
+    "item_id": "puma-speedcat-og-trainers-in-black-view-2-c04bb7bd04",
+    "embedding_id": "b736696de849bee278fbe4bc503b5ad230c79ea1"
+  },
+  {
+    "faiss_row": 31,
+    "item_id": "asos-design-relaxed-knitted-polo-co-ord-in-green-t-1-d3e4f7c7a8",
+    "embedding_id": "cf31eee83e622df20b5bf52cfa8d8e333a59d1dc"
+  },
+  {
+    "faiss_row": 32,
+    "item_id": "arket-2-pack-rich-cotton-vests-in-white-view-1-b0898007cb",
+    "embedding_id": "c32f314f0f47bb8c9d4e031bd173c7edca6acc39"
+  },
+  {
+    "faiss_row": 33,
+    "item_id": "new-era-ny-yankees-9forty-cap-in-black-view-2-12b3d6e2ae",
+    "embedding_id": "e811187c9645e0d589a74b9b89df3e1f7c1676f7"
+  },
+  {
+    "faiss_row": 34,
+    "item_id": "reclaimed-vintage-x-stranger-things-unisex-oversiz-c208ed7305",
+    "embedding_id": "5937d3ec6cace7a90828d4bce7572f4b4fe322a9"
+  },
+  {
+    "faiss_row": 35,
+    "item_id": "new-era-ny-yankees-9forty-league-essential-cap-in-4fc266a77e",
+    "embedding_id": "096fdab8c4f4302601fa6afefd1490353178dcc3"
+  },
+  {
+    "faiss_row": 36,
+    "item_id": "new-era-ny-yankees-9forty-essential-cap-in-red-v-1-6e79d7868d",
+    "embedding_id": "ecf36e903b01842ede5467bce184444511235c4c"
+  },
+  {
+    "faiss_row": 37,
+    "item_id": "adidas-originals-firebird-track-top-in-maroon-and-affd9876a2",
+    "embedding_id": "62b7ac75ab8675f1e44fcd23f791f0da5a3a8d8a"
+  },
+  {
+    "faiss_row": 38,
+    "item_id": "adidas-originals-firebird-oversized-track-top-in-r-1-4df78c6c4c",
+    "embedding_id": "02b685e347ea1d837217d151c423cb00eff7dd41"
+  },
+  {
+    "faiss_row": 39,
+    "item_id": "asos-design-baseball-cap-in-washed-navy-view-2-898086058b",
+    "embedding_id": "32c615c94b3c111c764399bffca587af9f9b0d6c"
+  },
+  {
+    "faiss_row": 40,
+    "item_id": "liquor-n-poker-corduroy-contrast-collar-jacket-co-1-46d044df39",
+    "embedding_id": "af3033102fd3fc9898b0ca748bdf111dd793bfa2"
+  },
+  {
+    "faiss_row": 41,
+    "item_id": "jack-jones-linen-blend-stripe-shirt-in-light-brown-1-7a589c2c93",
+    "embedding_id": "aa0f553e10f98eb01d64fe68be24da7910a68407"
+  },
+  {
+    "faiss_row": 42,
+    "item_id": "collusion-unisex-zip-through-hoodie-in-lilac-vie-5ca22fde96",
+    "embedding_id": "489a22bb8d4ba82858ee93ab1fcc13d3e1ba56cc"
+  },
+  {
+    "faiss_row": 43,
+    "item_id": "asos-design-unisex-relaxed-hoodie-with-goodyear-pr-62a4ffc1dc",
+    "embedding_id": "d7461fc85636d94ebd6ddb5a2393c4b4233577df"
+  },
+  {
+    "faiss_row": 44,
+    "item_id": "nike-running-challenger-dri-fit-5-inch-shorts-in-n-1-65cc7f4c61",
+    "embedding_id": "0b908fc9986f92e38b299c408d1089200185ae6a"
+  },
+  {
+    "faiss_row": 45,
+    "item_id": "the-north-face-flower-scribble-backprint-t-shirt-i-1-6e0e894512",
+    "embedding_id": "e63166e1badd7245b8c926660d38d19874c7182d"
+  },
+  {
+    "faiss_row": 46,
+    "item_id": "jj-rebel-back-graphic-hoodie-in-grey-view-2-38a4cc570c",
+    "embedding_id": "6c9256b62295959ed44b00afe5cbdb56a18cefb1"
+  },
+  {
+    "faiss_row": 47,
+    "item_id": "liquor-n-poker-corduroy-contrast-collar-jacket-co-2de7bd2b00",
+    "embedding_id": "0c12cfc25bb75018878b7445a45d8af675f4189b"
+  },
+  {
+    "faiss_row": 48,
+    "item_id": "collusion-unisex-tailored-jort-in-pinstripe-view-1-947c39cccc",
+    "embedding_id": "4035fa9b5b400790a664b31a23ff5b238bbe3c41"
+  },
+  {
+    "faiss_row": 49,
+    "item_id": "adidas-originals-santiago-track-top-in-green-vie-fccdc82ee6",
+    "embedding_id": "5e34a765f0abd2c9217b03f5410ba1ce59aa4d3a"
+  },
+  {
+    "faiss_row": 50,
+    "item_id": "asos-design-premium-heavyweight-oversized-hoodie-i-4-2b81600403",
+    "embedding_id": "7757a10d5262edcdabc805a7d1af90aae16d45ee"
+  },
+  {
+    "faiss_row": 51,
+    "item_id": "reclaimed-vintage-x-stranger-things-unisex-oversiz-1-e0dfbf5109",
+    "embedding_id": "c7853a1142b996894970a863c00e897e1900f98f"
+  },
+  {
+    "faiss_row": 52,
+    "item_id": "alpha-industries-t-shirt-with-scorpion-back-print-bf17493fd1",
+    "embedding_id": "8c09a01793274e09defa11589fffe715f2dca8fc"
+  },
+  {
+    "faiss_row": 53,
+    "item_id": "collusion-washed-varsity-padded-bomber-jacket-with-18b9911321",
+    "embedding_id": "389d037c6c3ecc8f6fbdc24c2c492ce0c59fe8ce"
+  },
+  {
+    "faiss_row": 54,
+    "item_id": "asos-design-unisex-relaxed-hoodie-with-print-in-bl-1-ec35df9ddb",
+    "embedding_id": "2d1643ed6cb8286899750017c1faca01ac680efd"
+  },
+  {
+    "faiss_row": 55,
+    "item_id": "asos-design-smart-pleated-oversized-bermuda-shorts-3-51cf3ee42d",
+    "embedding_id": "79327ce155ec3fa1e53b313d2ec0bfddb4e4867a"
+  },
+  {
+    "faiss_row": 56,
+    "item_id": "adidas-training-adilette-aqua-slides-in-navy-vie-1-72a8fdf297",
+    "embedding_id": "cbc15ebd26af744c46b39b688779e741c3e4a255"
+  },
+  {
+    "faiss_row": 57,
+    "item_id": "asos-design-tapered-cargo-trousers-in-khaki-view-1-e9ad2078e1",
+    "embedding_id": "bf8d4423c2cf22e76ab7195182799fb31fa75721"
+  },
+  {
+    "faiss_row": 58,
+    "item_id": "ps-paul-smith-zebra-logo-sliders-in-black-view-2-87a89cb4c9",
+    "embedding_id": "52afb467edae9c1fd13843f6bf067688a6c7bbd1"
+  },
+  {
+    "faiss_row": 59,
+    "item_id": "jack-jones-ted-relaxed-straight-jean-in-dark-blue-1-692a8730ed",
+    "embedding_id": "9262608760a459002fdb2962c6a534a3826c21ed"
+  },
+  {
+    "faiss_row": 60,
+    "item_id": "4505-icon-7-inch-quick-dry-training-cargo-shorts-w-1-45246905fe",
+    "embedding_id": "5908e084e56b05ae657fd6f588304e21d8944ff3"
+  },
+  {
+    "faiss_row": 61,
+    "item_id": "berghaus-everyday-cargo-pant-in-black-view-1-d313c95906",
+    "embedding_id": "7ef08ca566f8e4165bef3dc77b4ef450c6397a17"
+  },
+  {
+    "faiss_row": 62,
+    "item_id": "asos-design-heavyweight-oversized-shorts-400gsm-in-1-3f1fb48675",
+    "embedding_id": "84e8f3b18c783ee0711eb9277099929814f7019c"
+  },
+  {
+    "faiss_row": 63,
+    "item_id": "the-north-face-1966-motion-backprint-relaxed-t-shi-8a76d8d258",
+    "embedding_id": "fd37a15e40f2a5084acc07753eef3b88094cb2c0"
+  },
+  {
+    "faiss_row": 64,
+    "item_id": "adidas-originals-teamgeist-borg-track-top-in-brown-8c51249153",
+    "embedding_id": "a2399a79e8094e3390d2d260d44a148da241a628"
+  },
+  {
+    "faiss_row": 65,
+    "item_id": "jack-jones-alex-baggy-workwear-pants-with-logo-pat-1-775292ff4d",
+    "embedding_id": "af469d6576dceb1695409538b9a0b527fca3115f"
+  },
+  {
+    "faiss_row": 66,
+    "item_id": "adidas-originals-firebird-track-top-in-brown-vie-b06ac9746b",
+    "embedding_id": "464552298703c959454cb725226f9b4f652f30fd"
+  },
+  {
+    "faiss_row": 67,
+    "item_id": "jack-jones-boston-coffee-shop-backprint-t-shirt-in-e79076fcf7",
+    "embedding_id": "cd08e96d53622673f96ff270b2622552f8d04c36"
+  },
+  {
+    "faiss_row": 68,
+    "item_id": "asos-design-boxy-oversized-shirt-in-beige-herringb-fcf7fa7cf1",
+    "embedding_id": "c72a29b77cb6af28e28eb975ffaba84795c3bfaa"
+  },
+  {
+    "faiss_row": 69,
+    "item_id": "only-sons-linen-mix-tie-waist-shorts-in-beige-vi-50af330826",
+    "embedding_id": "f7e94c53d645ef3901011ef180951dd420068acd"
+  },
+  {
+    "faiss_row": 70,
+    "item_id": "adidas-originals-3-stripe-t-shirt-in-black-gold-an-1-0f02a73cdb",
+    "embedding_id": "e719e6130c77a35b471f7a7f543be2164192419e"
+  },
+  {
+    "faiss_row": 71,
+    "item_id": "berghaus-everyday-cargo-pant-in-black-view-2-c0668ef1ec",
+    "embedding_id": "bf63fafd8d9bc17256f7dda25a64d3cd820eab5a"
+  },
+  {
+    "faiss_row": 72,
+    "item_id": "new-era-ny-yankees-9forty-cap-in-black-view-2-1-53494b3246",
+    "embedding_id": "ef3db17371b3fcb5d412540bd69c8a830a7e3db7"
+  },
+  {
+    "faiss_row": 73,
+    "item_id": "lacoste-stripe-knitted-short-sleeve-polo-jumper-in-1-ddfbbd4492",
+    "embedding_id": "45934d75bd5be83ac312d2eeda25ea27210dcab8"
+  },
+  {
+    "faiss_row": 74,
+    "item_id": "asos-collective-co-ord-ac-b-254-tapered-barrel-fit-256145ad64",
+    "embedding_id": "0edf868ca83a3692a88189e1d4edde79e062ad9d"
+  },
+  {
+    "faiss_row": 75,
+    "item_id": "columbia-helvetia-half-snap-fleece-in-swirl-print-1-1e6575c692",
+    "embedding_id": "6638a6b1268cc594c8a8b5aa77082667b3efb690"
+  },
+  {
+    "faiss_row": 76,
+    "item_id": "the-north-face-mountain-sketch-backprint-t-shirt-i-85aff608b3",
+    "embedding_id": "86732e26d74d43c68bed0781a523d5fd5cbb3598"
+  },
+  {
+    "faiss_row": 77,
+    "item_id": "asos-design-smart-pleated-oversized-tapered-trouse-c1d8f9c553",
+    "embedding_id": "f1de55894f39d03dbfdaec042d1c526d43014b37"
+  },
+  {
+    "faiss_row": 78,
+    "item_id": "4505-10-inch-loose-fit-quick-dry-training-shorts-w-1-e1bb807b8f",
+    "embedding_id": "de3a0b550e14b973d28edf54d95968785b4edf07"
+  },
+  {
+    "faiss_row": 79,
+    "item_id": "asos-design-classic-flip-flops-in-black-view-1-08190ffeee",
+    "embedding_id": "759154a74c69cce72f3e3eeb82f2720e2342d9b0"
+  },
+  {
+    "faiss_row": 80,
+    "item_id": "faded-store-skull-beanie-in-camo-print-1ed1f9ace5",
+    "embedding_id": "79ebcea111b8ef2f067a3b0dd815c44e3f4c0939"
+  },
+  {
+    "faiss_row": 81,
+    "item_id": "adidas-originals-3-stripe-coach-jacket-in-stone-838c9d8a0e",
+    "embedding_id": "e4a2c02b9910662a742f01f03f75e4fb85f1d327"
+  },
+  {
+    "faiss_row": 82,
+    "item_id": "asos-design-boxy-oversized-t-shirt-with-henley-nec-1-3542253110",
+    "embedding_id": "ae8456e9304667d6f42069c9e639c0a6e709c477"
+  },
+  {
+    "faiss_row": 83,
+    "item_id": "jack-jones-hooded-puffer-jacket-in-sand-view-1-386d10fb75",
+    "embedding_id": "035f4e2a447b574f074c49788ada6ff05ba94ade"
+  },
+  {
+    "faiss_row": 84,
+    "item_id": "asos-design-skinny-chino-short-in-short-length-in-1-059d8ec2d8",
+    "embedding_id": "605b3c04a06e715cf64a09a8587b45c60b847d99"
+  },
+  {
+    "faiss_row": 85,
+    "item_id": "asos-design-rib-texture-boxy-suit-jacket-in-olive-1-5e1f71d931",
+    "embedding_id": "4794117016f91a825ecdd4c0d306d1621d65d919"
+  },
+  {
+    "faiss_row": 86,
+    "item_id": "asos-design-smart-slim-trousers-in-ecru-view-2-9406581fee",
+    "embedding_id": "1bef2999abdfd43c34d9f93894c9805518b44cf1"
+  },
+  {
+    "faiss_row": 87,
+    "item_id": "nike-training-everyday-lightweight-3-pack-ankle-so-b886be25c8",
+    "embedding_id": "15a8d817487b01e45f47f688cb88a9712d1bdb29"
+  },
+  {
+    "faiss_row": 88,
+    "item_id": "polo-ralph-lauren-icon-logo-custom-slim-fit-pique-1-1764529278",
+    "embedding_id": "bbbaae80c61e0d04161b6f494c74125fd914e4cf"
+  },
+  {
+    "faiss_row": 89,
+    "item_id": "liquor-n-poker-relaxed-zip-up-denim-jacket-co-ord-1-680d292711",
+    "embedding_id": "01eadda4a24dfc962d30364ef34c56040b5d3285"
+  },
+  {
+    "faiss_row": 90,
+    "item_id": "asos-design-heavyweight-tapered-jogger-in-scuba-st-2-9241763f52",
+    "embedding_id": "e8464b554cbf9318f7a8a16656360a52b076096f"
+  },
+  {
+    "faiss_row": 91,
+    "item_id": "asos-design-boxy-oversized-t-shirt-with-paraiso-gr-1-d481fb676a",
+    "embedding_id": "c72b04103924f3e87ce3abd5336b0c60d0ee6ed2"
+  },
+  {
+    "faiss_row": 92,
+    "item_id": "asos-design-relaxed-half-zip-sweatshirt-with-cut-s-1-34a91b42e3",
+    "embedding_id": "62dcd922c3d3aba2787b9fb4186690a7a44d7845"
+  },
+  {
+    "faiss_row": 93,
+    "item_id": "asos-design-baseball-cap-in-black-view-1-3a228e9288",
+    "embedding_id": "3f83f21b42754db277684d73a32165398a3feee2"
+  },
+  {
+    "faiss_row": 94,
+    "item_id": "reclaimed-vintage-unisex-heavyweight-wide-leg-jogg-df826e9360",
+    "embedding_id": "e5bd7c59b0ae0e5de237710975e34d2006006bcb"
+  },
+  {
+    "faiss_row": 95,
+    "item_id": "jj-rebel-back-graphic-hoodie-in-grey-view-1-675c0e838b",
+    "embedding_id": "c536d72182ac595c46c67ca07c08727e3e0cb69d"
+  },
+  {
+    "faiss_row": 96,
+    "item_id": "nike-windrunner-track-jacket-in-black-and-grey-v-dd3daf4e50",
+    "embedding_id": "dcab213e445865de38e7b1fe9bc6f8cd2f414ea7"
+  },
+  {
+    "faiss_row": 97,
+    "item_id": "new-era-ny-yankees-9forty-colourblock-cap-with-con-1-357514e28a",
+    "embedding_id": "b91aa38b7a85cc4c8b87138532701df0513ab0f9"
+  },
+  {
+    "faiss_row": 98,
+    "item_id": "polo-ralph-lauren-bear-graphic-sleep-trouser-in-bl-1-4f53c00346",
+    "embedding_id": "27b39943d8ab97f0881400921017411580e82097"
+  },
+  {
+    "faiss_row": 99,
+    "item_id": "47-brand-ny-yankees-clean-up-baseball-cap-in-realt-faabd899bb",
+    "embedding_id": "4f4a2e3b4da5ec7febd3cc5659cb042b65f34fc5"
+  },
+  {
+    "faiss_row": 100,
+    "item_id": "jack-jones-oversized-t-shirt-with-palm-print-in-be-546d7aa7cd",
+    "embedding_id": "a1dc3ff3bba356d48825fdfefc7ca47781a650ac"
+  },
+  {
+    "faiss_row": 101,
+    "item_id": "asos-design-woven-oversized-check-scarf-in-orange-56ad04544f",
+    "embedding_id": "64fabb2f70e537e7f3307a4de862c4aa505b1738"
+  },
+  {
+    "faiss_row": 102,
+    "item_id": "weekday-simon-zip-through-hoodie-in-grey-melange-i-0277ff0061",
+    "embedding_id": "463061a6504c67c0ad48cf40e4540f35e4eb1305"
+  },
+  {
+    "faiss_row": 103,
+    "item_id": "asos-design-slider-sandals-in-black-view-1-cc4b82e26d",
+    "embedding_id": "060e8c766ad3ff35fbf5d3a3cf775720c1231a8d"
+  },
+  {
+    "faiss_row": 104,
+    "item_id": "asos-design-smart-slim-trousers-in-navy-view-1-b963203df1",
+    "embedding_id": "599f6fc78d8bbcf7281cdad2069c7b4038cae354"
+  },
+  {
+    "faiss_row": 105,
+    "item_id": "asos-design-loose-straight-trousers-on-ecru-with-b-1-91026cb9c8",
+    "embedding_id": "4ad2bb33d69bb2a29958a2a5effff2e7bf60e068"
+  },
+  {
+    "faiss_row": 106,
+    "item_id": "liquor-n-poker-baggy-corduroy-jeans-co-ord-in-blue-1-3510ef7a3f",
+    "embedding_id": "bfc75d828e4f4a3f44cb41cd00d129f3c13f4026"
+  },
+  {
+    "faiss_row": 107,
+    "item_id": "allsaints-ayedee-analogue-graphic-print-t-shirt-wi-fbd4538977",
+    "embedding_id": "65b58bd174714f8da8f33eca7cbb93fe4c623091"
+  },
+  {
+    "faiss_row": 108,
+    "item_id": "tommy-jeans-outdoor-graphic-chest-logo-t-shirt-in-df88b41560",
+    "embedding_id": "17fd313f54dea98820edec7823c2007e3511236a"
+  },
+  {
+    "faiss_row": 109,
+    "item_id": "nike-training-everyday-lightweight-3-pack-ankle-so-1-eebfc10206",
+    "embedding_id": "90027a490f2a3d59a6b6e45cbc3da5cd6b717f31"
+  },
+  {
+    "faiss_row": 110,
+    "item_id": "jack-jones-pique-polo-in-grey-view-1-34f44a1d97",
+    "embedding_id": "9f59fd25ced356924af4f76768edf76f4b1f5ff1"
+  },
+  {
+    "faiss_row": 111,
+    "item_id": "the-north-face-base-camp-iii-sliders-in-black-vi-d6fede549f",
+    "embedding_id": "11a3965a48e87691dd2f78a50d199403f2201876"
+  },
+  {
+    "faiss_row": 112,
+    "item_id": "collusion-unisex-zip-through-hoodie-in-lilac-vie-1-d9af7483c1",
+    "embedding_id": "4b8685b763f1009a941ac3d4cc971788d466d24d"
+  },
+  {
+    "faiss_row": 113,
+    "item_id": "asos-design-heavyweight-oversized-polo-co-ord-with-1-03463963db",
+    "embedding_id": "5408f237401cde754aebbbdf1ed7de7783ee5b71"
+  },
+  {
+    "faiss_row": 114,
+    "item_id": "asos-design-premium-heavyweight-extreme-oversized-3-3d9f7126ad",
+    "embedding_id": "873bf9a845118fa53138fb045d9883ca01bac6f1"
+  },
+  {
+    "faiss_row": 115,
+    "item_id": "adpt-padded-puffer-jacket-in-dark-grey-view-1-d12880400e",
+    "embedding_id": "8876e4649ba7895f87c777947ffd42f8db37c5b3"
+  },
+  {
+    "faiss_row": 116,
+    "item_id": "adpt-oversized-stripe-long-sleeve-t-shirt-in-grey-dbeb4dff0b",
+    "embedding_id": "6871002d2b0968ed6d05c680783ba11aee7a4d41"
+  },
+  {
+    "faiss_row": 117,
+    "item_id": "jack-jones-3-pack-tennis-sock-with-palm-blossom-wa-bc10dc8172",
+    "embedding_id": "d71bccee41a7edf3a8bdf4b79097b87079915ac0"
+  },
+  {
+    "faiss_row": 118,
+    "item_id": "alpha-industries-t-shirt-with-return-to-base-back-7965e1a58f",
+    "embedding_id": "4085a122514791a82ed500259c86460ce85c0604"
+  },
+  {
+    "faiss_row": 119,
+    "item_id": "asos-design-co-ord-denim-jacket-in-blue-overdye-d1e132ab76",
+    "embedding_id": "3d3520d7bd406fb1760bb76e0aeb1f4a948eea57"
+  },
+  {
+    "faiss_row": 120,
+    "item_id": "asos-design-smart-relaxed-tapered-trousers-in-grey-1-7b68914dd2",
+    "embedding_id": "8a675ea2262d04fa8f04449aac3119c61cf5e157"
+  },
+  {
+    "faiss_row": 121,
+    "item_id": "asos-design-premium-heavyweight-oversized-jogger-i-1-3ed6fe10da",
+    "embedding_id": "9b6d2b8d2200465096274af3428c86d07a474f83"
+  },
+  {
+    "faiss_row": 122,
+    "item_id": "asos-design-slider-sandals-in-stone-view-1-01b8282c62",
+    "embedding_id": "7fbb0afeecd62e436cc7725227b6f5cc32f4ad6d"
+  },
+  {
+    "faiss_row": 123,
+    "item_id": "asos-design-premium-heavyweight-oversized-sweatshi-2-b0524ccda3",
+    "embedding_id": "67c22f5b3d0efa98f48971b3d79a28e099613645"
+  },
+  {
+    "faiss_row": 124,
+    "item_id": "jack-jones-pique-polo-in-grey-view-2-44b6c777ad",
+    "embedding_id": "b69c8f8908153e142a315a1d6f8f2b5f0810e90a"
+  },
+  {
+    "faiss_row": 125,
+    "item_id": "liquor-n-poker-relaxed-zip-up-denim-jacket-co-ord-66311df85e",
+    "embedding_id": "25b9e26e0a83f3999a0f397422e17e630d71d466"
+  },
+  {
+    "faiss_row": 126,
+    "item_id": "adidas-originals-teamgeist-borg-track-top-in-brown-74c786cd98",
+    "embedding_id": "6c22dd2867be56212baa1b421e4588e0e6a8c5f8"
+  },
+  {
+    "faiss_row": 127,
+    "item_id": "the-north-face-sun-backprint-oversized-t-shirt-in-a52ae3fb95",
+    "embedding_id": "6ae2a85a6f8a643fba909eb23ee8989dc81fd508"
+  },
+  {
+    "faiss_row": 128,
+    "item_id": "asos-design-smart-straight-leg-trousers-in-white-70d441a63f",
+    "embedding_id": "9e9c0acf6a7e381289bc5ee352901b382d1437ca"
+  },
+  {
+    "faiss_row": 129,
+    "item_id": "adidas-running-adi365-shorts-with-3-sripes-in-dusk-dc01fadbeb",
+    "embedding_id": "02df9a3f35baa5433164988005b00550377bf18a"
+  },
+  {
+    "faiss_row": 130,
+    "item_id": "asos-collective-loose-fit-super-heavyweight-jogger-1-51a0a9ecb9",
+    "embedding_id": "5be7b768ead00a66a018e3093e3d326b34a8dd04"
+  },
+  {
+    "faiss_row": 131,
+    "item_id": "only-sons-cargo-short-in-black-view-2-0882a4cd27",
+    "embedding_id": "8e454d0dfb6d7f6aea6931ab6c692945e927492d"
+  },
+  {
+    "faiss_row": 132,
+    "item_id": "asos-design-premium-heavyweight-oversized-hoodie-i-b506ea4854",
+    "embedding_id": "e7d4f72e1b3b47682a6dc36529fbee0ad4ced478"
+  },
+  {
+    "faiss_row": 133,
+    "item_id": "asos-design-boxy-oversized-t-shirt-with-paraiso-gr-a3422c3444",
+    "embedding_id": "746ff79bd82d0eb6634268f0bfca1b4e848d77ce"
+  },
+  {
+    "faiss_row": 134,
+    "item_id": "adidas-originals-joggers-in-grey-with-front-graphi-bc9e373d28",
+    "embedding_id": "106235301a0a2997b00977a177f39c3857ab14c0"
+  },
+  {
+    "faiss_row": 135,
+    "item_id": "jack-jones-harrington-jacket-in-black-view-1-47e8c50192",
+    "embedding_id": "ce7001dcf737de505cb6a5318d6308f6d67a4b5a"
+  },
+  {
+    "faiss_row": 136,
+    "item_id": "asos-design-skinny-jeans-in-dark-wash-blue-with-ti-cc3d6b1efd",
+    "embedding_id": "e6a173af6f36b5e53519b3f24ae364adf4e55ebe"
+  },
+  {
+    "faiss_row": 137,
+    "item_id": "asos-design-smart-pleated-oversized-bermuda-shorts-2-ea387bacbf",
+    "embedding_id": "0cf7dc3a31b6e88db74ad5c37a9aee9592719115"
+  },
+  {
+    "faiss_row": 138,
+    "item_id": "asos-design-slider-in-light-grey-view-1-035e891c1d",
+    "embedding_id": "a3858f1aaca7843b12827d79c9f7b2854dfded4d"
+  },
+  {
+    "faiss_row": 139,
+    "item_id": "asos-design-smart-pleated-oversized-bermuda-shorts-1-3e87562089",
+    "embedding_id": "b27b4ecfddb293b9d47ed53e40f8a94f037d711b"
+  },
+  {
+    "faiss_row": 140,
+    "item_id": "adidas-originals-boucle-firebird-track-pants-in-bl-1-d57d972e47",
+    "embedding_id": "e410ce4b91c2fd1afa463991e0bb732f1026c04f"
+  },
+  {
+    "faiss_row": 141,
+    "item_id": "topman-rigid-baggy-jean-in-green-view-1-f702050203",
+    "embedding_id": "c19f761c5e51835a1e5fd564371102566d912e56"
+  },
+  {
+    "faiss_row": 142,
+    "item_id": "seqwl-mamun-thong-flip-flops-in-olive-view-2-2985b52bb0",
+    "embedding_id": "e974e5e8b9a79ca383a3ed1bfd02981822743b8d"
+  },
+  {
+    "faiss_row": 143,
+    "item_id": "reclaimed-vintage-unisex-heavyweight-wide-leg-jogg-1-8a33368634",
+    "embedding_id": "dd82645e579530b7bb696e500808178b4ab3ff71"
+  },
+  {
+    "faiss_row": 144,
+    "item_id": "alpha-industries-bomber-jacket-with-logo-in-light-66ae1ea313",
+    "embedding_id": "50c7fec983f20ddcac2ee22e76d30e334ecb986d"
+  },
+  {
+    "faiss_row": 145,
+    "item_id": "carhartt-wip-snake-camo-print-shirt-in-dark-khaki-1d0b97e905",
+    "embedding_id": "8cc83fe06dd9fbd51e515fe4fbb49f5683a3cd29"
+  },
+  {
+    "faiss_row": 146,
+    "item_id": "adidas-originals-teamgeist-borg-track-top-in-grey-875b877f0e",
+    "embedding_id": "b6db72bca1f77fc8aba3520ce0880341a2a661dd"
+  },
+  {
+    "faiss_row": 147,
+    "item_id": "adidas-football-arsenal-zne-anthem-jacket-in-navy-1-5fac06d7d3",
+    "embedding_id": "91db9c175a28d6ab1d36fb7b2019241d577ba46c"
+  },
+  {
+    "faiss_row": 148,
+    "item_id": "nike-running-challenger-dri-fit-5-inch-shorts-in-l-1-2bb40ce259",
+    "embedding_id": "02853126cab010fb3740e7f1753d6fe0bfb6a57b"
+  },
+  {
+    "faiss_row": 149,
+    "item_id": "asos-design-unisex-relaxed-hoodie-with-goodyear-pr-1-2939574672",
+    "embedding_id": "eac7f231c0f852a8fc1a8e99569ad28cbf0cde3a"
+  },
+  {
+    "faiss_row": 150,
+    "item_id": "polo-ralph-lauren-lounge-trousers-with-all-over-lo-1-18f562f5f3",
+    "embedding_id": "4a333b0e93bdfb507cdae92e4be910b16342fb63"
+  },
+  {
+    "faiss_row": 151,
+    "item_id": "asos-design-loose-jeans-in-washed-grey-view-1-a7c6a9691c",
+    "embedding_id": "0bbf9747f0c192c406b039d0ffc7a24cbc7e80f4"
+  },
+  {
+    "faiss_row": 152,
+    "item_id": "nike-bubble-back-print-zip-up-hoodie-in-grey-vie-6371da7a78",
+    "embedding_id": "c5764b3fc1c63c6f2236d831e28584c1499383a9"
+  },
+  {
+    "faiss_row": 153,
+    "item_id": "jj-rebel-5-pack-trainer-socks-in-white-view-1-eb695ae277",
+    "embedding_id": "9b769afa2105df30fcfef7ba99e4cf69d35d30a8"
+  },
+  {
+    "faiss_row": 154,
+    "item_id": "river-island-ribbed-muscle-fit-shirt-in-black-vi-2f1465f6b9",
+    "embedding_id": "337466cf023c296f903a719f21f4c052c9db3b2e"
+  },
+  {
+    "faiss_row": 155,
+    "item_id": "asos-design-tapered-jogger-in-navy-view-2-807ca0a0f3",
+    "embedding_id": "f009bfdd56ca25a97e4f24862536a705e96bc1fa"
+  },
+  {
+    "faiss_row": 156,
+    "item_id": "asos-design-co-ord-heavyweight-extreme-oversized-b-dccf258953",
+    "embedding_id": "bee55c95cee0c4cec96772590826b3c08e34d8cf"
+  },
+  {
+    "faiss_row": 157,
+    "item_id": "asos-design-premium-heavyweight-oversized-hoodie-i-2-38403c6f68",
+    "embedding_id": "a97621e10e4929dc5b7cfb22e97b52f0e946a061"
+  },
+  {
+    "faiss_row": 158,
+    "item_id": "jj-rebel-oversized-t-shirt-in-dark-grey-view-2-e3470991b2",
+    "embedding_id": "1e06287c05dff35216d655fe8d060a38941a1e7a"
+  },
+  {
+    "faiss_row": 159,
+    "item_id": "adidas-originals-spacer-hoodie-in-black-view-1-117c00ba67",
+    "embedding_id": "f17d42e4fd9051ab0bbab073a544c43e3070da17"
+  },
+  {
+    "faiss_row": 160,
+    "item_id": "asos-design-oversized-drop-shoulder-jersey-bomber-3700a66c4f",
+    "embedding_id": "71c597245e2318d05d8a96708be378bacc24294b"
+  },
+  {
+    "faiss_row": 161,
+    "item_id": "nike-running-stride-dri-fit-t-shirt-in-dark-grey-ddf307672c",
+    "embedding_id": "28527de2045d35997184c52b5d09bfa87842e197"
+  },
+  {
+    "faiss_row": 162,
+    "item_id": "asos-design-relaxed-knitted-notch-neck-polo-in-bla-649c38eb79",
+    "embedding_id": "a369411aeecd42642a95b1bb24f88fe7db6dfd0f"
+  },
+  {
+    "faiss_row": 163,
+    "item_id": "asos-design-coach-jacket-with-contrast-borg-collar-de7a2022ac",
+    "embedding_id": "328afc2b28d5ad1dffb1192907592b28ad654d4e"
+  },
+  {
+    "faiss_row": 164,
+    "item_id": "asos-design-rib-texture-boxy-suit-jacket-in-olive-ffeb69d4f4",
+    "embedding_id": "51142a98561b20363e21080868e67de21208a741"
+  },
+  {
+    "faiss_row": 165,
+    "item_id": "the-north-face-1966-flora-backprint-relaxed-t-shir-2-cafc6acdf0",
+    "embedding_id": "43519a2b37b2bc857f28003755a519d4b2cd7bc9"
+  },
+  {
+    "faiss_row": 166,
+    "item_id": "asos-collective-ac-b253-classic-straight-fit-jean-1-66dbf73529",
+    "embedding_id": "e9fbbf7b585a9930bfaaaf67fab888350dca5d8f"
+  },
+  {
+    "faiss_row": 167,
+    "item_id": "the-north-face-base-camp-iii-sliders-in-black-vi-1-47537899c4",
+    "embedding_id": "44bf3699e2be3dc2c3de643163e6dc4ea343054f"
+  },
+  {
+    "faiss_row": 168,
+    "item_id": "carhartt-wip-radiate-t-shirt-in-green-tie-dye-vi-1-19e7f0e022",
+    "embedding_id": "07dfb2df54a9210ea7c31270cdb5f6d1275f4180"
+  },
+  {
+    "faiss_row": 169,
+    "item_id": "4505-active-base-layer-quick-dry-running-half-tigh-5ce150df7c",
+    "embedding_id": "2f7d4971783dc48570cbdb9f4d3f7310cf3b5209"
+  },
+  {
+    "faiss_row": 170,
+    "item_id": "the-north-face-1966-backprint-relaxed-t-shirt-in-b-1-39891b83a0",
+    "embedding_id": "cebe5ff4ceb339d1696594d507b02b5a4b2ccabc"
+  },
+  {
+    "faiss_row": 171,
+    "item_id": "the-north-face-class-v-pathfinder-logo-shorts-in-n-b5dfb6181e",
+    "embedding_id": "8a3f2c17d766573846029ec08b57d7d4aea5e651"
+  },
+  {
+    "faiss_row": 172,
+    "item_id": "adidas-originals-adilette-sliders-in-white-view-1-631464df28",
+    "embedding_id": "dc53b95774f037d70d96bb6d2638a818d750ae20"
+  },
+  {
+    "faiss_row": 173,
+    "item_id": "new-look-baggy-fit-jeans-in-mid-blue-view-1-d305b692da",
+    "embedding_id": "371b0aa7969e46d2a9acf32863ae4108e74e2668"
+  },
+  {
+    "faiss_row": 174,
+    "item_id": "asos-design-leather-strap-sandals-in-black-view-1-dbe047208e",
+    "embedding_id": "e9ff30b1880493b27fe5cad679d11cd118009d96"
+  },
+  {
+    "faiss_row": 175,
+    "item_id": "weekday-standard-fit-vest-tank-top-in-black-view-2bb88b4682",
+    "embedding_id": "0e9e93e1ee47c1c9b88061381e0c06dd9c963fee"
+  },
+  {
+    "faiss_row": 176,
+    "item_id": "jack-jones-glenn-slim-jeans-in-washed-black-view-b84152e644",
+    "embedding_id": "083ef8e7774bcf101cb760ec44c0a775f49ae204"
+  },
+  {
+    "faiss_row": 177,
+    "item_id": "asos-collective-nylon-co-ord-in-brown-view-2-f8b701ca07",
+    "embedding_id": "e66b5b4d15586c316b9cecad5956f4f81caefe55"
+  },
+  {
+    "faiss_row": 178,
+    "item_id": "asos-design-box-link-chain-bracelet-in-silver-cff59d49df",
+    "embedding_id": "ba11e16501360dad7f87894bcbd5c62432f5e6c8"
+  },
+  {
+    "faiss_row": 179,
+    "item_id": "asos-design-relaxed-knitted-polo-co-ord-in-green-t-2c0a81e821",
+    "embedding_id": "b6192a539453c01a6dbe558964b5c5ddfced72b6"
+  },
+  {
+    "faiss_row": 180,
+    "item_id": "jack-jones-alex-baggy-workwear-pants-with-logo-pat-b3734a6440",
+    "embedding_id": "0bb20747ec7a5d3b55ef54d451cfcd3ffd884fd1"
+  },
+  {
+    "faiss_row": 181,
+    "item_id": "asos-design-smart-loose-leg-heavyweight-trousers-i-1-1bad049da4",
+    "embedding_id": "4c1b56308bdb29f129587bd42c3f7becc602fd40"
+  },
+  {
+    "faiss_row": 182,
+    "item_id": "asos-design-smart-pleated-wide-leg-trousers-in-whi-1-c84cbf5f7d",
+    "embedding_id": "b4007b6e803e23419b8cabd87fec1079b756cd09"
+  },
+  {
+    "faiss_row": 183,
+    "item_id": "asos-design-straight-leg-jeans-in-light-wash-blue-1-10852c41a3",
+    "embedding_id": "a5532011a8ad3499f16c3d4e9532f83abb52079a"
+  },
+  {
+    "faiss_row": 184,
+    "item_id": "nike-training-dri-fit-flex-7-inch-shorts-in-khaki-b351795c50",
+    "embedding_id": "e927b2a8d2523c15f2a245a3644c7de416976c5e"
+  },
+  {
+    "faiss_row": 185,
+    "item_id": "barbour-cresswell-slides-in-uniform-green-view-2-8091aa609b",
+    "embedding_id": "e1a7028c89074d6edf0792b311fdf55e97d22e52"
+  },
+  {
+    "faiss_row": 186,
+    "item_id": "tommy-jeans-flag-sliders-in-black-view-2-f371443924",
+    "embedding_id": "93235c723a5a9b57316debe37398bf97bade6f1f"
+  },
+  {
+    "faiss_row": 187,
+    "item_id": "polo-ralph-lauren-icon-logo-slim-lounge-shorts-in-1-9ec666c01b",
+    "embedding_id": "515330f9786b8d35090bfbce8094fd67e247cc12"
+  },
+  {
+    "faiss_row": 188,
+    "item_id": "asos-design-classic-flip-flops-in-black-view-2-4abfc7b0e6",
+    "embedding_id": "89aea77c8fed34db5b347b2005faebac058c505f"
+  },
+  {
+    "faiss_row": 189,
+    "item_id": "topman-essential-knitted-zip-polo-in-stone-view-6c55b6b6ba",
+    "embedding_id": "5d12dcf079ad50a13ce219cdfdf107d875e05492"
+  },
+  {
+    "faiss_row": 190,
+    "item_id": "polo-ralph-lauren-lounge-trousers-with-all-over-lo-b7d29badc9",
+    "embedding_id": "4df7e5a589ff48fc19000862b03546d9c51c092a"
+  },
+  {
+    "faiss_row": 191,
+    "item_id": "asos-design-knitted-shorts-co-ord-in-green-twist-c7601f14e6",
+    "embedding_id": "fbf6eaeeb2c95ea3ba4bf12dbd58f3dd2a55c2ec"
+  },
+  {
+    "faiss_row": 192,
+    "item_id": "new-look-baggy-fit-jeans-in-mid-blue-view-2-04995dbcb0",
+    "embedding_id": "801e2648f2cd28aa4b33f392130ccaafd93c11e7"
+  },
+  {
+    "faiss_row": 193,
+    "item_id": "nike-club-fleece-jacket-in-dark-green-view-1-d1faad5ca9",
+    "embedding_id": "3eb7d10d211c8559095973166f8475ce346bb947"
+  },
+  {
+    "faiss_row": 194,
+    "item_id": "jj-rebel-oversized-t-shirt-in-dark-grey-view-1-2369e29ac5",
+    "embedding_id": "317a8366b5e14c6772c5167759ee70e05928746a"
+  },
+  {
+    "faiss_row": 195,
+    "item_id": "asos-design-unisex-relaxed-hoodie-with-print-in-bl-4685c11033",
+    "embedding_id": "c03d52689e539217a26dd009078d08030afbdb2d"
+  },
+  {
+    "faiss_row": 196,
+    "item_id": "asos-design-baseball-cap-in-black-view-2-15509d8249",
+    "embedding_id": "76c2426f1ad7aa5cb8016494937a480d6181a150"
+  },
+  {
+    "faiss_row": 197,
+    "item_id": "asos-design-smart-skinny-fit-trousers-in-black-v-44a5b9af5f",
+    "embedding_id": "39b4ebca3324f1feb62eb8d5bed274835a88a619"
+  },
+  {
+    "faiss_row": 198,
+    "item_id": "collusion-grey-marl-cuffed-jogger-view-2-37d1c76f2c",
+    "embedding_id": "293c9f66fc996319f06ec3d105e0acfac90569d0"
+  },
+  {
+    "faiss_row": 199,
+    "item_id": "4505-muscle-fit-training-tank-with-quick-dry-in-bl-1-77415a1f3c",
+    "embedding_id": "6705aee570954eecf07a89ad5f0e6b49a513a8ba"
+  },
+  {
+    "faiss_row": 200,
+    "item_id": "jack-jones-short-sleeve-linen-blend-shirt-in-black-762c0030fc",
+    "embedding_id": "75c57c4872b245a16e6efc09804644c73055c527"
+  },
+  {
+    "faiss_row": 201,
+    "item_id": "jack-jones-alex-baggy-denim-shorts-in-mid-blue-v-de6b6c86cf",
+    "embedding_id": "ae2e3f899c9f433fe37532312c1ae7ba66211578"
+  },
+  {
+    "faiss_row": 202,
+    "item_id": "asos-design-skinny-cargo-trousers-in-navy-view-1-fad2043ac8",
+    "embedding_id": "f8699ac1ff7845d29c2190f3d016e29c009185a2"
+  },
+  {
+    "faiss_row": 203,
+    "item_id": "topman-circular-design-rigid-baggy-jean-in-washed-1-9e0f2ff54f",
+    "embedding_id": "cd174287689d5e2c586af9ef49fa7506bb91abf2"
+  },
+  {
+    "faiss_row": 204,
+    "item_id": "nike-beanie-in-black-08b5d740d2",
+    "embedding_id": "f6ca9d342b947bd7643d5a8ae5512d23acc68ea8"
+  },
+  {
+    "faiss_row": 205,
+    "item_id": "weekday-simon-zip-through-hoodie-in-grey-melange-i-1-3931a33beb",
+    "embedding_id": "845b52bee12abce9307b4a22255926ceccfce006"
+  },
+  {
+    "faiss_row": 206,
+    "item_id": "adidas-football-tiro-26-shorts-in-black-view-2-d635273f02",
+    "embedding_id": "6e33145fb2bd910bb870edd6c3e36157b1a8fdc0"
+  },
+  {
+    "faiss_row": 207,
+    "item_id": "asos-design-smart-cotton-rich-regular-chino-shorts-52e56d3462",
+    "embedding_id": "0a1e5ab54ab6a8863298b3a10aa2136070e55761"
+  },
+  {
+    "faiss_row": 208,
+    "item_id": "asos-design-co-ord-loose-straight-jeans-in-grey-an-2a7d61e110",
+    "embedding_id": "8949853efe7b750772e0a23740cb3d03f16a157c"
+  },
+  {
+    "faiss_row": 209,
+    "item_id": "4505-icon-5-inch-quick-dry-training-shorts-with-zi-1-15c2fceebe",
+    "embedding_id": "b3d15cbc5e2729203df18c290273213b2f65bc99"
+  },
+  {
+    "faiss_row": 210,
+    "item_id": "asos-design-regular-fit-t-shirt-in-burgundy-textur-ae9d0b4566",
+    "embedding_id": "8d4d3432216c9b98af7b65bd17babab49feb4a7b"
+  },
+  {
+    "faiss_row": 211,
+    "item_id": "asos-collective-ac-b-252-carrot-fit-co-ord-cotton-3e0896fb69",
+    "embedding_id": "436dd886c41511052676f901f24ca71854ec3162"
+  },
+  {
+    "faiss_row": 212,
+    "item_id": "asos-design-relaxed-knitted-notch-neck-polo-in-bla-efc53162a5",
+    "embedding_id": "6a359d316f70bf6a70dd6626319f78e517298076"
+  },
+  {
+    "faiss_row": 213,
+    "item_id": "barbour-sports-polo-in-light-blue-view-1-6e9dfe713b",
+    "embedding_id": "69af385dba720de2e321433c71c4146e5e64037f"
+  },
+  {
+    "faiss_row": 214,
+    "item_id": "nike-running-challenger-dri-fit-7-inch-shorts-in-n-630ec6c8d0",
+    "embedding_id": "b0ad76b97d0640b4440fb7beb0e1270a327d6763"
+  },
+  {
+    "faiss_row": 215,
+    "item_id": "asos-design-slim-tuxedo-trousers-with-satin-detail-1-72be0c4be5",
+    "embedding_id": "1095f6ef13ead924ebe7f67def02b6e45ce325d5"
+  },
+  {
+    "faiss_row": 216,
+    "item_id": "asos-design-oversized-tapered-chinos-in-khaki-vi-22ca477786",
+    "embedding_id": "4876200e0909a4af54fd51b2316c15ef4ecba685"
+  },
+  {
+    "faiss_row": 217,
+    "item_id": "adidas-originals-firebird-track-top-roses-in-off-w-1-5884c3698b",
+    "embedding_id": "14b4ba2e4a38ff6893d31164634be4ca0da6ea8a"
+  },
+  {
+    "faiss_row": 218,
+    "item_id": "adidas-originals-3-stripe-t-shirt-in-black-gold-an-e7956a8742",
+    "embedding_id": "e23f61805df0d1cad64d84a9461598a700e15f4b"
+  },
+  {
+    "faiss_row": 219,
+    "item_id": "collusion-charcoal-grey-cuffed-jogger-view-2-b6209311c5",
+    "embedding_id": "2a2f9cadf163934d51d8b5bb501c17cf28c42a24"
+  },
+  {
+    "faiss_row": 220,
+    "item_id": "jack-jone-alex-baggy-denim-shorts-in-light-blue-79c6a67af2",
+    "embedding_id": "b1fdcd3975c58386e6272e46e77d766a021641da"
+  },
+  {
+    "faiss_row": 221,
+    "item_id": "asos-design-premium-heavyweight-wide-leg-joggers-i-bc90fdfe25",
+    "embedding_id": "25b0badb4030a66d108d3471c91080da3b3cc79f"
+  },
+  {
+    "faiss_row": 222,
+    "item_id": "mango-classic-tailored-trouser-in-black-view-1-f0c9598539",
+    "embedding_id": "62bb0f2b24f23fc6a0ea995c05e1d5e460d5dd67"
+  },
+  {
+    "faiss_row": 223,
+    "item_id": "the-north-face-m-base-camp-slide-iii-in-logo-mania-95f13d8769",
+    "embedding_id": "b321c6e931b184d51db2b0d7d483b3374338a4e9"
+  },
+  {
+    "faiss_row": 224,
+    "item_id": "asos-design-smart-pleated-bermuda-shorts-in-brown-0abebc12df",
+    "embedding_id": "2cd45711786b6cf44ae3521dcb0ded1a7d0b959f"
+  },
+  {
+    "faiss_row": 225,
+    "item_id": "adidas-originals-the-first-track-top-in-white-and-185cd5dd93",
+    "embedding_id": "a9e46e3cfb610ded29285915ccef54209f5a3ded"
+  },
+  {
+    "faiss_row": 226,
+    "item_id": "asos-design-smart-slim-trousers-in-navy-view-2-5682dc3ad3",
+    "embedding_id": "f33ee610ce0effe0aedb4bf6d27c4693df575791"
+  },
+  {
+    "faiss_row": 227,
+    "item_id": "topman-classic-fit-t-shirt-in-white-view-1-33af6cc86d",
+    "embedding_id": "18a4364e929db9bad56985cb756dea267c4528d0"
+  },
+  {
+    "faiss_row": 228,
+    "item_id": "barbour-telfield-tartan-logo-bucket-hat-in-beige-7464eb2f0d",
+    "embedding_id": "eacaffc972d32d71aff2c67e74d99ebab9e98fc6"
+  },
+  {
+    "faiss_row": 229,
+    "item_id": "threadbare-chino-shorts-in-navy-view-1-ae108142a6",
+    "embedding_id": "6227ab42f9b3946a3b0f6220df56473fab4ef688"
+  },
+  {
+    "faiss_row": 230,
+    "item_id": "asos-design-slim-fit-jersey-shorter-jersey-short-w-1-8064e89cb3",
+    "embedding_id": "95d7477b1aa7bb54cea2571bb5b0f6188b8c6b34"
+  },
+  {
+    "faiss_row": 231,
+    "item_id": "adidas-originals-joggers-in-grey-with-front-graphi-1-cb7995986c",
+    "embedding_id": "d3de6e956eda317022e67a82df611e09516c560b"
+  },
+  {
+    "faiss_row": 232,
+    "item_id": "nike-running-miler-jacket-in-light-grey-view-1-b67cc86b90",
+    "embedding_id": "e418f5af8f71c3d148ff2bec6b2af1e712a7701a"
+  },
+  {
+    "faiss_row": 233,
+    "item_id": "the-north-face-nuptse-down-puffer-parka-jacket-in-1-527ccf3e04",
+    "embedding_id": "31cd903feb0a5b68ca53c131e71ff6c82be7651c"
+  },
+  {
+    "faiss_row": 234,
+    "item_id": "asos-design-tapered-cargo-trousers-in-khaki-view-3dad02c9e8",
+    "embedding_id": "5127f023c18085810d283a42ac4430fef2cfe9de"
+  },
+  {
+    "faiss_row": 235,
+    "item_id": "asos-design-oversized-crosshatch-textured-jersey-s-1-7180babb20",
+    "embedding_id": "0c88f338182dcbc553313325fcf349d7f1c761f0"
+  },
+  {
+    "faiss_row": 236,
+    "item_id": "asos-design-smart-relaxed-tapered-trousers-in-grey-10838d0a47",
+    "embedding_id": "a6731d97d5699f4f56e611b32f440c6462b4b6fb"
+  },
+  {
+    "faiss_row": 237,
+    "item_id": "jj-rebel-oversized-t-shirt-in-black-view-2-38643f4b70",
+    "embedding_id": "d427afd66a63cc62791b15fa239e6edb6823be02"
+  },
+  {
+    "faiss_row": 238,
+    "item_id": "asos-design-heavyweight-tapered-jogger-in-scuba-st-3-79e4020fa4",
+    "embedding_id": "62765252ecca5354746e470c2b8f0f82c4ad2bf6"
+  },
+  {
+    "faiss_row": 239,
+    "item_id": "nike-training-dri-fit-t-shirt-in-black-view-1-1c0218b586",
+    "embedding_id": "cb6e4d82cb680c6aa75f2b459ee3e1c3f3860ac1"
+  },
+  {
+    "faiss_row": 240,
+    "item_id": "weekday-simon-zip-through-hoodie-in-black-in-scuba-1-eec2d9b8a5",
+    "embedding_id": "53a8e7e7a3f07cec5dac1ed4ed612329054413b0"
+  },
+  {
+    "faiss_row": 241,
+    "item_id": "asos-design-essentials-muscle-fit-polo-in-brown-1-b21f34365e",
+    "embedding_id": "5e35f307dce8fe82be90d06238dcba23600db631"
+  },
+  {
+    "faiss_row": 242,
+    "item_id": "asos-design-smart-cotton-rich-regular-chino-shorts-3-4f9aedd00b",
+    "embedding_id": "361ab219c49c5c12b81c23cc7e52178e825cec6e"
+  },
+  {
+    "faiss_row": 243,
+    "item_id": "asos-design-boxy-oversized-t-shirt-with-text-graph-7bbc7eef6b",
+    "embedding_id": "4565482aa4687f56be54ff678cd34e8c83284111"
+  },
+  {
+    "faiss_row": 244,
+    "item_id": "asos-design-relaxed-tapered-suit-trousers-in-dark-1-4f9a08d2f6",
+    "embedding_id": "dda855371ccdfb6b8144815582f9a0c27ba1e1f3"
+  },
+  {
+    "faiss_row": 245,
+    "item_id": "nike-windrunner-track-jacket-in-black-and-grey-v-1-9f0490e392",
+    "embedding_id": "e8d469aa3922528b37282b45fe86ad7400ff72b5"
+  },
+  {
+    "faiss_row": 246,
+    "item_id": "jack-jones-square-frame-sunglasses-in-black-view-31f9d4892e",
+    "embedding_id": "8225cfc22c6c221094589f11a2eb43897737073e"
+  },
+  {
+    "faiss_row": 247,
+    "item_id": "asos-design-loose-straight-trousers-on-ecru-with-b-0be60c30d4",
+    "embedding_id": "394ece287e4e64751ff311cc7d91aea8c1ffeb9c"
+  },
+  {
+    "faiss_row": 248,
+    "item_id": "alpha-industries-utility-gilet-in-stone-view-1-7590bcf9d5",
+    "embedding_id": "2891c724ac871e676750309c2b3a0cec67a30236"
+  },
+  {
+    "faiss_row": 249,
+    "item_id": "jj-rebel-oversized-t-shirt-in-white-view-2-bf388c02c0",
+    "embedding_id": "cbb8d607408fa6948ce576297881c86dd0299ccd"
+  },
+  {
+    "faiss_row": 250,
+    "item_id": "asos-design-essentials-relaxed-sweatshirt-in-black-fda70dd22d",
+    "embedding_id": "12be827b3d5e1f6dafeeb92003f2adfc32fde878"
+  },
+  {
+    "faiss_row": 251,
+    "item_id": "asos-design-skinny-cargo-trousers-in-navy-view-2-4755057bf4",
+    "embedding_id": "7f9a1023bf564852038832e87ad153008f9667cf"
+  },
+  {
+    "faiss_row": 252,
+    "item_id": "the-north-face-flower-scribble-backprint-t-shirt-i-e75c85ee49",
+    "embedding_id": "3d5bd05870f1a0f516e6e394b55132cf3a180d75"
+  },
+  {
+    "faiss_row": 253,
+    "item_id": "4505-7-woven-training-shorts-with-elastic-waist-ba-75e4aced3d",
+    "embedding_id": "fc9c6193266207fd338fe14af5c750740b0a5f7d"
+  },
+  {
+    "faiss_row": 254,
+    "item_id": "asos-design-tapered-chinos-in-grey-view-2-e057cfcffb",
+    "embedding_id": "c5e2c86d23ae8595a9fa3263321ea6a0df84fe42"
+  },
+  {
+    "faiss_row": 255,
+    "item_id": "river-island-ribbed-muscle-fit-shirt-in-black-vi-1-d45067d527",
+    "embedding_id": "cb5018e10afd5fbb17eeb21beb873e2b4a884eba"
+  },
+  {
+    "faiss_row": 256,
+    "item_id": "new-look-boxy-striped-shirt-in-light-blue-stripe-1-845d998674",
+    "embedding_id": "8d21ce21a96c8a6f031cf06f102ad0865205152f"
+  },
+  {
+    "faiss_row": 257,
+    "item_id": "jack-jones-glenn-slim-jeans-in-light-blue-view-2-8cae4fc124",
+    "embedding_id": "6f3df80c79c3abeb5c530fc9c728f9f4b3848991"
+  },
+  {
+    "faiss_row": 258,
+    "item_id": "asos-design-muscle-fit-t-shirt-with-henley-neck-in-10dc8278aa",
+    "embedding_id": "a264295e2b7f57394001418184ec96b37470e570"
+  },
+  {
+    "faiss_row": 259,
+    "item_id": "adidas-football-tiro-25-shorts-in-black-and-white-1-0e70ddab3b",
+    "embedding_id": "510db0645cd088531f0241619805a0a9a0947067"
+  },
+  {
+    "faiss_row": 260,
+    "item_id": "adidas-originals-teamgeist-borg-track-top-in-grey-ceb9b3f2f3",
+    "embedding_id": "5ad96ba436e26435941bb67fa8b9bc0a3e1b6be5"
+  },
+  {
+    "faiss_row": 261,
+    "item_id": "asos-collective-super-heavyweight-oversized-t-shir-dae646f050",
+    "embedding_id": "dacac898f62082338c3a9c5859a69e2eb703dcaf"
+  },
+  {
+    "faiss_row": 262,
+    "item_id": "weekday-simon-zip-through-hoodie-in-black-in-scuba-190969fb49",
+    "embedding_id": "2f052f5afef9249f86e0c2fc31760c5aa3c99c41"
+  },
+  {
+    "faiss_row": 263,
+    "item_id": "asos-design-co-ord-heavyweight-extreme-oversized-b-d1741f48fd",
+    "embedding_id": "d91ab13ea8e5993399ae581a4e58aaf15eb5445e"
+  },
+  {
+    "faiss_row": 264,
+    "item_id": "only-sons-printed-hoodie-in-dark-green-view-1-7934f28ffb",
+    "embedding_id": "eb8076e28a3cdaadba399e6e1a30f82c5eef6ef0"
+  },
+  {
+    "faiss_row": 265,
+    "item_id": "topman-heavyweight-straight-leg-jogger-in-black-c059433e86",
+    "embedding_id": "759267ec286dd75a7ba66ebc99ea2d557eb5f3d9"
+  },
+  {
+    "faiss_row": 266,
+    "item_id": "the-north-face-logo-twist-relaxed-t-shirt-in-black-6930311312",
+    "embedding_id": "3240477705936357df9f0f9d33f48287a1d7dd6c"
+  },
+  {
+    "faiss_row": 267,
+    "item_id": "carhartt-wip-denim-dungarees-in-black-view-2-987d7a1deb",
+    "embedding_id": "abfc82ddf8b65c59ef2de8c387d61b0b2b7b0c1c"
+  },
+  {
+    "faiss_row": 268,
+    "item_id": "lacoste-serve-00-sliders-in-black-view-2-d8dfc35587",
+    "embedding_id": "e0974ec232dd03f9ff5511e545af75737937e88d"
+  },
+  {
+    "faiss_row": 269,
+    "item_id": "arket-2-pack-rich-cotton-vests-in-white-view-2-f21ad0ec65",
+    "embedding_id": "454a2d52892ed68c4f9ef4222cea18f534fda36e"
+  },
+  {
+    "faiss_row": 270,
+    "item_id": "asos-design-co-ord-denim-jacket-in-blue-overdye-1-fccdfcbd05",
+    "embedding_id": "2f38e3c06afa782d3e25b2e98d40cf7a8525afda"
+  },
+  {
+    "faiss_row": 271,
+    "item_id": "carhartt-wip-university-script-t-shirt-in-white-1-b9656686eb",
+    "embedding_id": "9cd6ed15979c8e547bcebd63adf7e54465297794"
+  },
+  {
+    "faiss_row": 272,
+    "item_id": "asos-design-smart-slim-trousers-in-ecru-view-1-01f7e5ff90",
+    "embedding_id": "1221ce2a8bc66cd354376bbedc0097c531a5609b"
+  },
+  {
+    "faiss_row": 273,
+    "item_id": "asos-design-essentials-straight-leg-joggers-in-gre-1-774dc7ca74",
+    "embedding_id": "9c309d5a40e7e86a46016d21928a46281904e400"
+  },
+  {
+    "faiss_row": 274,
+    "item_id": "asos-design-smart-slim-shorts-in-stone-view-2-4f8fef7a01",
+    "embedding_id": "e8bb062d49a783b0948c50fe43ebeb1e72569a9e"
+  },
+  {
+    "faiss_row": 275,
+    "item_id": "dickies-13-inch-loose-jean-shorts-in-khaki-tinted-1-8da849f75f",
+    "embedding_id": "9f4593822abbbcb85578585624ff38e449335e0f"
+  },
+  {
+    "faiss_row": 276,
+    "item_id": "jack-jones-harrington-jacket-in-black-view-2-57d1afcfd0",
+    "embedding_id": "c48acc72b2e3cf1d6914803bb8bdeddbad140fc6"
+  },
+  {
+    "faiss_row": 277,
+    "item_id": "jack-jones-short-sleeve-linen-blend-shirt-in-black-1-0dd6946e0d",
+    "embedding_id": "044bd04ba2476608c94ffbbcc846b92b3031dbbb"
+  },
+  {
+    "faiss_row": 278,
+    "item_id": "tommy-jeans-classic-linear-back-print-t-shirt-in-b-cfb9867d51",
+    "embedding_id": "13c7d28b4ef459c740d6262c87c36af92ae9ae00"
+  },
+  {
+    "faiss_row": 279,
+    "item_id": "jack-jones-boston-coffee-shop-backprint-t-shirt-in-1-5415d7b1dd",
+    "embedding_id": "a50bd8308704a2cf6346a14d7bc93a58712e7307"
+  },
+  {
+    "faiss_row": 280,
+    "item_id": "asos-design-smart-loose-leg-heavyweight-trousers-i-c27092a524",
+    "embedding_id": "14ad0dd5b0a5c81450f091d078866514f3747622"
+  },
+  {
+    "faiss_row": 281,
+    "item_id": "asos-design-smart-wide-leg-trousers-in-stone-vie-a4ff0e3d8b",
+    "embedding_id": "d7d60aa6ef4c5195faf02aee2b2448a0a8f7565d"
+  },
+  {
+    "faiss_row": 282,
+    "item_id": "nike-football-academy-25-dri-fit-joggers-in-black-3b7ad8ea69",
+    "embedding_id": "90e3387c48042ccf04df1f88aeaf671b10727f85"
+  },
+  {
+    "faiss_row": 283,
+    "item_id": "jack-jones-alex-baggy-fit-rigid-jeans-in-black-v-1-7b87c522df",
+    "embedding_id": "468d0df36c98a18dc9d14f5a2c9194612ec35d2d"
+  },
+  {
+    "faiss_row": 284,
+    "item_id": "the-north-face-logo-twist-relaxed-t-shirt-in-purpl-1-0d00d57c45",
+    "embedding_id": "16f83268f9f71f61f67fc870178f0c47e3b0ebe2"
+  },
+  {
+    "faiss_row": 285,
+    "item_id": "tommy-jeans-regular-back-print-signature-t-shirt-i-98a51873db",
+    "embedding_id": "06b6a8eddb548f55d3832ad83aedaab651a9b0ca"
+  },
+  {
+    "faiss_row": 286,
+    "item_id": "asos-design-smart-wide-leg-trouser-with-elasticate-07efa15b6d",
+    "embedding_id": "2a91650e4ae81bb9e1054a649e8d26082c9ac910"
+  },
+  {
+    "faiss_row": 287,
+    "item_id": "alpha-industries-t-shirt-with-scorpion-back-print-1-c899082975",
+    "embedding_id": "d599f3bf9583ca1bb17b6dccc5753a04e7359b05"
+  },
+  {
+    "faiss_row": 288,
+    "item_id": "asos-design-baggy-jeans-in-light-wash-blue-view-f9fab43e6e",
+    "embedding_id": "a12f8ef06790269c54ebd8ddfc28d6cebdf4d5f8"
+  },
+  {
+    "faiss_row": 289,
+    "item_id": "new-look-knitted-polo-top-in-brown-view-1-68866ddaaf",
+    "embedding_id": "a51af6d788050c29e3ce015a41657eaad35089e4"
+  },
+  {
+    "faiss_row": 290,
+    "item_id": "asos-design-smart-regular-shorts-with-pleats-in-br-52301de528",
+    "embedding_id": "184bcb215b68655cc75a21a1ea89651d991ab7c7"
+  },
+  {
+    "faiss_row": 291,
+    "item_id": "asos-design-smart-pleated-wide-leg-trousers-in-whi-9bfdf1c092",
+    "embedding_id": "997dacf9b75913ed0a947afb7b62e1a4f96fdbc4"
+  },
+  {
+    "faiss_row": 292,
+    "item_id": "4505-performance-sweats-sweat-shorts-with-zip-pock-1-9b88b942ed",
+    "embedding_id": "5817ef0efae3fac5fff367933c3ee25a59f1996f"
+  },
+  {
+    "faiss_row": 293,
+    "item_id": "asos-design-straight-leg-heavyweight-jogger-in-470-1ba900c0cc",
+    "embedding_id": "0e3335317ca13d65a44127b7e4361fd7ee07d130"
+  },
+  {
+    "faiss_row": 294,
+    "item_id": "von-dutch-contrast-stitch-trucker-in-black-and-kha-1-78a9f51a8a",
+    "embedding_id": "d928dc7b8e201341c8b7a7fa6e667c73482b3085"
+  },
+  {
+    "faiss_row": 295,
+    "item_id": "nike-running-challenger-dri-fit-5-inch-shorts-in-l-b34c84a339",
+    "embedding_id": "6b334bb0c9d8fede9ff0d26963498e03342a99dc"
+  },
+  {
+    "faiss_row": 296,
+    "item_id": "nike-training-dri-fit-flex-7-inch-shorts-in-khaki-1-56517f6f7e",
+    "embedding_id": "473c24459b8137ecfb155aba97186bcc47c7b852"
+  },
+  {
+    "faiss_row": 297,
+    "item_id": "asos-design-smart-regular-shorts-in-black-view-2-7a7b9f22cf",
+    "embedding_id": "0268072c84a999f50394f0ff7a717cd275df29c8"
+  },
+  {
+    "faiss_row": 298,
+    "item_id": "asos-design-loose-straight-jeans-in-raw-wash-vie-7ed31404a6",
+    "embedding_id": "05d96d4b73cd09cca3cf373c577ad5d48cf66a21"
+  },
+  {
+    "faiss_row": 299,
+    "item_id": "asos-design-straight-leg-jeans-in-light-wash-blue-5b20e10597",
+    "embedding_id": "64fd6d51bf6d771615e292d7b0fabae9b4de35c9"
+  },
+  {
+    "faiss_row": 300,
+    "item_id": "alpha-industries-t-shirt-with-scorpion-front-print-1-d42934082b",
+    "embedding_id": "a63ae5b789db6744cedacba7a0b430578c443e34"
+  },
+  {
+    "faiss_row": 301,
+    "item_id": "topman-rigid-barrel-jean-in-light-wash-view-2-d27c19de6c",
+    "embedding_id": "149b92cc2f685cbb3080f0ca5845b62e319ff206"
+  },
+  {
+    "faiss_row": 302,
+    "item_id": "asos-design-slim-fit-jersey-shorter-jersey-short-w-03a35c736d",
+    "embedding_id": "56512c79857f8a57039000838170479366d3f17c"
+  },
+  {
+    "faiss_row": 303,
+    "item_id": "asos-design-skinny-jeans-in-dark-wash-blue-with-ti-1-eea0d57e1f",
+    "embedding_id": "d2e5b54aa81927810ea82f61401b00beebd09ce8"
+  },
+  {
+    "faiss_row": 304,
+    "item_id": "alpha-industries-side-tie-up-gilet-in-khaki-view-998c38231f",
+    "embedding_id": "ab644d81153bca1a3b480a722722895f3a545c8b"
+  },
+  {
+    "faiss_row": 305,
+    "item_id": "bershka-baggy-jeans-in-black-view-2-9ed798aa7a",
+    "embedding_id": "71b1ed93f80a47096f5fb5ff5b24746eda84cb1a"
+  },
+  {
+    "faiss_row": 306,
+    "item_id": "liquor-n-poker-boxy-check-shirt-in-blue-view-2-d9c3580f19",
+    "embedding_id": "34ac9cbba6568a642f16d2bbb52184b91726ae8b"
+  },
+  {
+    "faiss_row": 307,
+    "item_id": "asos-collective-oversized-super-heavyweight-crew-i-3-91c2389e43",
+    "embedding_id": "972b655def63dfc3f49a6f75400c7758ad261c8a"
+  },
+  {
+    "faiss_row": 308,
+    "item_id": "river-island-oversized-t-shirt-in-white-view-2-95363efe8b",
+    "embedding_id": "4130eff309d2a8c35903f7c2fe28b63cde00427a"
+  },
+  {
+    "faiss_row": 309,
+    "item_id": "asos-design-smart-barrel-trousers-in-black-view-f3ae4fbe2a",
+    "embedding_id": "be72a173194bb7124fd22e5a79d8cafd22f0e0f6"
+  },
+  {
+    "faiss_row": 310,
+    "item_id": "jack-jones-glenn-slim-tapered-jeans-in-black-vie-8f0e678ce1",
+    "embedding_id": "538302ea7f9562bdcb472121a7c4aeedc86a59e9"
+  },
+  {
+    "faiss_row": 311,
+    "item_id": "adidas-training-adilette-aqua-slides-in-navy-vie-427b9a65ba",
+    "embedding_id": "57a23cabd9433398f16cc7e8f02c361568ef473d"
+  },
+  {
+    "faiss_row": 312,
+    "item_id": "asos-design-essentials-relaxed-fit-quarter-zip-swe-d5bdd648c5",
+    "embedding_id": "6fd5a0eaa11aae93f77a22b4ab152d63eed2511e"
+  },
+  {
+    "faiss_row": 313,
+    "item_id": "asos-design-tapered-suit-trousers-in-black-view-1-133a8f0281",
+    "embedding_id": "68e54c4df93fbd83fa7640bf584841ab13d9c088"
+  },
+  {
+    "faiss_row": 314,
+    "item_id": "polo-ralph-lauren-bear-graphic-sleep-trouser-in-bl-6926a18c96",
+    "embedding_id": "c6b74a9ba6742760d4c9922d3cb63824f81e7043"
+  },
+  {
+    "faiss_row": 315,
+    "item_id": "threadbare-chino-shorts-in-navy-view-2-feeacaeb5e",
+    "embedding_id": "04eecc7712b43225838ee80fa2a6721b48f12199"
+  },
+  {
+    "faiss_row": 316,
+    "item_id": "topman-rigid-barrel-jean-in-light-brown-view-2-744efe16ed",
+    "embedding_id": "e65933d492700cb8edbd0238d2ba1f67a41bd31b"
+  },
+  {
+    "faiss_row": 317,
+    "item_id": "asos-design-regular-fit-t-shirt-in-dark-green-text-1-2aa2ea6814",
+    "embedding_id": "2b21b2c2f13464b399ebaf94f600d58ac90344a3"
+  },
+  {
+    "faiss_row": 318,
+    "item_id": "nike-running-challenger-dri-fit-5-inch-shorts-in-n-acc87bb3ca",
+    "embedding_id": "566975c0c130b06d6c4eff5c05d83fd68640b62d"
+  },
+  {
+    "faiss_row": 319,
+    "item_id": "the-north-face-1966-flora-backprint-relaxed-t-shir-3-ddc2dddce7",
+    "embedding_id": "febabbd7ef3d43afa8afccc6d0f08a3bd9015d97"
+  },
+  {
+    "faiss_row": 320,
+    "item_id": "asos-design-smart-wide-trousers-in-stone-view-1-f16921d8eb",
+    "embedding_id": "051d68f3a64eb7b3cac5210771a62b9e9f61fb63"
+  },
+  {
+    "faiss_row": 321,
+    "item_id": "asos-collective-oversized-super-heavyweight-co-ord-4741b5c818",
+    "embedding_id": "56dd9ed4064306c5ab0430cc448bc1c02dc19e31"
+  },
+  {
+    "faiss_row": 322,
+    "item_id": "jack-jones-14-zip-fleece-in-black-print-view-1-5d016c7a65",
+    "embedding_id": "c2aa6bbfe1e11216947e8491a07b3f85de8f7bf9"
+  },
+  {
+    "faiss_row": 323,
+    "item_id": "carhartt-wip-radiate-t-shirt-in-green-tie-dye-vi-d547109757",
+    "embedding_id": "6763d3b554f0e5e93c9af63cb73a0a1254ff332a"
+  },
+  {
+    "faiss_row": 324,
+    "item_id": "asos-design-oversized-tapered-chinos-in-khaki-vi-1-e491ddb598",
+    "embedding_id": "c0a1bc063bded55a16fad5d67411af652d8106f7"
+  },
+  {
+    "faiss_row": 325,
+    "item_id": "jack-jones-dave-super-baggy-jeans-in-blue-view-1-abcf88acf3",
+    "embedding_id": "b137e396e0b63e304e465fb12a2175fc41bd07b2"
+  },
+  {
+    "faiss_row": 326,
+    "item_id": "asos-design-lightweight-bomber-jacket-with-print-i-a577bdb5e1",
+    "embedding_id": "10caf89ece99e58b1d64b715ebd3c6377f2d1b2b"
+  },
+  {
+    "faiss_row": 327,
+    "item_id": "asos-design-premium-heavyweight-wide-leg-joggers-i-1-6af0774ea1",
+    "embedding_id": "7c78d47dc0fc7ef6206f4a6369b78c3a493d72e4"
+  },
+  {
+    "faiss_row": 328,
+    "item_id": "jack-jones-wide-leg-jogger-with-pintuck-in-grey-ma-2074278347",
+    "embedding_id": "db83a6de0a65bc3e814573c1ed28f5902faf4d66"
+  },
+  {
+    "faiss_row": 329,
+    "item_id": "asos-collective-ac-b253-classic-straight-fit-jean-ee71f7bd1b",
+    "embedding_id": "9d7eef6f3b4258f5a230eaaec5d50f45dcd939e3"
+  },
+  {
+    "faiss_row": 330,
+    "item_id": "asos-design-essentials-relaxed-fit-zip-through-hoo-1-f13602f14d",
+    "embedding_id": "e2e6ab4a437be1d12ed8eaef35e327a6aa5b793d"
+  },
+  {
+    "faiss_row": 331,
+    "item_id": "new-look-muscle-fit-ribbed-t-shirt-in-white-view-1-d16ac92ef0",
+    "embedding_id": "c26f96956ee8b6e7f168b614142159e6424da0c5"
+  },
+  {
+    "faiss_row": 332,
+    "item_id": "asos-design-muscle-fit-revere-polo-in-white-smart-8c66703679",
+    "embedding_id": "23e53cfd1e664f8d6f2431c147aba4faee6622b9"
+  },
+  {
+    "faiss_row": 333,
+    "item_id": "hollister-baggy-jorts-in-mid-blue-wash-view-1-cdae1a63f0",
+    "embedding_id": "414b2b27f90c0b1e3f85c897d83bdd2a050d5d30"
+  },
+  {
+    "faiss_row": 334,
+    "item_id": "jack-jones-alex-baggy-jeans-in-mid-blue-wash-vie-96fce5fa83",
+    "embedding_id": "6dadb450e2e5fabc1b28543ea883333b556d7fe1"
+  },
+  {
+    "faiss_row": 335,
+    "item_id": "jj-rebel-relaxed-fit-hoodie-in-ecru-view-1-4b6ef02640",
+    "embedding_id": "d490887fea5d925175109d0b7da2745e61c20924"
+  },
+  {
+    "faiss_row": 336,
+    "item_id": "bershka-baggy-jeans-in-black-view-1-7b23d93458",
+    "embedding_id": "8d66ba50384cf8854b142fedb87a0352ac4ebb48"
+  },
+  {
+    "faiss_row": 337,
+    "item_id": "asos-design-relaxed-knitted-notch-neck-polo-with-f-1-b52bbafe6b",
+    "embedding_id": "438a34bec17028eb997de2aa561086549d8445dd"
+  },
+  {
+    "faiss_row": 338,
+    "item_id": "asos-collective-co-ord-cotton-nylon-shacket-blend-956bcb5adf",
+    "embedding_id": "1d7e4dabdad2e89658ae5339a8464049e1b71273"
+  },
+  {
+    "faiss_row": 339,
+    "item_id": "new-look-boxy-striped-shirt-in-light-blue-stripe-36dcbeebb0",
+    "embedding_id": "ec2490e0fa16b463b58eca9424975bde1cccdc01"
+  },
+  {
+    "faiss_row": 340,
+    "item_id": "cotton-on-baggy-worker-short-in-military-view-2-e78b125e8b",
+    "embedding_id": "54f0f6ba525dabbaf041d3e00847e3d526a1e217"
+  },
+  {
+    "faiss_row": 341,
+    "item_id": "adidas-originals-firebird-track-top-in-black-vie-dfb0a78468",
+    "embedding_id": "4329865907a7fd555ff02d6ffb1df314566670c4"
+  },
+  {
+    "faiss_row": 342,
+    "item_id": "jack-jones-alex-baggy-jeans-in-mid-blue-wash-vie-1-ad73bf2153",
+    "embedding_id": "13bbf6a3b615eaeba98b7df0b9aada600e6dfe29"
+  },
+  {
+    "faiss_row": 343,
+    "item_id": "tommy-jeans-flag-sliders-in-black-view-1-85c20143f5",
+    "embedding_id": "c145fbbff80db2eafc70c80315aecc7ca2efe047"
+  },
+  {
+    "faiss_row": 344,
+    "item_id": "asos-design-premium-heavyweight-extreme-oversized-07064dd9c0",
+    "embedding_id": "4e8eb0cb914dc6a01a1dc1c80fb3e21d1153108f"
+  },
+  {
+    "faiss_row": 345,
+    "item_id": "asos-design-muscle-fit-revere-polo-in-white-smart-1-20192a6dba",
+    "embedding_id": "0af08eec14225bfedbf8999473d01197558e82fb"
+  },
+  {
+    "faiss_row": 346,
+    "item_id": "new-look-knitted-polo-in-black-view-1-45fd2d3718",
+    "embedding_id": "bfc85367ef2f43a814ffbf686ca96eeb6c5b3e01"
+  },
+  {
+    "faiss_row": 347,
+    "item_id": "4505-icon-rest-day-heavyweight-440gsm-cotton-wide-1-c1d6c44cd4",
+    "embedding_id": "701bccbf1f15bc73d3c360af00130aacba088e11"
+  },
+  {
+    "faiss_row": 348,
+    "item_id": "lacoste-serve-00-sliders-in-black-view-1-d1110bebc8",
+    "embedding_id": "dddc8e6c12895b2fa366895aabd5223976bc3f77"
+  },
+  {
+    "faiss_row": 349,
+    "item_id": "nike-running-miler-jacket-in-light-grey-view-2-d30c7f88d0",
+    "embedding_id": "7d80f82459a248b665c305e59f7b7bd54a844f16"
+  },
+  {
+    "faiss_row": 350,
+    "item_id": "fred-perry-twin-tipped-logo-polo-shirt-in-oxblood-0f3e4a400d",
+    "embedding_id": "36cc32abb18f806a384b4be56fbf4d8720a92e48"
+  },
+  {
+    "faiss_row": 351,
+    "item_id": "jack-jones-glenn-slim-jeans-in-light-blue-view-1-13a9a03e4d",
+    "embedding_id": "d785e03c2817271ebf0c80b8396abdb118d3df44"
+  },
+  {
+    "faiss_row": 352,
+    "item_id": "topman-funnel-neck-check-track-jacket-in-brown-v-1-914f2387d5",
+    "embedding_id": "55f6ffcf20b55f8bdefb0051c4d6af5cd80c0713"
+  },
+  {
+    "faiss_row": 353,
+    "item_id": "asos-design-straight-leg-jeans-in-black-view-2-bcbdc20c0d",
+    "embedding_id": "61bf5eaeff12341f943c7292885025ba20c5a623"
+  },
+  {
+    "faiss_row": 354,
+    "item_id": "the-north-face-flower-scribble-backprint-t-shirt-i-2-d567c7d3ee",
+    "embedding_id": "c0022ba84c7b60bc4c119335df3904c1d5a8c42a"
+  },
+  {
+    "faiss_row": 355,
+    "item_id": "liquor-n-poker-baggy-corduroy-jeans-co-ord-in-blue-b0540a8ac7",
+    "embedding_id": "20407b966e97b76d975bb8ec3eca844bf4156c3d"
+  },
+  {
+    "faiss_row": 356,
+    "item_id": "adidas-originals-firebird-track-pants-in-navy-vi-1-fd812a3625",
+    "embedding_id": "7f1d8ac49d0488de6503bfb32fa0e7c828b6c8a5"
+  },
+  {
+    "faiss_row": 357,
+    "item_id": "topman-rigid-barrel-jean-in-white-view-2-dd8792d3fa",
+    "embedding_id": "ad22c57e2b387665e46240f144ac56d9fffe1b81"
+  },
+  {
+    "faiss_row": 358,
+    "item_id": "asos-design-panelled-trainers-in-off-white-leather-1-99cafc6188",
+    "embedding_id": "ed383592ca78c6be322993dc4bd22298e8a129da"
+  },
+  {
+    "faiss_row": 359,
+    "item_id": "asos-design-smart-straight-leg-trousers-in-white-1-3061ea279d",
+    "embedding_id": "fe2b9493208a23c3d78add4b532616c9b4455ec3"
+  },
+  {
+    "faiss_row": 360,
+    "item_id": "asos-design-essentials-relaxed-fit-zip-through-hoo-54c781b1f8",
+    "embedding_id": "47a7736e967e4cc46bb12653f6bc8340b6090cb9"
+  },
+  {
+    "faiss_row": 361,
+    "item_id": "jack-jones-14-zip-fleece-in-black-print-view-2-135ebf280b",
+    "embedding_id": "2b8ccdba4e9988269975077184dbf0d4343c6da6"
+  },
+  {
+    "faiss_row": 362,
+    "item_id": "new-era-ny-yankees-9forty-cap-in-dark-navy-view-3173788740",
+    "embedding_id": "b7cbfcfa9d5bf8f47b76356b82fbc85e94fead4a"
+  },
+  {
+    "faiss_row": 363,
+    "item_id": "asos-design-smart-pleated-oversized-tapered-trouse-1-7cdf47845d",
+    "embedding_id": "aa796ba5f9cad21681cd9135ca393c5a03fcb54c"
+  },
+  {
+    "faiss_row": 364,
+    "item_id": "topman-heavyweight-oversized-fit-zip-through-hoodi-aa4e9876e6",
+    "embedding_id": "f9475302c16a6cd56cb8fad3657d0f48f61cc587"
+  },
+  {
+    "faiss_row": 365,
+    "item_id": "asos-design-co-ord-loose-straight-jeans-in-grey-an-1-810de54fb1",
+    "embedding_id": "7dafd206107c5d07d0a3cbdc4d2f6f6852fcf749"
+  },
+  {
+    "faiss_row": 366,
+    "item_id": "asos-design-premium-heavyweight-oversized-hoodie-i-3-bcd704365f",
+    "embedding_id": "f3aad5bfce472df8e8264ae0a72ca7d9724610c1"
+  },
+  {
+    "faiss_row": 367,
+    "item_id": "nike-running-challenger-dri-fit-7-inch-shorts-in-n-1-ea619efc88",
+    "embedding_id": "3e939cd5d06610509dc968677dcf649c6d6a1234"
+  },
+  {
+    "faiss_row": 368,
+    "item_id": "jack-jones-alex-baggy-denim-shorts-in-mid-blue-v-bcc580541d",
+    "embedding_id": "94c4af65fafae6f859b34a4767ff283f293e02d4"
+  },
+  {
+    "faiss_row": 369,
+    "item_id": "topman-5-pack-classic-fit-t-shirt-in-black-white-n-1-3d3f574d91",
+    "embedding_id": "8cff199d6774211a1b2d554c501cd4f358543de1"
+  },
+  {
+    "faiss_row": 370,
+    "item_id": "the-north-face-sun-backprint-oversized-t-shirt-in-1-1c8c0836fc",
+    "embedding_id": "5d5cba2f4fbaa85239c6bc50805e91e6ffde687b"
+  },
+  {
+    "faiss_row": 371,
+    "item_id": "asos-design-heavyweight-tapered-joggers-with-fixed-0610031266",
+    "embedding_id": "7e8e9be175dfd8404b05284523599442a3d06dcd"
+  },
+  {
+    "faiss_row": 372,
+    "item_id": "carhartt-wip-american-script-t-shirt-in-beige-vi-22ae6c33e0",
+    "embedding_id": "20bc4cfa8e26cfe00f25f8dbafd3a050f2d94849"
+  },
+  {
+    "faiss_row": 373,
+    "item_id": "4505-performance-sweats-sweat-shorts-with-zip-pock-40fef7ddcf",
+    "embedding_id": "de06036a3347889836d670a21d82951f551a1c5c"
+  },
+  {
+    "faiss_row": 374,
+    "item_id": "jack-jones-glenn-slim-jeans-in-washed-black-view-1-727a1e4ef7",
+    "embedding_id": "5a80649c285f082a9ae96a45e578f53d69a7397b"
+  },
+  {
+    "faiss_row": 375,
+    "item_id": "jack-jones-slider-in-black-view-2-baf1bd4555",
+    "embedding_id": "98badc8f52422b5aec5c9dec168708ede051339d"
+  },
+  {
+    "faiss_row": 376,
+    "item_id": "only-sons-weft-regular-fit-jeans-in-dark-wash-vi-7f84eac8da",
+    "embedding_id": "a92dbad34eb21215668ea030c087da1e345c461c"
+  },
+  {
+    "faiss_row": 377,
+    "item_id": "asos-design-premium-heavyweight-oversized-sweatshi-1-da0d276b8b",
+    "embedding_id": "8f9e5e5098a17dfe453711b23c73ec44169d2085"
+  },
+  {
+    "faiss_row": 378,
+    "item_id": "weekday-standard-fit-vest-tank-top-in-black-view-1-d4e9cc9f18",
+    "embedding_id": "417a8e97d5f27b9f33761c67db5d56b8514484d6"
+  },
+  {
+    "faiss_row": 379,
+    "item_id": "topman-essential-knitted-zip-polo-in-stone-view-1-b31cf8d928",
+    "embedding_id": "3021822f8fe7b950a403c59faea744a51199089a"
+  },
+  {
+    "faiss_row": 380,
+    "item_id": "asos-design-bermuda-denim-jorts-in-washed-grey-v-e241968ead",
+    "embedding_id": "b50332cefffced43fd475f4a2f256247dd58bd01"
+  },
+  {
+    "faiss_row": 381,
+    "item_id": "hollister-everyday-icon-logo-t-shirt-in-black-vi-1-8671ff5595",
+    "embedding_id": "f886f70a0f3ff8fc5e81af636afccdf147b68e20"
+  },
+  {
+    "faiss_row": 382,
+    "item_id": "topman-rigid-baggy-jean-in-green-view-2-44024fc44b",
+    "embedding_id": "82b363e7e887465b2e1d5f5395f61794d121593d"
+  },
+  {
+    "faiss_row": 383,
+    "item_id": "topman-classic-fit-t-shirt-in-white-view-2-9b6732ff02",
+    "embedding_id": "7b1869ea75f0252d570f894e205c158eab615863"
+  },
+  {
+    "faiss_row": 384,
+    "item_id": "asos-design-smart-barrel-trousers-in-black-view-1-0f51171158",
+    "embedding_id": "b609de448dd7391ebcf6fee4c6ce7007275b1b5c"
+  },
+  {
+    "faiss_row": 385,
+    "item_id": "asos-design-satin-skinny-tie-in-black-view-2-6658b4c608",
+    "embedding_id": "e35473755caf1a3750ee7f8b87ec8df16434f0bc"
+  },
+  {
+    "faiss_row": 386,
+    "item_id": "asos-design-premium-heavyweight-relaxed-jogger-in-de13767220",
+    "embedding_id": "162c5fcefbbcedf4442c77b34cb0ad9d4ce405e0"
+  },
+  {
+    "faiss_row": 387,
+    "item_id": "mango-cotton-mix-crew-neck-sweatshirt-in-light-blu-7aa53e9305",
+    "embedding_id": "bca467ce8a13822782d87d34b5e09c24ca398e57"
+  },
+  {
+    "faiss_row": 388,
+    "item_id": "asos-collective-nylon-co-ord-in-brown-view-1-0d168e6b09",
+    "embedding_id": "ce4a838cfc5e7223eb8aea34c6f599aec2909d3a"
+  },
+  {
+    "faiss_row": 389,
+    "item_id": "nike-training-form-dri-fit-7-inch-shorts-in-burgun-52fe5cc3b0",
+    "embedding_id": "eb8a355c378149b8b4d3105f8cee15084a736bfc"
+  },
+  {
+    "faiss_row": 390,
+    "item_id": "asos-design-boxy-oversized-t-shirt-with-text-graph-1-46ba66a4d6",
+    "embedding_id": "8ac5cd7444074249bcf79543679999f9ca5a7471"
+  },
+  {
+    "faiss_row": 391,
+    "item_id": "new-look-straight-leg-joggers-in-grey-marl-view-1-1dea370446",
+    "embedding_id": "f8f65cea35b4dab520f4c7938a7e1f9cfb8fda43"
+  },
+  {
+    "faiss_row": 392,
+    "item_id": "asos-design-slim-tuxedo-trousers-with-satin-detail-d4a6e77767",
+    "embedding_id": "817f042630114ae15729155f81eb1f1814189401"
+  },
+  {
+    "faiss_row": 393,
+    "item_id": "carhartt-wip-label-zip-through-hoodie-in-black-v-0a95c4b308",
+    "embedding_id": "1287d7597d321bdb435c0160974aea1b508494fc"
+  },
+  {
+    "faiss_row": 394,
+    "item_id": "asos-design-baggy-jeans-in-mid-wash-blue-with-tint-1-7ba77b631f",
+    "embedding_id": "627cbfeb1b6cdc86d57cafef930783225fd4e922"
+  },
+  {
+    "faiss_row": 395,
+    "item_id": "asos-collective-co-ord-ac-b-254-tapered-barrel-fit-1-af51ae0e30",
+    "embedding_id": "a08e1feaf75fe1c97fb06a3a513429d0f1609da4"
+  },
+  {
+    "faiss_row": 396,
+    "item_id": "asos-design-relaxed-zip-through-jersey-track-jacke-281b97ba47",
+    "embedding_id": "4981d9ed9c4899e58bb0c97084332fe9939513fb"
+  },
+  {
+    "faiss_row": 397,
+    "item_id": "asos-design-straight-fit-jeans-in-grey-view-2-d5dbfa62df",
+    "embedding_id": "5b5db0a2b5acd7d407148051554768f918d712a0"
+  },
+  {
+    "faiss_row": 398,
+    "item_id": "asos-design-baggy-jeans-in-mid-wash-blue-with-tint-dc5d4fac32",
+    "embedding_id": "bc8058f62557d60949a8e699a428df9611c7cfd4"
+  },
+  {
+    "faiss_row": 399,
+    "item_id": "asos-design-loose-jeans-in-washed-grey-view-2-9f525aeb6a",
+    "embedding_id": "52f887933b90aa4fc924595b4cfb341de8fdcf90"
+  },
+  {
+    "faiss_row": 400,
+    "item_id": "asos-collective-super-heavyweight-t-shirt-in-black-d65ec85deb",
+    "embedding_id": "bb217c6de255e5832f281a219be6ff80ab073b74"
+  },
+  {
+    "faiss_row": 401,
+    "item_id": "asos-design-smart-regular-shorts-with-pleats-in-br-1-9af23fff45",
+    "embedding_id": "fe6f26998878f2634864d5cf8978bf5c56f255e7"
+  },
+  {
+    "faiss_row": 402,
+    "item_id": "nike-training-totality-dri-fit-tapered-joggers-in-1-44f730b566",
+    "embedding_id": "1c57433d024bf8ba981a4bb59ea4acd18af2209a"
+  },
+  {
+    "faiss_row": 403,
+    "item_id": "jack-jones-zip-polo-in-navy-view-1-66a1ebdb43",
+    "embedding_id": "f230adfc8aa90e54c88fcca05d955895628dac34"
+  },
+  {
+    "faiss_row": 404,
+    "item_id": "alpha-industries-t-shirt-with-camo-label-back-prin-1-cd8bf76ceb",
+    "embedding_id": "a8cb0de05c25adb7ef7e3d5dcdde1edf1d0acdfc"
+  },
+  {
+    "faiss_row": 405,
+    "item_id": "adidas-training-essentials-t-shirt-in-grey-view-cb30817d1a",
+    "embedding_id": "7bf851e3ed6052f6ffdba4e2c2ad90df36457ed4"
+  },
+  {
+    "faiss_row": 406,
+    "item_id": "only-sons-weft-regular-fit-jeans-in-dark-wash-vi-1-80bb2adba9",
+    "embedding_id": "e3c2f73cee5e12ee36361ddd64ff12da52feeadf"
+  },
+  {
+    "faiss_row": 407,
+    "item_id": "asos-design-smart-regular-shorts-in-stone-view-2-0447988462",
+    "embedding_id": "ca46f1a32e32c634385b36b080fe6e575393800f"
+  },
+  {
+    "faiss_row": 408,
+    "item_id": "only-sons-relaxed-fit-mesh-basketball-shorts-in-bl-e8605ba793",
+    "embedding_id": "c71700d98f45b9e582619b338f8af70f65a3f182"
+  },
+  {
+    "faiss_row": 409,
+    "item_id": "adidas-originals-firebird-track-top-roses-in-off-w-5a519f8897",
+    "embedding_id": "efc2e6c6ff27741c8d17651d5a5a3c842ae0b19d"
+  },
+  {
+    "faiss_row": 410,
+    "item_id": "the-north-face-mountain-sketch-backprint-t-shirt-i-1-3b376718a6",
+    "embedding_id": "2dd6225b6f90fd251c3cb8c411b5f3ff959dca5c"
+  },
+  {
+    "faiss_row": 411,
+    "item_id": "fred-perry-polo-shirt-in-black-view-1-0df4479917",
+    "embedding_id": "80051cd3e29b7441e5dadd6f926e55816db4e1a9"
+  },
+  {
+    "faiss_row": 412,
+    "item_id": "topman-heavyweight-oversized-fit-hoodie-in-black-cd88713217",
+    "embedding_id": "530183ea1f5904bb1a3ba7351247acbbb1b349ad"
+  },
+  {
+    "faiss_row": 413,
+    "item_id": "asos-design-chunky-sliders-in-stone-view-2-933f2aed45",
+    "embedding_id": "d4c2d9d86ee2a8ba1549f053a434259be0e309c4"
+  },
+  {
+    "faiss_row": 414,
+    "item_id": "alpha-industries-bomber-jacket-with-logo-in-light-1-fbfa835f10",
+    "embedding_id": "c85a65a02faeb1b3a24ebc3bfca7059b01e2c2d5"
+  },
+  {
+    "faiss_row": 415,
+    "item_id": "asos-design-longer-length-jort-in-camo-print-vie-971931dbd5",
+    "embedding_id": "2ec7674922bfaf87ea19ffe8f25d3c11fd039804"
+  },
+  {
+    "faiss_row": 416,
+    "item_id": "asos-design-longer-length-jort-in-camo-print-vie-1-028d1330f5",
+    "embedding_id": "a806f06923f5b8d546eb3462d4efd1354b540d3e"
+  },
+  {
+    "faiss_row": 417,
+    "item_id": "asos-design-heavyweight-oversized-ribbed-sweatshir-3-146f2eb9a3",
+    "embedding_id": "eaa602881baebca4d3eb06a0c4373f3505f7e476"
+  },
+  {
+    "faiss_row": 418,
+    "item_id": "asos-design-knitted-shorts-co-ord-in-green-twist-1-dc6a4e833c",
+    "embedding_id": "092ea4ff34ce5a319b7e31987ddccbe61aac9d66"
+  },
+  {
+    "faiss_row": 419,
+    "item_id": "jj-rebel-oversized-t-shirt-in-black-view-1-bf25ff03e8",
+    "embedding_id": "4afe41bdd6cd0bbca988e646708a28ebccdfac42"
+  },
+  {
+    "faiss_row": 420,
+    "item_id": "the-north-face-base-camp-ii-flip-flops-in-black-5e872bb5c1",
+    "embedding_id": "c4a628159f97bbfd6bafc1d21fb11f03ca3136e2"
+  },
+  {
+    "faiss_row": 421,
+    "item_id": "mango-amalfic-linen-blend-slim-fit-double-breasted-1-093dee1b12",
+    "embedding_id": "bd0c8fa0c3f8921b019787fade0dc485a58ceba3"
+  },
+  {
+    "faiss_row": 422,
+    "item_id": "adpt-padded-puffer-jacket-in-dark-grey-view-2-b77fa37a6b",
+    "embedding_id": "05ae94ecf9f8dbe1d1b780e8b7dbb5eb669bf27a"
+  },
+  {
+    "faiss_row": 423,
+    "item_id": "adidas-training-essentials-woven-shorts-in-black-060b0b6788",
+    "embedding_id": "b62a331a90366b26453e67d51924f4b43bd2eb5d"
+  },
+  {
+    "faiss_row": 424,
+    "item_id": "4505-icon-rest-day-heavyweight-440gsm-cotton-wide-80fc83a8c6",
+    "embedding_id": "5a7e62c1396a919224a43529b96f909cc00081d5"
+  },
+  {
+    "faiss_row": 425,
+    "item_id": "topman-heavyweight-oversized-fit-hoodie-in-black-1-dc97bc04b5",
+    "embedding_id": "256ac58b12438f5767695af5ef5709ed67820265"
+  },
+  {
+    "faiss_row": 426,
+    "item_id": "abercrombie-fitch-ypb-fleece-cinch-hem-joggers-in-1-0c569b44e4",
+    "embedding_id": "d6d80c392b804bbdb69564a9943c86109a284806"
+  },
+  {
+    "faiss_row": 427,
+    "item_id": "asos-design-smart-pleated-loose-leg-trousers-in-bl-1-cd9d0034e4",
+    "embedding_id": "9826855d5bd849f523dc63df89bd745fe43eb4e4"
+  },
+  {
+    "faiss_row": 428,
+    "item_id": "4505-icon-5-inch-quick-dry-training-shorts-with-zi-0e6d55aa24",
+    "embedding_id": "a30b1b887cb2ba3d2d80f225de5a2f28df53c27f"
+  },
+  {
+    "faiss_row": 429,
+    "item_id": "polo-ralph-lauren-icon-logo-custom-slim-fit-pique-42f345888c",
+    "embedding_id": "8780c245b6ac1bf8acb77501ec4a1be4a94cb9e7"
+  },
+  {
+    "faiss_row": 430,
+    "item_id": "asos-design-slim-fit-chino-shorts-in-mid-length-in-071a6bfa84",
+    "embedding_id": "06482955c4bdd0f6e010b265f1b3c65b1caaf519"
+  },
+  {
+    "faiss_row": 431,
+    "item_id": "asos-design-tapered-chinos-in-navy-view-1-d1f8cbdfe9",
+    "embedding_id": "97c79e7b92f7746c0c06875527f4a5f73add7117"
+  },
+  {
+    "faiss_row": 432,
+    "item_id": "asos-design-essentials-relaxed-fit-quarter-zip-swe-1-4b90fcfb1d",
+    "embedding_id": "bb112520940f7c6dab8115be310fa99669a29860"
+  },
+  {
+    "faiss_row": 433,
+    "item_id": "4505-10-inch-loose-fit-quick-dry-training-shorts-w-515d9e122c",
+    "embedding_id": "0b0a7a6d0a79f16eb79dab9efb47d7cc21575df6"
+  },
+  {
+    "faiss_row": 434,
+    "item_id": "jack-jones-oversized-t-shirt-with-palm-print-in-be-1-bb3044bbc7",
+    "embedding_id": "165ec52d433f80c3d173ead11c62fb16395a3f49"
+  },
+  {
+    "faiss_row": 435,
+    "item_id": "asos-collective-super-heavyweight-oversized-t-shir-1-a8a0744ebd",
+    "embedding_id": "7223d33f6ef528b0f643d450feccd75bf1b6b041"
+  },
+  {
+    "faiss_row": 436,
+    "item_id": "asos-design-essentials-straight-leg-joggers-in-gre-1606b9e850",
+    "embedding_id": "d124ba0e1e6fbd0932be42dd96e887845b6ae3a1"
+  },
+  {
+    "faiss_row": 437,
+    "item_id": "asos-collective-super-heavyweight-oversized-t-shir-2-f6ae853f97",
+    "embedding_id": "2e595f6b4efa542c593e37dcc0f751e062ecdcd3"
+  },
+  {
+    "faiss_row": 438,
+    "item_id": "jack-jones-clark-regular-fit-jeans-in-mid-blue-v-1-0dc3f63220",
+    "embedding_id": "799c66781263e61bfc219846173afed176954f5f"
+  },
+  {
+    "faiss_row": 439,
+    "item_id": "asos-design-loose-jeans-in-washed-black-with-embro-1-24b4577ce8",
+    "embedding_id": "220c26f5e9291c3099309e7ae846a36b984cc000"
+  },
+  {
+    "faiss_row": 440,
+    "item_id": "new-era-ny-yankees-9forty-cap-in-green-view-1-58085f81e4",
+    "embedding_id": "5c9f33dc5ed911cc8da63ada9d90624eb2d25b14"
+  },
+  {
+    "faiss_row": 441,
+    "item_id": "asos-design-heavyweight-oversized-ribbed-sweatshir-2-e6383dec6b",
+    "embedding_id": "41e85b396ac9f42fbf1f4cfd69092d496bae2336"
+  },
+  {
+    "faiss_row": 442,
+    "item_id": "the-north-face-logo-twist-relaxed-t-shirt-in-purpl-38f8e1393b",
+    "embedding_id": "ffbccea9f5f8596522482a512febe7662dea64b9"
+  },
+  {
+    "faiss_row": 443,
+    "item_id": "asos-design-bermuda-denim-jorts-in-washed-grey-v-1-f3dc5446b0",
+    "embedding_id": "0788d4e4e08041f169025ef63a4a419fd285ab73"
+  },
+  {
+    "faiss_row": 444,
+    "item_id": "asos-design-mule-slippers-in-grey-marl-view-1-8c6ce2716d",
+    "embedding_id": "95f7c5a774d5cdd4aef6790d53ee8ed1fb5c1135"
+  },
+  {
+    "faiss_row": 445,
+    "item_id": "mango-classic-tailored-trouser-in-black-view-2-1903fa3342",
+    "embedding_id": "55c3832ef9c98bf14942b0a0520ecc9d894219fb"
+  },
+  {
+    "faiss_row": 446,
+    "item_id": "asos-design-smart-shacket-co-ord-jacket-in-black-1-58f6aa49e5",
+    "embedding_id": "c874613a1ae9e81d63178b09cce8aa6a44cd3216"
+  },
+  {
+    "faiss_row": 447,
+    "item_id": "nike-club-hoodie-in-black-view-1-89bf3a4f8b",
+    "embedding_id": "a89af529c04f25f110e0c5828577d2820e60fd61"
+  },
+  {
+    "faiss_row": 448,
+    "item_id": "nike-running-stride-dri-fit-t-shirt-in-dark-grey-1-8551f2dcda",
+    "embedding_id": "66c2d7925b4b4d584b2ec20e55b8df2978459938"
+  },
+  {
+    "faiss_row": 449,
+    "item_id": "asos-design-chunky-sliders-in-green-view-2-c8b3718771",
+    "embedding_id": "93fe53f591c6abe5e8224ba9b74033c4311c9ff1"
+  },
+  {
+    "faiss_row": 450,
+    "item_id": "topman-heavyweight-straight-leg-jogger-in-black-257734d132",
+    "embedding_id": "939668d1203b5432bb37cddc2dc6f7d56b84eae4"
+  },
+  {
+    "faiss_row": 451,
+    "item_id": "polo-ralph-lauren-icon-logo-baseball-cap-in-beige-1-b799b0b0c3",
+    "embedding_id": "a30ebb2c2d49026ee8c1c1584003f2d342648756"
+  },
+  {
+    "faiss_row": 452,
+    "item_id": "4505-icon-3-inch-quick-dry-running-shorts-with-bac-7d3da599e3",
+    "embedding_id": "50f4b406eb226569b62407cf55d6f81b700e840e"
+  },
+  {
+    "faiss_row": 453,
+    "item_id": "new-look-muscle-fit-ribbed-t-shirt-in-black-view-1-c7643ef9f4",
+    "embedding_id": "67aa82df31bea64a1accf3ed2dd08647de5869e1"
+  },
+  {
+    "faiss_row": 454,
+    "item_id": "asos-design-heavyweight-oversized-polo-co-ord-with-53408bfb3c",
+    "embedding_id": "92e29de5e96a5d848f52245de44249d6ff9f3793"
+  },
+  {
+    "faiss_row": 455,
+    "item_id": "asos-design-smart-cotton-rich-regular-chino-shorts-2-f0b6941169",
+    "embedding_id": "4083a05bfa7e5da9e96cbbd810d484b73b54ab77"
+  },
+  {
+    "faiss_row": 456,
+    "item_id": "asos-design-heavyweight-extreme-oversized-t-shirt-71b3e687bf",
+    "embedding_id": "a9f2044ac147637df15f2d0d5dee05d99503b01a"
+  },
+  {
+    "faiss_row": 457,
+    "item_id": "jj-rebel-noah-straight-jeans-in-dark-blue-view-2-075e3055b6",
+    "embedding_id": "ee0fb294dad39386267a19cfc46a993c7669b6a0"
+  },
+  {
+    "faiss_row": 458,
+    "item_id": "asos-design-premium-heavyweight-tapered-jogger-in-1-d0357886f5",
+    "embedding_id": "0def48768573fc02fc4fcf051ef14d2ce73dfaae"
+  },
+  {
+    "faiss_row": 459,
+    "item_id": "adpt-oversized-stripe-long-sleeve-t-shirt-in-grey-1-ee10cc3408",
+    "embedding_id": "10666b728e94d2f5af8443d1b2831525fe1758b9"
+  },
+  {
+    "faiss_row": 460,
+    "item_id": "weekday-pull-on-linen-trousers-in-black-exclusive-0e97009fd6",
+    "embedding_id": "063fd29c669c67d1fabed226b04a5ff0915f63e0"
+  },
+  {
+    "faiss_row": 461,
+    "item_id": "hollister-icon-logo-t-shirt-in-white-view-1-875b8d006f",
+    "embedding_id": "a8821062a160f323226aafc8dd40b1182cbc3ca2"
+  },
+  {
+    "faiss_row": 462,
+    "item_id": "adidas-football-tiro-25-shorts-in-black-and-white-d038f07cfa",
+    "embedding_id": "5d55219a0bc5a5e31c61cdfb22cf476fb3572694"
+  },
+  {
+    "faiss_row": 463,
+    "item_id": "adidas-originals-santiago-track-top-in-green-vie-1-ca845935f4",
+    "embedding_id": "e4c9bf1e86425dd846111dc60375bf8780e01bd9"
+  },
+  {
+    "faiss_row": 464,
+    "item_id": "asos-design-stretch-slim-jeans-in-black-view-1-2539a4cc19",
+    "embedding_id": "0aa1166f46362a7f38b59435b3f9c37ccdbc2577"
+  },
+  {
+    "faiss_row": 465,
+    "item_id": "asos-collective-super-heavyweight-oversized-t-shir-3-473d29cf2a",
+    "embedding_id": "fe48fa2ba8e962cf15a257b5fd9251ddb70e3afa"
+  },
+  {
+    "faiss_row": 466,
+    "item_id": "weekday-standard-fit-vest-tank-top-in-white-view-6d5992d650",
+    "embedding_id": "e4e2ba97a10dd71916e31d282d7b7b28b6f6a00e"
+  },
+  {
+    "faiss_row": 467,
+    "item_id": "adidas-football-arsenal-zne-anthem-jacket-in-navy-8f47dd4b65",
+    "embedding_id": "2bfd3a653b59b235ff6d9936be9e88b8e652dd26"
+  },
+  {
+    "faiss_row": 468,
+    "item_id": "asos-design-premium-heavyweight-wide-leg-jogger-in-1-0562f449d6",
+    "embedding_id": "69468307267ea3690fa6511668df1a8ceb688ae3"
+  },
+  {
+    "faiss_row": 469,
+    "item_id": "asos-design-stretch-slim-jeans-in-black-view-2-f974615e62",
+    "embedding_id": "aaaef04888b648a24267d601b45f8588eccd182f"
+  },
+  {
+    "faiss_row": 470,
+    "item_id": "adidas-originals-three-stripe-shorts-in-black-vi-66b625200b",
+    "embedding_id": "864036db0077d94d7ba52cacc003375ce015b5af"
+  },
+  {
+    "faiss_row": 471,
+    "item_id": "barbour-cresswell-slides-in-uniform-green-view-1-8e4d8989ee",
+    "embedding_id": "af976213de575f913aed14def9901fa8c5220397"
+  },
+  {
+    "faiss_row": 472,
+    "item_id": "asos-design-heavyweight-tapered-fit-jogger-in-scub-1-6884844cb4",
+    "embedding_id": "d94ec50d0088cee0fe71232d8b6fb978cf5158d0"
+  },
+  {
+    "faiss_row": 473,
+    "item_id": "asos-collective-loose-fit-super-heavyweight-jogger-058ca0a858",
+    "embedding_id": "177888e44dd359de01068936e7d70699dc1dd605"
+  },
+  {
+    "faiss_row": 474,
+    "item_id": "jack-jones-eddie-loose-jeans-in-vintage-blue-vie-44b66ee0a1",
+    "embedding_id": "3d38a2713fc0fd8f620938bdd5415e6c5dff0ad7"
+  },
+  {
+    "faiss_row": 475,
+    "item_id": "only-sons-tye-loose-tapered-fit-jeans-in-light-was-3d145683d1",
+    "embedding_id": "dd25486d7784b2eac7794e7aa12534e6bfb607be"
+  },
+  {
+    "faiss_row": 476,
+    "item_id": "new-look-cargo-short-in-black-view-1-143b7f5daa",
+    "embedding_id": "13f16ca88948edafee724d9129f5fa9159deb021"
+  },
+  {
+    "faiss_row": 477,
+    "item_id": "the-north-face-logo-twist-relaxed-t-shirt-in-off-w-ca6ed6bbb0",
+    "embedding_id": "b7accc1e19a6755f5bca76cec7dfc2c62f392b76"
+  },
+  {
+    "faiss_row": 478,
+    "item_id": "only-sons-linen-mix-chino-short-in-light-blue-mela-594dc56330",
+    "embedding_id": "ce7ac921a98ee2069a341ddd0ebd3e3044449ad8"
+  },
+  {
+    "faiss_row": 479,
+    "item_id": "von-dutch-contrast-stitch-trucker-in-black-and-kha-78ea249cea",
+    "embedding_id": "7b275174285fa51c2209b1fb2db8b4333f0b2238"
+  },
+  {
+    "faiss_row": 480,
+    "item_id": "asos-design-baggy-jeans-in-washed-black-view-1-0146d0f562",
+    "embedding_id": "e411afc6936762c2779750b59edc4e85df50c46a"
+  },
+  {
+    "faiss_row": 481,
+    "item_id": "asos-design-washable-wool-skinny-suit-trousers-in-1-5517aafe68",
+    "embedding_id": "4256ad57cb41259d13d60d355f3d468e349084f1"
+  },
+  {
+    "faiss_row": 482,
+    "item_id": "4505-5-running-short-with-elastic-waist-band-and-p-edc789cd2c",
+    "embedding_id": "ca598edbf02ea4cadb35fddf4fc8b473a7bb9744"
+  },
+  {
+    "faiss_row": 483,
+    "item_id": "hollister-everyday-icon-logo-t-shirt-in-black-vi-7945a84868",
+    "embedding_id": "4fb0cd1ed58b3c76595769e662d9fd29a2710daf"
+  },
+  {
+    "faiss_row": 484,
+    "item_id": "new-look-muscle-fit-ribbed-t-shirt-in-black-view-f889c9e312",
+    "embedding_id": "58f60621f84ff9004e488631f2d5ddcbe84638b9"
+  },
+  {
+    "faiss_row": 485,
+    "item_id": "asos-design-premium-heavyweight-tapered-jogger-in-e9385517be",
+    "embedding_id": "fc5bdbb3ecdc63b58873e8334d4859f41cbf6ef0"
+  },
+  {
+    "faiss_row": 486,
+    "item_id": "adidas-originals-logo-cap-in-light-brown-view-1-820bab605f",
+    "embedding_id": "62115152a3a7e7a872209459263ea5ee6e58785c"
+  },
+  {
+    "faiss_row": 487,
+    "item_id": "asos-design-smart-wide-trousers-in-stone-view-2-4fbc1dd76c",
+    "embedding_id": "b7e66c188b8174312d40f3ff7a1ee22f8f9da3ad"
+  },
+  {
+    "faiss_row": 488,
+    "item_id": "asos-collective-oversized-super-heavyweight-crew-i-7bfdb337d5",
+    "embedding_id": "d6aed15121270b3280b2b285a9f2e169e6dd37c6"
+  },
+  {
+    "faiss_row": 489,
+    "item_id": "4505-icon-heavyweight-cotton-oversized-t-shirt-wit-71351a1713",
+    "embedding_id": "b450d2f377fb24ea22ee7856818858dd7b74843c"
+  },
+  {
+    "faiss_row": 490,
+    "item_id": "jj-rebel-noah-straight-jeans-in-dark-blue-view-1-0ff94ba3ff",
+    "embedding_id": "0a762129cf8c9e51c1765212f9d374de53eea444"
+  },
+  {
+    "faiss_row": 491,
+    "item_id": "asos-design-relaxed-zip-through-jersey-track-jacke-261cf810fa",
+    "embedding_id": "64ecd1f09efe00900e84c04ecfade83d3c301e9c"
+  },
+  {
+    "faiss_row": 492,
+    "item_id": "asos-design-straight-leg-heavyweight-jogger-in-470-1-2d82baf693",
+    "embedding_id": "60160b84a6e432790d2c71f972a99b5c66df5bea"
+  },
+  {
+    "faiss_row": 493,
+    "item_id": "asos-collective-oversized-super-heavyweight-crew-i-1-0e318b8d65",
+    "embedding_id": "a7a8c70b1e82ebca58f541d91be0d9e0292f57a5"
+  },
+  {
+    "faiss_row": 494,
+    "item_id": "adidas-originals-firebird-track-pants-in-navy-vi-b191635273",
+    "embedding_id": "6458ad56fe57289f293da26a9c7a25ed7b32408f"
+  },
+  {
+    "faiss_row": 495,
+    "item_id": "asos-collective-oversized-super-heavyweight-hoodie-1-a28752e771",
+    "embedding_id": "72ad6bfacbafb5020ddd19bcc8b5205e981f8060"
+  },
+  {
+    "faiss_row": 496,
+    "item_id": "jack-jones-linen-blend-stripe-shirt-in-light-brown-ea76615d40",
+    "embedding_id": "851ffd48c59306c5f567aff8fd2aa24053d8c13f"
+  },
+  {
+    "faiss_row": 497,
+    "item_id": "the-north-face-essential-center-logo-t-shirt-in-be-c4f1a571db",
+    "embedding_id": "31af098401e538e0031f9e685584370edbcdb647"
+  },
+  {
+    "faiss_row": 498,
+    "item_id": "alpha-industries-t-shirt-with-camo-label-back-prin-76d57f105b",
+    "embedding_id": "d6e3c146dbd60b730f09895fe24b9f4c7eb8e107"
+  },
+  {
+    "faiss_row": 499,
+    "item_id": "adidas-originals-firebird-track-top-in-brown-vie-1-21fe2a9b1c",
+    "embedding_id": "acebc648667f607e51ed0fce6fd93c2da15ddd21"
+  },
+  {
+    "faiss_row": 500,
+    "item_id": "river-island-oversized-t-shirt-in-white-view-1-ccbb90933b",
+    "embedding_id": "59c44996fc78ff0487f95120fcd361133cae538b"
+  },
+  {
+    "faiss_row": 501,
+    "item_id": "adidas-football-tiro-26-shorts-in-black-view-1-0c56e77eac",
+    "embedding_id": "2f8fff0ff4363065051bef483cf1804547f2007d"
+  },
+  {
+    "faiss_row": 502,
+    "item_id": "polo-ralph-lauren-icon-logo-baseball-cap-in-branch-1-3b15c6f36a",
+    "embedding_id": "f5d43beefee909d57b2db1ef1cf174aa67f11fce"
+  },
+  {
+    "faiss_row": 503,
+    "item_id": "nike-football-academy-25-dri-fit-shorts-in-navy-an-1-6325f2a9d9",
+    "embedding_id": "61811c1aeb5302fa94fdab6b351a0b2e00b72a8a"
+  },
+  {
+    "faiss_row": 504,
+    "item_id": "new-look-knitted-polo-top-in-brown-view-2-925003fbec",
+    "embedding_id": "084c09b22255af2ac11b1b7071c040de4db1a464"
+  },
+  {
+    "faiss_row": 505,
+    "item_id": "alpha-industries-t-shirt-with-return-to-base-back-1-4ca2e108fd",
+    "embedding_id": "36f5920545bd1bd074f2b74ab87dbb3925d24a97"
+  },
+  {
+    "faiss_row": 506,
+    "item_id": "adidas-training-essentials-woven-shorts-in-black-1-3e39721577",
+    "embedding_id": "e42c829b1b5b46e7460c3dcaf60e70c439bb70f8"
+  },
+  {
+    "faiss_row": 507,
+    "item_id": "asos-design-smart-oversized-tapered-trousers-with-1-1bd802b151",
+    "embedding_id": "c36aab9c8708616e0656249d3b1c242c40ba7f07"
+  },
+  {
+    "faiss_row": 508,
+    "item_id": "asos-design-loose-straight-jeans-in-raw-wash-vie-1-0fe86d42ff",
+    "embedding_id": "408eaa66adf8ea8c03227ca5f74529d203bb645b"
+  },
+  {
+    "faiss_row": 509,
+    "item_id": "jack-jones-liam-skinny-jean-in-dark-blue-wash-vi-f311cbbd8f",
+    "embedding_id": "796dd92909b63ce0df89d8b996d5e66f765597f9"
+  },
+  {
+    "faiss_row": 510,
+    "item_id": "jj-rebel-oversized-t-shirt-in-white-view-1-73ad864ccd",
+    "embedding_id": "6300764e58a9729c19c542d223d13d4f9425ed30"
+  },
+  {
+    "faiss_row": 511,
+    "item_id": "the-north-face-1966-backprint-relaxed-t-shirt-in-b-da4ecfd1fe",
+    "embedding_id": "15edbb6c7acfab473726845cc345d78903ffcb6a"
+  },
+  {
+    "faiss_row": 512,
+    "item_id": "jack-jones-chris-straight-jeans-in-grey-wash-vie-1-91ccd22e33",
+    "embedding_id": "010bd9d1be7067fb9bad80eb68fc99b48c42eea2"
+  },
+  {
+    "faiss_row": 513,
+    "item_id": "polo-ralph-lauren-bear-graphic-sleep-trouser-in-gr-1-268da5c2a9",
+    "embedding_id": "dbc46adfb9d680f77d2ceb4b4f8c8baea4cf48e9"
+  },
+  {
+    "faiss_row": 514,
+    "item_id": "asos-design-heavyweight-tapered-fit-jogger-in-scub-cbd50a8494",
+    "embedding_id": "eab88d0cc95599dd3151c270a6fcaf197b4d3588"
+  },
+  {
+    "faiss_row": 515,
+    "item_id": "asos-design-loose-jeans-in-washed-black-with-embro-d52bafd668",
+    "embedding_id": "0fdf9068ebca97a62073b8d3d502ad01cfbb5279"
+  },
+  {
+    "faiss_row": 516,
+    "item_id": "the-north-face-glacier-100-14-zip-fleece-in-black-1-0b9a1fec94",
+    "embedding_id": "ef0a66298f40b457e1cb90a51cd154596660ac87"
+  },
+  {
+    "faiss_row": 517,
+    "item_id": "asos-collective-ac-b-254-tapered-barrel-fit-heavyw-1-2210e3a3ed",
+    "embedding_id": "14b55332cfcde8ae44cf82a11ce00028b9cf1c9b"
+  },
+  {
+    "faiss_row": 518,
+    "item_id": "nike-club-knit-shorts-in-green-view-2-5d05e6de8e",
+    "embedding_id": "1b27cee10fd55d9ba4e25085da185bfc8754a74f"
+  },
+  {
+    "faiss_row": 519,
+    "item_id": "asos-design-regular-fit-t-shirt-in-burgundy-textur-1-48fb888819",
+    "embedding_id": "b60bb770930cffdeb78e932992e78205246f38a8"
+  },
+  {
+    "faiss_row": 520,
+    "item_id": "asos-design-premium-heavyweight-oversized-sweatshi-3-cbec843255",
+    "embedding_id": "dd87efa392dc0e9929637aad4acbbdcdf4f697cb"
+  },
+  {
+    "faiss_row": 521,
+    "item_id": "asos-design-relaxed-half-zip-sweatshirt-with-cut-s-a6d40d1bda",
+    "embedding_id": "229cff3c669d6882986d542b88b2e301de841eb7"
+  },
+  {
+    "faiss_row": 522,
+    "item_id": "4505-icon-5-inch-quick-dry-training-shorts-with-zi-1-484d1e2518",
+    "embedding_id": "87a4d9930be7caad7aef1abf5522826e1661fd89"
+  },
+  {
+    "faiss_row": 523,
+    "item_id": "the-north-face-class-v-pathfinder-logo-shorts-in-n-1-00e36c1940",
+    "embedding_id": "47205eb86be5c4a9ae4d7ba66f8de194851daa99"
+  },
+  {
+    "faiss_row": 524,
+    "item_id": "new-era-ny-yankees-9forty-essential-cap-in-red-v-375bc84888",
+    "embedding_id": "1ba910c7c94e060a8833657e77ecba7baf19f45c"
+  },
+  {
+    "faiss_row": 525,
+    "item_id": "nike-tech-fleece-reflective-joggers-in-dark-green-1-8bf82cf156",
+    "embedding_id": "139c19e0c74f468917b8a23e88c96eabb273d3f6"
+  },
+  {
+    "faiss_row": 526,
+    "item_id": "asos-design-tapered-chinos-in-navy-view-2-5bf5120fd5",
+    "embedding_id": "869a5eefd590ee1b5d6a281ef66ce65ed7bf5435"
+  },
+  {
+    "faiss_row": 527,
+    "item_id": "jack-jones-chino-trousers-in-dusty-olive-view-2-0db9f82000",
+    "embedding_id": "ec2a9aa9be2a7363c993f1659e0c0424cc682b73"
+  },
+  {
+    "faiss_row": 528,
+    "item_id": "asos-design-smart-cotton-rich-regular-chino-shorts-1-e7870d8d23",
+    "embedding_id": "275d9d0c20f11e4b3ce7ecf5fe1f8cb55fb6821d"
+  },
+  {
+    "faiss_row": 529,
+    "item_id": "allsaints-ayedee-analogue-graphic-print-t-shirt-wi-1-6fe4007ccd",
+    "embedding_id": "a31eb2308d04b44255f3fcb84115463d7cf55459"
+  },
+  {
+    "faiss_row": 530,
+    "item_id": "asos-design-baggy-jeans-in-washed-black-view-2-3fbc85425d",
+    "embedding_id": "3caa0586047d89a36df3e318ea5c1ede36b1450c"
+  },
+  {
+    "faiss_row": 531,
+    "item_id": "jack-jones-dave-super-baggy-jeans-in-grey-view-2-ae353fbf40",
+    "embedding_id": "de9168f7444a673e051bfa673384c4c295e2c089"
+  },
+  {
+    "faiss_row": 532,
+    "item_id": "asos-design-heavyweight-oversized-half-sleeve-reve-56a76f33f7",
+    "embedding_id": "bcb54e73bcb7a8dd6ad06de9ea42a959506bd846"
+  },
+  {
+    "faiss_row": 533,
+    "item_id": "asos-design-smart-skinny-fit-trousers-in-black-v-1-5b4096353d",
+    "embedding_id": "2383698e1e6a77b452e34810b2cb661565968680"
+  },
+  {
+    "faiss_row": 534,
+    "item_id": "asos-design-tapered-jeans-in-black-view-1-8b11199d39",
+    "embedding_id": "1bf5b7f423cb3628635a805d6b9902c13ee8264e"
+  },
+  {
+    "faiss_row": 535,
+    "item_id": "nike-football-academy-25-dri-fit-shorts-in-navy-an-eb5d61fad0",
+    "embedding_id": "eceac37c42cd91575c31aff677b7106c76d27b1c"
+  },
+  {
+    "faiss_row": 536,
+    "item_id": "asos-design-smart-wide-leg-trousers-in-stone-vie-1-b5a52dd47e",
+    "embedding_id": "6ec5f5e3a44e0fd16d73a52ca40178581d8ca0fd"
+  },
+  {
+    "faiss_row": 537,
+    "item_id": "asos-design-smart-oversized-tapered-trousers-with-b24bc1339a",
+    "embedding_id": "c162320b39058a3f39d096a09e0d48c24c95a3f4"
+  },
+  {
+    "faiss_row": 538,
+    "item_id": "asos-design-premium-heavyweight-co-ord-wide-leg-jo-1-17c521129d",
+    "embedding_id": "73ff2d321e4e8a882d38da78c1d4bdb2c1d99b99"
+  },
+  {
+    "faiss_row": 539,
+    "item_id": "asos-collective-super-heavyweight-t-shirt-in-black-1-15d83b574d",
+    "embedding_id": "1f5f29e9e2548b48d48c52936669203396376b9b"
+  },
+  {
+    "faiss_row": 540,
+    "item_id": "adidas-originals-boucle-firebird-track-top-in-brow-1-ff85008747",
+    "embedding_id": "0bf248f7fadb1c61e8cff2aa8f121816a8be6cc7"
+  },
+  {
+    "faiss_row": 541,
+    "item_id": "4505-active-base-layer-quick-dry-running-half-tigh-1-fa334b0ecd",
+    "embedding_id": "c254e108758b71e8b2035737b12c5f298aa733d9"
+  },
+  {
+    "faiss_row": 542,
+    "item_id": "new-era-ny-yankees-9forty-colourblock-cap-with-con-e3e373a02a",
+    "embedding_id": "4ce8bfd98e9672f8c6fd1970aecf725beabc5084"
+  },
+  {
+    "faiss_row": 543,
+    "item_id": "asos-design-premium-heavyweight-oversized-sweatshi-71ef87cb58",
+    "embedding_id": "51df73e19462322b07283a7facb7533361de7a69"
+  },
+  {
+    "faiss_row": 544,
+    "item_id": "4505-icon-7-inch-quick-dry-training-cargo-shorts-w-788f37ad05",
+    "embedding_id": "26d8236b647ca1e843195dfa00c6853872aaed19"
+  },
+  {
+    "faiss_row": 545,
+    "item_id": "asos-design-slim-suit-trousers-in-navy-micro-textu-1-69ca82a4d9",
+    "embedding_id": "230d9d8e15c368be67c90e5b8c6aa348ef2480e3"
+  },
+  {
+    "faiss_row": 546,
+    "item_id": "asos-design-heavyweight-oversized-shorts-400gsm-in-9852ece15a",
+    "embedding_id": "c9fdc13585db7084c7e15464a89fc7f009dd526f"
+  },
+  {
+    "faiss_row": 547,
+    "item_id": "asos-design-straight-leg-jeans-in-black-view-1-157a71227d",
+    "embedding_id": "ead1e7df0a2fce84d4c955c964ca91a766bde8ab"
+  },
+  {
+    "faiss_row": 548,
+    "item_id": "adidas-originals-classic-track-top-in-red-view-2-b40f51426f",
+    "embedding_id": "21e5ec47cab9d699b8bb017a86384ff96c526d1c"
+  },
+  {
+    "faiss_row": 549,
+    "item_id": "asos-design-heavyweight-tapered-jogger-in-scuba-st-b732e0c8a0",
+    "embedding_id": "9b56cb8682dccce69ad9edd6a85733c60bd752ae"
+  },
+  {
+    "faiss_row": 550,
+    "item_id": "jack-jones-dave-super-baggy-jeans-in-grey-view-1-e8724da779",
+    "embedding_id": "5ea397bc633a80fd158091bd6c714cf042ca116f"
+  },
+  {
+    "faiss_row": 551,
+    "item_id": "farah-elm-straight-leg-twill-chino-trousers-in-nav-cabe5df492",
+    "embedding_id": "1ce1519448b703ee953de693f50eea285339ad0c"
+  },
+  {
+    "faiss_row": 552,
+    "item_id": "asos-design-chunky-sliders-in-black-view-2-df2e63bd37",
+    "embedding_id": "ed5663684a4bab1458a8db517e96c8fba29311fc"
+  },
+  {
+    "faiss_row": 553,
+    "item_id": "asos-design-slim-suit-trousers-in-navy-micro-textu-1e94390699",
+    "embedding_id": "0dbc0798482f582e634faba10c9d79b3f4beef67"
+  },
+  {
+    "faiss_row": 554,
+    "item_id": "asos-design-premium-heavyweight-extreme-oversized-6269be395c",
+    "embedding_id": "feff6637532107c6bef800b0bd338346a53fb025"
+  },
+  {
+    "faiss_row": 555,
+    "item_id": "asos-design-smart-pleated-oversized-bermuda-shorts-9c819adc48",
+    "embedding_id": "3735c7cfd8fadbb284128e33e30c7a41c512762f"
+  },
+  {
+    "faiss_row": 556,
+    "item_id": "jj-rebel-5-pack-ribbed-socks-in-white-view-2-b271d66c87",
+    "embedding_id": "cb2d76b643461355284c17ba01e761f4e950e482"
+  },
+  {
+    "faiss_row": 557,
+    "item_id": "carhartt-wip-american-script-t-shirt-in-beige-vi-1-5d3ab29104",
+    "embedding_id": "65995fbdac5b5dcba8b2cce7768062c5b9a005f3"
+  },
+  {
+    "faiss_row": 558,
+    "item_id": "4505-icon-heavyweight-cotton-oversized-t-shirt-wit-1-18b0c4795a",
+    "embedding_id": "0824cca4d84da7f73a4e97067fc5750befdafcaa"
+  },
+  {
+    "faiss_row": 559,
+    "item_id": "adidas-originals-spacer-hoodie-in-black-view-2-201afc4ffb",
+    "embedding_id": "d05bbd98afac7c1ac30d6f936e681a68a2eabf82"
+  },
+  {
+    "faiss_row": 560,
+    "item_id": "new-look-pique-pintuck-joggers-co-ord-in-navy-vi-1-c70fa6cb5a",
+    "embedding_id": "47a690883a2210d84ce1bcff5fe915ec2ba4bf45"
+  },
+  {
+    "faiss_row": 561,
+    "item_id": "asos-design-spray-on-jeans-with-power-stretch-in-b-1-207fcc5fef",
+    "embedding_id": "da65c4ce14fae52a76be56e6f29333bf90b4e536"
+  },
+  {
+    "faiss_row": 562,
+    "item_id": "asos-design-smart-regular-shorts-in-stone-view-1-01443b8ebd",
+    "embedding_id": "f77e67c761401ee9a111c40339029cbfd9db944b"
+  },
+  {
+    "faiss_row": 563,
+    "item_id": "the-north-face-base-camp-ii-flip-flops-in-black-1-3197bd8a25",
+    "embedding_id": "4f609e88d710991e89a884a1c0a14c8cb31a1298"
+  },
+  {
+    "faiss_row": 564,
+    "item_id": "jack-jones-chris-straight-jeans-in-grey-wash-vie-20d184c40f",
+    "embedding_id": "78f9312a7c6215f6d33dfdda9e3e4ab48df0bda3"
+  },
+  {
+    "faiss_row": 565,
+    "item_id": "hollister-icon-logo-t-shirt-in-white-view-2-a86c8da489",
+    "embedding_id": "93a229967db8171ed59c733506d085c13724cd9b"
+  },
+  {
+    "faiss_row": 566,
+    "item_id": "asos-design-smart-pleated-wide-leg-trousers-in-bla-38ae68e5c3",
+    "embedding_id": "dc3d2a30cfcb286dc441e1c5474cb2f208d685c0"
+  },
+  {
+    "faiss_row": 567,
+    "item_id": "asos-design-oversized-drop-shoulder-jersey-bomber-6457d8abd8",
+    "embedding_id": "f41cb30d04107d425ddb830f775bbffb64d6ecbc"
+  },
+  {
+    "faiss_row": 568,
+    "item_id": "asos-design-smart-relaxed-tapered-leg-trousers-in-1-cad959fdf2",
+    "embedding_id": "bb0b78914b1b9ace92dbc2c9ec7c341aa46b388a"
+  },
+  {
+    "faiss_row": 569,
+    "item_id": "asos-design-heavyweight-oversized-ribbed-sweatshir-1-cc745347aa",
+    "embedding_id": "77ae70fdcdfc2a4537fa174a88fe6a73c75c3e31"
+  },
+  {
+    "faiss_row": 570,
+    "item_id": "asos-design-premium-heavyweight-loose-fit-jogger-i-6528499d7e",
+    "embedding_id": "799dec823149f27964e403d75c16c7d1cbff823a"
+  },
+  {
+    "faiss_row": 571,
+    "item_id": "asos-collective-ac-b-254-tapered-barrel-fit-heavyw-28030e20a1",
+    "embedding_id": "33423cd05100e5e40d9a87fe4bdec2fc3c6371c9"
+  },
+  {
+    "faiss_row": 572,
+    "item_id": "asos-design-straight-jeans-in-washed-black-view-1-3af395d410",
+    "embedding_id": "b97d6d740cd3162299ddc0c5a198edfc0208d19b"
+  },
+  {
+    "faiss_row": 573,
+    "item_id": "polo-ralph-lauren-sports-capsule-logo-baseball-cap-a56e685fa6",
+    "embedding_id": "0f3f0207f89932b024d5679b6e66571092209b15"
+  },
+  {
+    "faiss_row": 574,
+    "item_id": "4505-muscle-fit-training-tank-with-quick-dry-in-bl-9055a11f83",
+    "embedding_id": "be0460c3196495047e12d3803d6cbd0f873f2b2d"
+  },
+  {
+    "faiss_row": 575,
+    "item_id": "the-north-face-1966-flora-backprint-relaxed-t-shir-1-a38e393fdd",
+    "embedding_id": "fb4c520e353d5482c9c6f30b2233055de6b5b81c"
+  },
+  {
+    "faiss_row": 576,
+    "item_id": "asos-design-smart-wide-leg-flannel-trousers-with-f-359864223c",
+    "embedding_id": "5cc6ffd7aeaa919015835a13e2152dfbf3bda424"
+  },
+  {
+    "faiss_row": 577,
+    "item_id": "jj-rebel-luke-slim-fit-jeans-in-black-view-2-099a36cd36",
+    "embedding_id": "aab1ccedf5fbf6e755a3fbaee1e17377f97dc57f"
+  },
+  {
+    "faiss_row": 578,
+    "item_id": "new-look-straight-leg-joggers-in-grey-marl-view-9fa925d2ef",
+    "embedding_id": "06606323feb75a66bfafa27febdc7d6e726e2243"
+  },
+  {
+    "faiss_row": 579,
+    "item_id": "adidas-training-adilette-aqua-slides-in-black-vi-0457469591",
+    "embedding_id": "c462d631aefd00e2aaebe64866cbee34a8dd1dd5"
+  },
+  {
+    "faiss_row": 580,
+    "item_id": "weekday-pull-on-linen-trousers-in-black-exclusive-1-664b41ae6b",
+    "embedding_id": "d240d4fa335187724b8237e8b94bb40f822edc71"
+  },
+  {
+    "faiss_row": 581,
+    "item_id": "the-north-face-essential-center-logo-t-shirt-in-be-1-79227b81ca",
+    "embedding_id": "b833395ddca4c0f2b64ba66f7433737f06aa4488"
+  },
+  {
+    "faiss_row": 582,
+    "item_id": "nike-club-knit-shorts-in-green-view-1-d24df99622",
+    "embedding_id": "52feccf033afa3eb52c735cfe3cb5ff2e14ea1ff"
+  },
+  {
+    "faiss_row": 583,
+    "item_id": "new-look-longline-mac-with-cord-collar-in-dark-kha-6718c99c4a",
+    "embedding_id": "7a669028473ca53fbb8000a1f0b95f7175587851"
+  },
+  {
+    "faiss_row": 584,
+    "item_id": "asos-design-tapered-jogger-in-navy-view-1-b9744acf68",
+    "embedding_id": "8ef0a2ba22203f5a693788684df51b6f40b9254d"
+  },
+  {
+    "faiss_row": 585,
+    "item_id": "only-sons-tye-loose-tapered-fit-jeans-in-light-was-1-9f5d0acf83",
+    "embedding_id": "a02fb37fa84d5dd207973397623937ea71226816"
+  },
+  {
+    "faiss_row": 586,
+    "item_id": "asos-design-smart-regular-shorts-in-black-view-1-a52ae23e04",
+    "embedding_id": "936e4dec9190a975df5af5294d6fde7865d2e1ec"
+  },
+  {
+    "faiss_row": 587,
+    "item_id": "4505-7-woven-training-shorts-with-elastic-waist-ba-2-509c8d7176",
+    "embedding_id": "4ca26ed27ebab959a9f3dfc9e24d8d65cc72c7a5"
+  },
+  {
+    "faiss_row": 588,
+    "item_id": "4505-5-running-short-with-elastic-waist-band-and-p-1-d882a21f85",
+    "embedding_id": "d145394af72424de73daaeb8c514ea6f5e3065f0"
+  },
+  {
+    "faiss_row": 589,
+    "item_id": "asos-design-smart-wide-leg-flannel-trousers-with-f-1-d2ccef9c7a",
+    "embedding_id": "067604b7852c24f387bfcafba559e87a974138c4"
+  },
+  {
+    "faiss_row": 590,
+    "item_id": "the-north-face-logo-twist-relaxed-t-shirt-in-black-1-c11848251b",
+    "embedding_id": "df6ccd1c7dbaad775e5be8e07ac73ed49b473eae"
+  },
+  {
+    "faiss_row": 591,
+    "item_id": "threadbare-drawcord-waist-swim-shorts-in-sage-gree-afd9c2b664",
+    "embedding_id": "e6f6ea2d52b9ca09dbed25050340961e0d3e40de"
+  },
+  {
+    "faiss_row": 592,
+    "item_id": "jj-rebel-luke-slim-fit-jeans-in-black-view-1-54d0a03c99",
+    "embedding_id": "21cb01a18dcd7cbd5f5b46d90da384588dc0052a"
+  },
+  {
+    "faiss_row": 593,
+    "item_id": "lacoste-stripe-knitted-short-sleeve-polo-jumper-in-6857ee9771",
+    "embedding_id": "582d8c5e182729864022d8b5aba4a5bd668d26cd"
+  },
+  {
+    "faiss_row": 594,
+    "item_id": "4505-7-woven-training-shorts-with-elastic-waist-ba-3-f437c98c2e",
+    "embedding_id": "a6a7b061bf28e563857997bf37162418feb4f4ad"
+  },
+  {
+    "faiss_row": 595,
+    "item_id": "polo-ralph-lauren-prepsters-icon-logo-stretch-twil-e39ab1371b",
+    "embedding_id": "4784178d083781c8b7c5d84959a4cd1b4d49a4e3"
+  },
+  {
+    "faiss_row": 596,
+    "item_id": "new-look-muscle-fit-ribbed-t-shirt-in-white-view-9da979a8cf",
+    "embedding_id": "00e9cda79cc3d3beadb6fd90705cc5ad3afb042c"
+  },
+  {
+    "faiss_row": 597,
+    "item_id": "new-era-ny-yankees-9forty-league-essential-cap-in-1-1d2012a6bf",
+    "embedding_id": "c1ca88dc185ef50b7f7e0790117753cb2ecd129b"
+  },
+  {
+    "faiss_row": 598,
+    "item_id": "asos-design-straight-cargos-in-slubby-twill-in-kha-1-ba65aae035",
+    "embedding_id": "50f6eb37db21669322da2497ea13a5ae8972b443"
+  },
+  {
+    "faiss_row": 599,
+    "item_id": "asos-design-smart-pleated-loose-leg-trousers-in-bl-1bdef363cf",
+    "embedding_id": "4b930311bc3ef21cd3e43ffd90c5bc0020fe7765"
+  },
+  {
+    "faiss_row": 600,
+    "item_id": "asos-design-relaxed-tapered-suit-trousers-in-dark-6692cba3de",
+    "embedding_id": "3ea868b2fc55152edd374c54939c6be3cfa8d64f"
+  },
+  {
+    "faiss_row": 601,
+    "item_id": "asos-design-regular-fit-t-shirt-in-dark-green-text-774cae0aae",
+    "embedding_id": "2b55b22c081ec442c163e5fd7f60f7c2c0156ed5"
+  },
+  {
+    "faiss_row": 602,
+    "item_id": "asos-design-washable-wool-skinny-suit-trousers-in-547d3b4607",
+    "embedding_id": "0463b8b5ae11efb71c8ada69f348f53b5a76cb2e"
+  },
+  {
+    "faiss_row": 603,
+    "item_id": "4505-icon-7-inch-quick-dry-training-shorts-with-zi-1-47cb003d70",
+    "embedding_id": "9d1db8454b257db821c33f0d8d9b37bce4fd4b04"
+  },
+  {
+    "faiss_row": 604,
+    "item_id": "asos-design-premium-heavyweight-wide-leg-jogger-in-2-bf216c168a",
+    "embedding_id": "5bdb488a3982a8fea78eff2b10191944e0c0265d"
+  },
+  {
+    "faiss_row": 605,
+    "item_id": "polo-ralph-lauren-prepsters-icon-logo-stretch-twil-1-67865d7cf9",
+    "embedding_id": "434edc2f4133522b154b62db69a0b8e75ea01381"
+  },
+  {
+    "faiss_row": 606,
+    "item_id": "hollister-baggy-jorts-in-mid-blue-wash-view-2-b7a04e6284",
+    "embedding_id": "f3552dbc434c569ba3764d37c2b4ff89e6077f9d"
+  },
+  {
+    "faiss_row": 607,
+    "item_id": "new-look-regular-t-shirt-in-white-view-1-4bdf431b7c",
+    "embedding_id": "bd73ba8cbe2df95bb6ed5f590d04d6c244bcf5db"
+  },
+  {
+    "faiss_row": 608,
+    "item_id": "asos-design-wrap-sunglasses-in-grey-crystal-frame-1-b89b9b3686",
+    "embedding_id": "efcfa5f94ba4b6a633364c286f5faf0a54f7bec8"
+  },
+  {
+    "faiss_row": 609,
+    "item_id": "asos-design-tapered-suit-trousers-in-black-view-6d8b8e23f0",
+    "embedding_id": "20bcc9d5e73f997f6a54c6d6253275faa8e4c06b"
+  },
+  {
+    "faiss_row": 610,
+    "item_id": "asos-design-smart-relaxed-tapered-leg-trousers-in-3e230b13a3",
+    "embedding_id": "a15367062d1af445c0e33e29066ac0674f4cf118"
+  },
+  {
+    "faiss_row": 611,
+    "item_id": "calvin-klein-jeans-badge-terry-shorts-in-cream-v-1-8c18964917",
+    "embedding_id": "946644ca91efe6c4fc24d60662e9800f8a3aeed7"
+  },
+  {
+    "faiss_row": 612,
+    "item_id": "under-armour-challenger-training-bottoms-in-black-6790d0e716",
+    "embedding_id": "d1b818cbe82752571a3d472eded0647e05b6250b"
+  },
+  {
+    "faiss_row": 613,
+    "item_id": "the-north-face-nuptse-down-puffer-parka-jacket-in-cd4f91ac0f",
+    "embedding_id": "67e6d9f5b99ccec625e9d6589f03edfde23f4986"
+  },
+  {
+    "faiss_row": 614,
+    "item_id": "topman-circular-design-rigid-baggy-jean-in-washed-fb0aa9d716",
+    "embedding_id": "3eb15985621c87d4d25793ac665049747e0324a3"
+  },
+  {
+    "faiss_row": 615,
+    "item_id": "the-north-face-1966-motion-backprint-relaxed-t-shi-1-88fdb26775",
+    "embedding_id": "824464fc61c3d40b11010d9727217ac45e894234"
+  },
+  {
+    "faiss_row": 616,
+    "item_id": "asos-design-premium-heavyweight-relaxed-jogger-in-8cd3389a97",
+    "embedding_id": "3e7109fd9e467af6bdc07616b54f7cddc3f706fe"
+  },
+  {
+    "faiss_row": 617,
+    "item_id": "asos-design-heavyweight-oversized-ribbed-sweatshir-1547326c22",
+    "embedding_id": "6cd2676534ea395ea08830805d1fd8d80dfde740"
+  },
+  {
+    "faiss_row": 618,
+    "item_id": "adidas-originals-boucle-firebird-track-pants-in-bl-7002ecd856",
+    "embedding_id": "530d7c78ed1bba002ad204bf624bb91a5c2b26e8"
+  },
+  {
+    "faiss_row": 619,
+    "item_id": "adidas-training-adilette-aqua-slides-in-black-vi-1-73a275c089",
+    "embedding_id": "4dace452389f591b8b35406524c64c7aeca2cd1c"
+  },
+  {
+    "faiss_row": 620,
+    "item_id": "asos-design-smart-pleated-wide-leg-trousers-in-bla-1-89b9bb5ceb",
+    "embedding_id": "6a6475f05473e79d4a645d7c20758bdabdee2ddc"
+  },
+  {
+    "faiss_row": 621,
+    "item_id": "threadbare-drawcord-waist-swim-shorts-in-sage-gree-1-cd696cb83d",
+    "embedding_id": "ac09bfee1207da10cb145d99940e58057c4beb5d"
+  },
+  {
+    "faiss_row": 622,
+    "item_id": "asos-design-relaxed-knitted-notch-neck-polo-with-f-3c2790114b",
+    "embedding_id": "bb5d801eb809879729f16a42f45869021ee435b9"
+  },
+  {
+    "faiss_row": 623,
+    "item_id": "adidas-training-washed-dad-cap-in-faded-black-vi-c7b3bcc71b",
+    "embedding_id": "a6a754ea91b18a2d2567cf415ce6a774e8d6dd2a"
+  },
+  {
+    "faiss_row": 624,
+    "item_id": "calvin-klein-essential-monologo-slides-in-black-02471733eb",
+    "embedding_id": "94edff9bdf4858124360a636849f9b90080a33a4"
+  },
+  {
+    "faiss_row": 625,
+    "item_id": "carhartt-wip-cole-cargo-relaxed-fit-trousers-in-kh-1de6f16a60",
+    "embedding_id": "f8ab8cbfbc1489a7355a476a03784eaf6b9c7f73"
+  },
+  {
+    "faiss_row": 626,
+    "item_id": "nike-striped-tapered-joggers-in-navy-view-1-b4c26167bc",
+    "embedding_id": "300d453a9b7bf06b3cad6f40f7897f9e7a920fa2"
+  },
+  {
+    "faiss_row": 627,
+    "item_id": "under-armour-challenger-training-bottoms-in-black-a08520938f",
+    "embedding_id": "1745a91d6f87628c0e1764ef3fd1f34c9c7ce4f0"
+  },
+  {
+    "faiss_row": 628,
+    "item_id": "asos-design-straight-cargos-in-slubby-twill-in-kha-60e1137232",
+    "embedding_id": "ca959381f7f0b5f7b98df9959949a0cf7ef60c79"
+  },
+  {
+    "faiss_row": 629,
+    "item_id": "nike-tech-fleece-joggers-in-black-view-1-d5ff5f254f",
+    "embedding_id": "6e41aa346d7330795953500c04b3ae3c7d2d302d"
+  },
+  {
+    "faiss_row": 630,
+    "item_id": "jack-jones-hooded-puffer-jacket-in-sand-view-2-a8b175c6de",
+    "embedding_id": "617070b8b3bb3fb7d230274106ee2da07e5e532b"
+  },
+  {
+    "faiss_row": 631,
+    "item_id": "asos-design-heavyweight-tapered-joggers-with-fixed-1-092d2c9739",
+    "embedding_id": "30f5250c253b92e72b10b1b2ec03dc5f1ca7ce87"
+  },
+  {
+    "faiss_row": 632,
+    "item_id": "abercrombie-fitch-ypb-fleece-cinch-hem-joggers-in-3899b5d26a",
+    "embedding_id": "d7e1bbccc2a90a0a1105a3a49d8f8b7f9c272b95"
+  },
+  {
+    "faiss_row": 633,
+    "item_id": "asos-design-oversized-textured-check-shirt-in-blue-1-9fb01a8c2d",
+    "embedding_id": "bdcdd86fcb4147ef79eea6cfcb9ce34322ce726a"
+  },
+  {
+    "faiss_row": 634,
+    "item_id": "the-north-face-logo-twist-relaxed-t-shirt-in-off-w-1-d63fe8972c",
+    "embedding_id": "4ed8fd93520dcaf4813be88a5633a321beca8911"
+  },
+  {
+    "faiss_row": 635,
+    "item_id": "farah-elm-straight-leg-twill-chino-trousers-in-nav-1-b29778f26f",
+    "embedding_id": "a3a2c81e327960c675330eee05210c346d3414e1"
+  },
+  {
+    "faiss_row": 636,
+    "item_id": "asos-design-premium-heavyweight-loose-fit-jogger-i-1-8cf5436bab",
+    "embedding_id": "a2987834414ec84c1c6d4abc5030f152bd150613"
+  },
+  {
+    "faiss_row": 637,
+    "item_id": "tommy-jeans-classic-linear-back-print-t-shirt-in-b-1-d83c2297e7",
+    "embedding_id": "32cf4d62fad6719fff0c64e9da9e4ea78e439b04"
+  },
+  {
+    "faiss_row": 638,
+    "item_id": "nike-training-everyday-cushioned-3-pack-crew-socks-855f687dc2",
+    "embedding_id": "941389e3d3424ecf8b75ee3add2b356ab1ad6f39"
+  },
+  {
+    "faiss_row": 639,
+    "item_id": "4505-icon-7-inch-quick-dry-training-shorts-with-zi-f6207853a7",
+    "embedding_id": "154144d81d3a79e72e2eef4218ab511da47f4fb4"
+  },
+  {
+    "faiss_row": 640,
+    "item_id": "asos-design-essentials-slim-jogger-in-black-view-b886efb648",
+    "embedding_id": "b4627444d305da240104a0cb8bc9f02c9e4d0d67"
+  },
+  {
+    "faiss_row": 641,
+    "item_id": "nike-training-form-dri-fit-jacket-in-black-view-1-d0955b1691",
+    "embedding_id": "22e7379b0035902349869156bc04b3d0b66b18ce"
+  },
+  {
+    "faiss_row": 642,
+    "item_id": "asos-design-smart-straight-trousers-in-black-vie-02c0982685",
+    "embedding_id": "fa512ece77944664209305422bdecec66eeaacff"
+  },
+  {
+    "faiss_row": 643,
+    "item_id": "asos-design-oversized-crosshatch-textured-jersey-s-25bf6cb392",
+    "embedding_id": "84a66a23035c258fb216d7f1334cfc2544ec6f6f"
+  },
+  {
+    "faiss_row": 644,
+    "item_id": "jj-rebel-relaxed-fit-hoodie-in-ecru-view-2-4788068d6f",
+    "embedding_id": "c6ca66b706af8145e108cee4b694ac3ae24877b8"
+  },
+  {
+    "faiss_row": 645,
+    "item_id": "tommy-hilfiger-denton-essential-twill-trousers-in-04feb1074a",
+    "embedding_id": "e0d638390fd6c3812d72de75163dc1b2e15667de"
+  },
+  {
+    "faiss_row": 646,
+    "item_id": "jack-jones-loose-fit-linen-mix-trouser-in-black-a3c607d32c",
+    "embedding_id": "2f8ea4bf4c3d187c005193514bc6866e4c48937d"
+  },
+  {
+    "faiss_row": 647,
+    "item_id": "carhartt-wip-snake-camo-print-shirt-in-dark-khaki-1-20a382dc01",
+    "embedding_id": "1630be73eb600de3126d8d8a99076280af7c16ff"
+  },
+  {
+    "faiss_row": 648,
+    "item_id": "cotton-on-baggy-worker-short-in-military-view-1-d348a4d3a5",
+    "embedding_id": "fab5b3204d502cdbd98aa8ee8028d6155db412f2"
+  },
+  {
+    "faiss_row": 649,
+    "item_id": "asos-design-smart-straight-trousers-in-black-vie-1-b1f8018343",
+    "embedding_id": "e33a8aa2de610e31b6b0c11b39e2887b4e08452e"
+  },
+  {
+    "faiss_row": 650,
+    "item_id": "asos-design-premium-heavyweight-oversized-jogger-i-a62bef9a6b",
+    "embedding_id": "f50a1b90b227e2f2d687ce0d7a243488c2ea7a6a"
+  },
+  {
+    "faiss_row": 651,
+    "item_id": "asos-design-spray-on-jeans-with-power-stretch-in-b-7346084ecf",
+    "embedding_id": "963a2f4748d89b7c7dbe0333869fef98ca31ddca"
+  },
+  {
+    "faiss_row": 652,
+    "item_id": "asos-design-loose-jeans-in-dark-wash-blue-view-1-3ba13896d1",
+    "embedding_id": "ec4a463359a96f6edff7696e9aee36f485634efd"
+  },
+  {
+    "faiss_row": 653,
+    "item_id": "new-era-ny-yankees-9forty-cap-in-green-view-2-01387c4ccb",
+    "embedding_id": "3ba0f8bbc1bd5d1da6ef22d4c406754b015b88e2"
+  },
+  {
+    "faiss_row": 654,
+    "item_id": "polo-ralph-lauren-icon-logo-baseball-cap-in-beige-cabdd6d6ca",
+    "embedding_id": "661853d80c21a064b6fcceb1c7a1a3fd48933e6d"
+  },
+  {
+    "faiss_row": 655,
+    "item_id": "new-era-ny-yankees-9forty-cap-in-black-view-1-6678302650",
+    "embedding_id": "d844083be2e2a4e876f7b8f9f195e28219284c99"
+  },
+  {
+    "faiss_row": 656,
+    "item_id": "carhartt-wip-cole-cargo-relaxed-fit-trousers-in-kh-1-13beba80f1",
+    "embedding_id": "ebff0e79a36def0a51d32ded6651a5f3aca1556a"
+  },
+  {
+    "faiss_row": 657,
+    "item_id": "nike-bubble-back-print-zip-up-hoodie-in-grey-vie-1-93bdac2aa3",
+    "embedding_id": "52a3cf249914fa12c2362349405eed66df289e67"
+  },
+  {
+    "faiss_row": 658,
+    "item_id": "only-sons-linen-mix-chino-short-in-light-blue-mela-1-bd07eac531",
+    "embedding_id": "cd4dd2e78e07cc28c7e76966b8a1123d9a5982ee"
+  },
+  {
+    "faiss_row": 659,
+    "item_id": "asos-design-boxy-oversized-t-shirt-with-henley-nec-24fbf62776",
+    "embedding_id": "673f6c89127d52f1cf2a79af60923267021fa926"
+  },
+  {
+    "faiss_row": 660,
+    "item_id": "tommy-jeans-outdoor-graphic-chest-logo-t-shirt-in-1-72b57a70d8",
+    "embedding_id": "85c1ffe364ae48c7eff2dfa8ddadfbec846f45e3"
+  },
+  {
+    "faiss_row": 661,
+    "item_id": "jack-jones-dave-super-baggy-jeans-in-blue-view-2-6411c9d2c2",
+    "embedding_id": "62b161ec38e37a7ee06bfb0d5ab71b0d2c38c8a0"
+  },
+  {
+    "faiss_row": 662,
+    "item_id": "jack-jones-clark-regular-fit-jeans-in-mid-blue-v-088fe3bdfd",
+    "embedding_id": "99db0322b0ccf90b3d59833b24148483c15a1a93"
+  },
+  {
+    "faiss_row": 663,
+    "item_id": "asos-design-relaxed-tapered-jeans-in-dark-wash-blu-1-f89a0384a1",
+    "embedding_id": "f36cca2b77cc624ee201891df1c47baaa0ec11e1"
+  },
+  {
+    "faiss_row": 664,
+    "item_id": "asos-design-essentials-tapered-jogger-in-black-v-1-e5e67bf944",
+    "embedding_id": "f8f7c985d541d1608c8f51f577b8f13baa3a68ab"
+  },
+  {
+    "faiss_row": 665,
+    "item_id": "adidas-originals-the-first-track-top-in-white-and-8fde389ab0",
+    "embedding_id": "7f6002c1267334d59712d852c1c12f75f33212e4"
+  },
+  {
+    "faiss_row": 666,
+    "item_id": "asos-design-chunky-sliders-in-brown-view-2-f3a216b58c",
+    "embedding_id": "bf03ac00b08502478feea8cbcb66bdfc67f83467"
+  },
+  {
+    "faiss_row": 667,
+    "item_id": "4505-7-woven-training-shorts-with-elastic-waist-ba-1-b4071a7e6b",
+    "embedding_id": "05dab327c561af41da168983f7eacdc1a3cc50db"
+  },
+  {
+    "faiss_row": 668,
+    "item_id": "alpha-industries-utility-gilet-in-stone-view-2-c0d317dc05",
+    "embedding_id": "c2c30e4e7a5cc41b6846cd5311a454e35443a06f"
+  },
+  {
+    "faiss_row": 669,
+    "item_id": "asos-design-essentials-tapered-jogger-in-black-v-0cd251a490",
+    "embedding_id": "145d8b032be1dd3804ce3a8705144c2c634b686a"
+  },
+  {
+    "faiss_row": 670,
+    "item_id": "asos-design-coach-jacket-with-contrast-borg-collar-1-3eb9a7192d",
+    "embedding_id": "c3328b1b757e8ef0c63e8e2174d774c1b0cd241e"
+  },
+  {
+    "faiss_row": 671,
+    "item_id": "new-look-longline-mac-with-cord-collar-in-dark-kha-1-fc9b59c303",
+    "embedding_id": "d39ae7ab01a232f96f57845c3879f5aadb7736f1"
+  },
+  {
+    "faiss_row": 672,
+    "item_id": "asos-design-slim-jeans-in-mid-wash-blue-view-1-e8467dc8de",
+    "embedding_id": "45853e7eed2ddaf80eb18d4bf4e55c5ebd844cbc"
+  },
+  {
+    "faiss_row": 673,
+    "item_id": "jack-jones-clark-straight-fit-jeans-in-black-vie-5e6f624ff0",
+    "embedding_id": "50ece22ff2b5016299cd3ebe157375d9d449b791"
+  },
+  {
+    "faiss_row": 674,
+    "item_id": "jj-rebel-5-pack-ribbed-socks-in-white-view-1-20ffcf67a5",
+    "embedding_id": "db23de512a6ec2c1b08748131a9594d888ce0753"
+  },
+  {
+    "faiss_row": 675,
+    "item_id": "calvin-klein-jeans-badge-terry-shorts-in-cream-v-f13b5bd95f",
+    "embedding_id": "b4c101dbe99b9b1abc70605117be96d5cd693a65"
+  },
+  {
+    "faiss_row": 676,
+    "item_id": "asos-design-smart-slim-shorts-in-stone-view-1-57dfab9b2f",
+    "embedding_id": "a17a2edee48668cb9f50473d86170e120707becc"
+  },
+  {
+    "faiss_row": 677,
+    "item_id": "asos-design-nylon-crossbody-bag-in-black-view-2-495636520f",
+    "embedding_id": "8001b0f0bf827cf8e77ceb54f7be916b5f479c58"
+  },
+  {
+    "faiss_row": 678,
+    "item_id": "nike-club-fleece-jacket-in-dark-green-view-2-8cbb02af6c",
+    "embedding_id": "03e1e9a8c62723af5c3cddd7cf3096e04abf58ad"
+  },
+  {
+    "faiss_row": 679,
+    "item_id": "asos-design-skinny-jeans-in-dark-wash-blue-view-1-5116461bd0",
+    "embedding_id": "1b2a2c438626968e4c13e31180c407ac062444fd"
+  },
+  {
+    "faiss_row": 680,
+    "item_id": "carhartt-wip-label-zip-through-hoodie-in-black-v-1-b737bf0ecc",
+    "embedding_id": "77161524181137ec9e91535d224e682e49d2c302"
+  },
+  {
+    "faiss_row": 681,
+    "item_id": "weekday-standard-fit-vest-tank-top-in-white-view-1-52d5413bfd",
+    "embedding_id": "4382a345b48ebb96b538b68932f7828ce9201e60"
+  },
+  {
+    "faiss_row": 682,
+    "item_id": "asos-design-boxy-oversized-shirt-in-beige-herringb-1-19e8268ae2",
+    "embedding_id": "7027090242bec0ca7a90bf79a5c9a7c16db626aa"
+  },
+  {
+    "faiss_row": 683,
+    "item_id": "adidas-originals-three-stripe-shorts-in-black-vi-1-a428f147d7",
+    "embedding_id": "357d0a74ac55e50600cf50a0b4a84d1bf925fa64"
+  },
+  {
+    "faiss_row": 684,
+    "item_id": "asos-design-heavyweight-oversized-half-sleeve-reve-1-d4444a0eaa",
+    "embedding_id": "ba779890b1fe31d9f6a45f8a84bf8c9a8b890077"
+  },
+  {
+    "faiss_row": 685,
+    "item_id": "asos-design-heavyweight-extreme-oversized-t-shirt-1-1bf9edd3d2",
+    "embedding_id": "13cfb2df2f85e1a666503e4f4356e34c887f424f"
+  },
+  {
+    "faiss_row": 686,
+    "item_id": "dickies-13-inch-loose-jean-shorts-in-khaki-tinted-9b718a76a9",
+    "embedding_id": "176cd2a2574fa4d0b4397ffcadfef5c616c796b9"
+  },
+  {
+    "faiss_row": 687,
+    "item_id": "asos-design-premium-heavyweight-oversized-jogger-i-1-ceec3fee80",
+    "embedding_id": "c4df7196dc52d6a0ca62f66b7a74efa71bc922ce"
+  },
+  {
+    "faiss_row": 688,
+    "item_id": "kingsley-ryan-crystal-pack-of-2-stud-earrings-in-s-1-cd29c831ce",
+    "embedding_id": "d647aa83fae0b485ddce1fa452bead36a5069ca2"
+  },
+  {
+    "faiss_row": 689,
+    "item_id": "jack-jones-chris-straight-rigid-jeans-in-light-blu-4ef4baf41f",
+    "embedding_id": "0584c34bf0c2f0905b5266156b8b6126fc6dc637"
+  },
+  {
+    "faiss_row": 690,
+    "item_id": "jack-jones-liam-skinny-jean-in-dark-blue-wash-vi-1-94415f32df",
+    "embedding_id": "6b37235e6f6bd30497eb5f3b12e72cf750cf5b17"
+  },
+  {
+    "faiss_row": 691,
+    "item_id": "asos-design-tapered-jeans-in-black-wash-with-stret-d12019807c",
+    "embedding_id": "59ff60603739e8171e06824c9e8e52c042a5e8ea"
+  },
+  {
+    "faiss_row": 692,
+    "item_id": "new-look-knitted-polo-in-black-view-2-d8c8d4c8aa",
+    "embedding_id": "0494db202e7c42673bd8afceb5d72b8000dd5169"
+  },
+  {
+    "faiss_row": 693,
+    "item_id": "adidas-originals-3-stripe-coach-jacket-in-stone-1-d930785243",
+    "embedding_id": "7db7bffd385edeae0788e7fa2dac0aacfff3e90a"
+  },
+  {
+    "faiss_row": 694,
+    "item_id": "fred-perry-twin-tipped-logo-polo-shirt-in-oxblood-1-76b874d47a",
+    "embedding_id": "e37ec3ae1f1c575799e976c9669fcdf279376ecc"
+  },
+  {
+    "faiss_row": 695,
+    "item_id": "jack-jones-eddie-loose-jeans-in-vintage-blue-vie-1-f053b790ae",
+    "embedding_id": "b3f0867e2754c66f0d2528d8209e4effea0cd5fa"
+  },
+  {
+    "faiss_row": 696,
+    "item_id": "asos-design-skinny-chinos-in-black-view-1-9391db73ae",
+    "embedding_id": "fe3c80f2fd35c5409f6fa14dbdb2192548926d41"
+  },
+  {
+    "faiss_row": 697,
+    "item_id": "nike-training-dri-fit-t-shirt-in-black-view-2-f86c058068",
+    "embedding_id": "2de70b2ec1707dd536bbd1a1a800d2201dc1eb79"
+  },
+  {
+    "faiss_row": 698,
+    "item_id": "asos-design-premium-heavyweight-wide-leg-jogger-in-a5eded5277",
+    "embedding_id": "6aa84a79f6d4c5d34df1272fe1b82e49e48a5c57"
+  },
+  {
+    "faiss_row": 699,
+    "item_id": "new-look-pique-pintuck-joggers-co-ord-in-navy-vi-423c85d249",
+    "embedding_id": "11c447721e7f7894bd583c604a44cee280ac5999"
+  },
+  {
+    "faiss_row": 700,
+    "item_id": "nike-running-challenger-dri-fit-7-inch-shorts-in-b-1-dd7a210b49",
+    "embedding_id": "edee8e7f93581b2744697fc3bcbcd182d38b141d"
+  },
+  {
+    "faiss_row": 701,
+    "item_id": "collusion-washed-varsity-padded-bomber-jacket-with-2523b58a58",
+    "embedding_id": "f305d2c93b5f60178183a8d8c289849dc462f379"
+  },
+  {
+    "faiss_row": 702,
+    "item_id": "adidas-originals-trefoil-essentials-joggers-in-bla-1-d154dc8a58",
+    "embedding_id": "c315a72bf3f699be55083350841bc41d26f10c4e"
+  },
+  {
+    "faiss_row": 703,
+    "item_id": "seqwl-mamun-thong-flip-flops-in-olive-view-1-5dafd475a3",
+    "embedding_id": "ff16ca0ccb63f077820d93439d54e8008bba7abc"
+  },
+  {
+    "faiss_row": 704,
+    "item_id": "asos-design-essentials-relaxed-sweatshirt-in-black-1-c088c7cf47",
+    "embedding_id": "758f454e4aaf13e76ccff2b8ae8c1074e199d45e"
+  },
+  {
+    "faiss_row": 705,
+    "item_id": "only-sons-relaxed-fit-mesh-basketball-shorts-in-bl-1-88dee4a605",
+    "embedding_id": "43c8a6819400c41623f68e023d56b9f354e2c797"
+  },
+  {
+    "faiss_row": 706,
+    "item_id": "asos-design-slim-jeans-in-mid-wash-blue-view-2-95df6ad8ed",
+    "embedding_id": "14287eb2647eb0a249e181d0b84a6d242749599e"
+  },
+  {
+    "faiss_row": 707,
+    "item_id": "calvin-klein-essential-monologo-slides-in-black-1-22a9bbe89d",
+    "embedding_id": "08fd2e744a1fa1574a24cb30d48bf1952d5d730a"
+  },
+  {
+    "faiss_row": 708,
+    "item_id": "jack-jones-clark-straight-fit-jeans-in-black-vie-1-9d6b0bf121",
+    "embedding_id": "7490d9f75988f3865bd639f81aac6b45ecda69e5"
+  },
+  {
+    "faiss_row": 709,
+    "item_id": "adidas-originals-firebird-track-pants-in-dark-grey-6170eacb39",
+    "embedding_id": "e6e136e4e5048715f9d6e08abb07bf89e158cb4a"
+  },
+  {
+    "faiss_row": 710,
+    "item_id": "jack-jones-chino-trousers-in-dusty-olive-view-1-e11d7ce8d7",
+    "embedding_id": "8cf7aa13edda3199c9492719099224b174c06808"
+  },
+  {
+    "faiss_row": 711,
+    "item_id": "the-north-face-flower-scribble-backprint-t-shirt-i-3-4f14d0628c",
+    "embedding_id": "0a9f214e9134e31e09615afa8c5ee8774784ecd3"
+  },
+  {
+    "faiss_row": 712,
+    "item_id": "jack-jones-wide-leg-jogger-with-pintuck-in-grey-ma-1-51fe629fb1",
+    "embedding_id": "c082cfb00be62d92ce4d6e5d481f66261e95eaf3"
+  },
+  {
+    "faiss_row": 713,
+    "item_id": "the-north-face-glacier-100-14-zip-fleece-in-black-27f39d466d",
+    "embedding_id": "a48a6eccf3d4ffaf0639b2e1ebd933eee5446f5a"
+  },
+  {
+    "faiss_row": 714,
+    "item_id": "under-armour-sportstyle-tricot-jogger-in-black-v-1-a0e3241a8f",
+    "embedding_id": "aedafa2560a8038a608f9bfe4d39ebe4c7cc5343"
+  },
+  {
+    "faiss_row": 715,
+    "item_id": "new-look-cargo-short-in-black-view-2-60c48a6e65",
+    "embedding_id": "d13e3cf16c7d545e18752922f5a0208249e4f1b9"
+  },
+  {
+    "faiss_row": 716,
+    "item_id": "jj-rebel-loose-jogger-co-ord-in-navy-view-1-ecccf43835",
+    "embedding_id": "a5b17326c1d594e4ccb55840aac6c486b52a77cb"
+  },
+  {
+    "faiss_row": 717,
+    "item_id": "carhartt-wip-university-script-t-shirt-in-white-bd2f401e1d",
+    "embedding_id": "823779dab6f35dfc6c6ca5d66e629ab5be57bac9"
+  },
+  {
+    "faiss_row": 718,
+    "item_id": "carhartt-wip-denim-dungarees-in-black-view-1-d569936e2e",
+    "embedding_id": "82cc845b299b74fa0b9266b02becb5cbe31f66b4"
+  },
+  {
+    "faiss_row": 719,
+    "item_id": "only-sons-printed-hoodie-in-dark-green-view-2-8312467fbe",
+    "embedding_id": "5025c7325d1b3218cf628accac9c10d24f1e282a"
+  },
+  {
+    "faiss_row": 720,
+    "item_id": "asos-design-lightweight-bomber-jacket-with-print-i-1-845a82ae69",
+    "embedding_id": "b4f3e9a65de3a3b7ad17043742620f499f9249ee"
+  },
+  {
+    "faiss_row": 721,
+    "item_id": "mango-amalfic-linen-blend-slim-fit-double-breasted-c2325ba0c9",
+    "embedding_id": "b5bdb88cd82df1dd74801fc942c0227bfa19ffcd"
+  },
+  {
+    "faiss_row": 722,
+    "item_id": "alpha-industries-side-tie-up-gilet-in-khaki-view-1-7e7e95fda4",
+    "embedding_id": "1e351b0558f80363dc090c1fd575d5910d087732"
+  },
+  {
+    "faiss_row": 723,
+    "item_id": "asos-design-loose-straight-jeans-in-black-view-1-8513d8ca40",
+    "embedding_id": "692631ac888144c5263e3728353700ceaa9627cf"
+  },
+  {
+    "faiss_row": 724,
+    "item_id": "new-look-regular-t-shirt-in-white-view-2-864cfe86c8",
+    "embedding_id": "26b8e1a1ccf0dbd60c5065a7fcad3a677a258c4a"
+  },
+  {
+    "faiss_row": 725,
+    "item_id": "asos-design-nylon-crossbody-bag-in-black-view-1-e1ad69294d",
+    "embedding_id": "462329860d8a74e6821202cf76a61e6320df841c"
+  },
+  {
+    "faiss_row": 726,
+    "item_id": "asos-design-essentials-slim-jogger-in-black-view-1-2221572c06",
+    "embedding_id": "bbd541cd4a06160e7a2e22d51e6b68dae2fa0b8b"
+  },
+  {
+    "faiss_row": 727,
+    "item_id": "adidas-originals-firebird-track-top-in-black-vie-1-eb5d5040d1",
+    "embedding_id": "84d1136a4e49ccec564b0647a685697c3b4380a6"
+  },
+  {
+    "faiss_row": 728,
+    "item_id": "topman-heavyweight-oversized-fit-zip-through-hoodi-1-af2bf3831a",
+    "embedding_id": "247241f4a6447f35210cc734f30f8c6648011ac0"
+  },
+  {
+    "faiss_row": 729,
+    "item_id": "jack-jones-zip-polo-in-navy-view-2-62e7e79a65",
+    "embedding_id": "815656e6841d67df079926da5313d2a72157cf09"
+  },
+  {
+    "faiss_row": 730,
+    "item_id": "nike-club-french-terry-cuffed-joggers-in-black-v-93347b1060",
+    "embedding_id": "d4d265515d1f4c3a257bdc36cba2274662c4f8f8"
+  },
+  {
+    "faiss_row": 731,
+    "item_id": "asos-design-tapered-jeans-in-black-view-2-c293a5f30f",
+    "embedding_id": "eea8a7a3d7cd707d9174c2b46f89836d7c9a70f2"
+  },
+  {
+    "faiss_row": 732,
+    "item_id": "asos-collective-oversized-super-heavyweight-hoodie-7f1933b655",
+    "embedding_id": "5005280d6889e1463f9158797acdf7fc7ea0d7fa"
+  },
+  {
+    "faiss_row": 733,
+    "item_id": "adidas-originals-trefoil-essentials-joggers-in-bla-bc1864e699",
+    "embedding_id": "1bd46a06bc41727a893a3f51119e335e1eb5c61f"
+  },
+  {
+    "faiss_row": 734,
+    "item_id": "adidas-originals-firebird-track-pants-in-dark-grey-1-d59312ca20",
+    "embedding_id": "c596723d3ccbedafbac9b9b85317a366d1c2380c"
+  },
+  {
+    "faiss_row": 735,
+    "item_id": "jj-rebel-loose-jogger-co-ord-in-navy-view-2-6266b67a86",
+    "embedding_id": "cc781feb0e0c8fcc569b97d4a12f387272ebf000"
+  },
+  {
+    "faiss_row": 736,
+    "item_id": "asos-design-tapered-jeans-in-black-wash-with-stret-1-da2cd2b5cd",
+    "embedding_id": "6396c5430e902241d0542ad40f859b22b075e9ab"
+  },
+  {
+    "faiss_row": 737,
+    "item_id": "the-north-face-m-base-camp-slide-iii-in-logo-mania-1-ec25382bca",
+    "embedding_id": "f354ac15d6dc8dc7cfef6cf15779aeeeb1d0cec5"
+  },
+  {
+    "faiss_row": 738,
+    "item_id": "asos-design-slider-in-light-grey-view-2-8fbe71f162",
+    "embedding_id": "21562a4623776449acf6d7f25f613783588bd649"
+  },
+  {
+    "faiss_row": 739,
+    "item_id": "asos-design-slim-rectangle-sunglasses-in-burgundy-1-02d29d9a2a",
+    "embedding_id": "6415ebd8b3541d59989b7f79132f514704dc6045"
+  },
+  {
+    "faiss_row": 740,
+    "item_id": "tommy-jeans-regular-back-print-signature-t-shirt-i-4f962b3f14",
+    "embedding_id": "b9eb7f5888ccba3359610a5aa711e9988e62ce10"
+  },
+  {
+    "faiss_row": 741,
+    "item_id": "nike-club-french-terry-cuffed-joggers-in-black-v-1-7027818129",
+    "embedding_id": "a87a3eb370dd8d9357b03a0680224d747caf2d69"
+  },
+  {
+    "faiss_row": 742,
+    "item_id": "fred-perry-polo-shirt-in-black-view-2-299793386f",
+    "embedding_id": "42722618b5002a14dfb8e0c28eb3731c09aba05e"
+  },
+  {
+    "faiss_row": 743,
+    "item_id": "jack-jones-loose-fit-linen-mix-trouser-in-black-1-74b4cf80e2",
+    "embedding_id": "7727dce34ae6bceb61dfb689e74dbc22f4ddd755"
+  },
+  {
+    "faiss_row": 744,
+    "item_id": "jack-jones-chris-straight-rigid-jeans-in-light-blu-1-74f33b909e",
+    "embedding_id": "8a8e1148c8c81a14b6cb2fe5f39506893c9e8f3b"
+  },
+  {
+    "faiss_row": 745,
+    "item_id": "nike-running-challenger-dri-fit-7-inch-shorts-in-b-edbee69740",
+    "embedding_id": "19defd66346ab23e05267f330dd100f82eed3084"
+  },
+  {
+    "faiss_row": 746,
+    "item_id": "under-armour-sportstyle-tricot-jogger-in-black-v-ba85b85027",
+    "embedding_id": "60e48ab62359330ee3e0e1a4226abf9865c66ae3"
+  },
+  {
+    "faiss_row": 747,
+    "item_id": "nike-club-hoodie-in-black-view-2-6c0f3e8ca9",
+    "embedding_id": "7a1494ebb2cdc658f21fee3cd2be15ec7a04c01a"
+  },
+  {
+    "faiss_row": 748,
+    "item_id": "asos-design-skinny-chinos-in-black-view-2-33b5350766",
+    "embedding_id": "157d825a2df37342fe007d13b5f247ae837dccb5"
+  },
+  {
+    "faiss_row": 749,
+    "item_id": "asos-collective-oversized-super-heavyweight-crew-i-2-11663ade3f",
+    "embedding_id": "1dddc5a4b89f24d639a9b472e8247db1ea1dc4d5"
+  },
+  {
+    "faiss_row": 750,
+    "item_id": "asos-design-essentials-relaxed-jogger-in-black-v-1-048e8777ea",
+    "embedding_id": "d4c98761b70af6e05d784b9b8e04c2513d6a0c3a"
+  },
+  {
+    "faiss_row": 751,
+    "item_id": "nike-football-academy-25-dri-fit-joggers-in-black-1-e1ea4e35e2",
+    "embedding_id": "9def4cbea1568d9b64731663684f2c0d21257c07"
+  },
+  {
+    "faiss_row": 752,
+    "item_id": "asos-design-essentials-relaxed-jogger-in-black-v-d26754067d",
+    "embedding_id": "c066030d1a5c08c9ce9e10fe61f719d4e45a8b25"
+  },
+  {
+    "faiss_row": 753,
+    "item_id": "asos-design-wrap-sunglasses-in-grey-crystal-frame-f65e00c51e",
+    "embedding_id": "bb5aefe04b80fe2e36ca02c9bb9e2817070bcad9"
+  },
+  {
+    "faiss_row": 754,
+    "item_id": "asos-design-slim-rectangle-sunglasses-in-burgundy-9e53923710",
+    "embedding_id": "a13203ec4210cf7f5879287feebe61ec602e5669"
+  },
+  {
+    "faiss_row": 755,
+    "item_id": "jack-jones-square-frame-sunglasses-in-black-view-1-a5283d9395",
+    "embedding_id": "924908965291e9fe31b0dff759089d63e65b667e"
+  },
+  {
+    "faiss_row": 756,
+    "item_id": "asos-design-slim-rectangle-sunglasses-in-black-wit-a3181c76a9",
+    "embedding_id": "292c19e416dae0fa0c6ac1dc6b3aa7b7491a08b5"
+  },
+  {
+    "faiss_row": 757,
+    "item_id": "asos-design-satin-skinny-tie-in-black-view-1-723446250b",
+    "embedding_id": "ff239bebb907a6a45a753755e7bc8f954307bccf"
+  },
+  {
+    "faiss_row": 758,
+    "item_id": "asos-design-slider-sandals-in-stone-view-2-455f08f57c",
+    "embedding_id": "83e26e0f45e59c0846c52e4a901c3a02bb593b00"
+  },
+  {
+    "faiss_row": 759,
+    "item_id": "jj-rebel-5-pack-trainer-socks-in-black-view-1-8baf555e06",
+    "embedding_id": "f1a38cbce28a0f2c6ea907a17ac563374205edb0"
+  },
+  {
+    "faiss_row": 760,
+    "item_id": "seqwl-mamun-thong-flip-flops-in-black-view-2-b380f0a8a5",
+    "embedding_id": "638bd21b853d67adacc36b07f498d3a6327aede7"
+  },
+  {
+    "faiss_row": 761,
+    "item_id": "asos-design-chunky-sliders-in-stone-view-1-487c488d99",
+    "embedding_id": "40cc58550bbaa99bb7cb3f0d7adfe5ad4eeb01c9"
+  },
+  {
+    "faiss_row": 762,
+    "item_id": "asos-design-leather-strap-sandals-in-black-view-1cc4fa8432",
+    "embedding_id": "cc214ca953f33e73d616fce146d46ca3c15378fa"
+  },
+  {
+    "faiss_row": 763,
+    "item_id": "ps-paul-smith-zebra-logo-sliders-in-black-view-1-0747fd78fd",
+    "embedding_id": "27e2003d5ac9cb98f421bbd5edcb370765106a75"
+  },
+  {
+    "faiss_row": 764,
+    "item_id": "asos-design-slider-sandals-in-black-view-2-ce1e26da7d",
+    "embedding_id": "fda89f8e302b00a7473d2c8df759f18bb5a57ff5"
+  },
+  {
+    "faiss_row": 765,
+    "item_id": "kingsley-ryan-dainty-band-ring-in-sterling-silver-2d28c2c067",
+    "embedding_id": "a25361edb96655f6aa95d1cfff3a8b680573bf6d"
+  },
+  {
+    "faiss_row": 766,
+    "item_id": "pullbear-heavy-weight-joggers-in-black-view-2-c93008398d",
+    "embedding_id": "769f98a0f7ef34887862db571bb70f2f79c83bc3"
+  },
+  {
+    "faiss_row": 767,
+    "item_id": "puma-speedcat-og-trainers-in-black-view-1-e352db7245",
+    "embedding_id": "91391c05fa76d0a92c5dc7b0a810c6bdbdf54081"
+  },
+  {
+    "faiss_row": 768,
+    "item_id": "asos-design-baggy-jeans-in-washed-black-view-2-1-2b56263a07",
+    "embedding_id": "4602e2db30c3b9ed8fe2df96f331def3e5420f60"
+  },
+  {
+    "faiss_row": 769,
+    "item_id": "jj-rebel-5-pack-trainer-socks-in-black-view-2-6c0cc8c658",
+    "embedding_id": "504a1f84f42a098c49140737a945aab2f4cff92f"
+  },
+  {
+    "faiss_row": 770,
+    "item_id": "4505-icon-3-inch-quick-dry-running-shorts-with-bac-1-59e7b25f70",
+    "embedding_id": "73d3fcd5bc2814d9d3fa775cdfeaa4c0823fcbb4"
+  },
+  {
+    "faiss_row": 771,
+    "item_id": "adidas-sportswear-adilette-aqua-sliders-in-orange-1abe5cf976",
+    "embedding_id": "10e6546e38207508be2c1f7d0af0f3a31a6a65c0"
+  },
+  {
+    "faiss_row": 772,
+    "item_id": "collusion-charcoal-grey-cuffed-jogger-view-1-62b5f36a7f",
+    "embedding_id": "8434492aa4d68d9391484ab6c2bb7288e95c86de"
+  },
+  {
+    "faiss_row": 773,
+    "item_id": "adidas-sportswear-adilette-aqua-sliders-in-orange-1-bfe594bc13",
+    "embedding_id": "b17e0bd5d69b482c866676784b51fc0528525bf9"
+  },
+  {
+    "faiss_row": 774,
+    "item_id": "only-sons-cargo-short-in-black-view-1-f52e6512ed",
+    "embedding_id": "fef428c2256ae7f354cae495245bb589abc62914"
+  },
+  {
+    "faiss_row": 775,
+    "item_id": "adidas-training-adilette-aqua-slides-in-black-vi-2-3fe3f1f211",
+    "embedding_id": "b6d260dcf8bd2ec125b70d6e1d0274851567ccdc"
+  },
+  {
+    "faiss_row": 776,
+    "item_id": "bershka-super-baggy-jeans-in-black-view-1-e154473610",
+    "embedding_id": "f4a7d3f9fd74608e4b4032baeffe9c932ae8977f"
+  },
+  {
+    "faiss_row": 777,
+    "item_id": "adidas-originals-adilette-sliders-in-black-view-1-f8fdee6bc5",
+    "embedding_id": "913e4ec95819c15f8c84923651de3e3e13a94fcb"
+  },
+  {
+    "faiss_row": 778,
+    "item_id": "faded-store-gothic-skull-beanie-in-dark-grey-ce37f807b7",
+    "embedding_id": "51751458c6b215fc6b823e2709970936d4a64486"
+  },
+  {
+    "faiss_row": 779,
+    "item_id": "topman-heavyweight-straight-leg-jogger-in-charcoal-7a74ee16ea",
+    "embedding_id": "03fd5222a4ee46cebcdd353b6947100b764dcdc5"
+  },
+  {
+    "faiss_row": 780,
+    "item_id": "topman-rigid-barrel-jean-in-light-wash-view-1-bb2bcea1e1",
+    "embedding_id": "2973c40fc4f1b51cac1f8490c3f408cf03c7671b"
+  },
+  {
+    "faiss_row": 781,
+    "item_id": "asos-design-slim-rectangle-sunglasses-in-black-wit-1-7272344161",
+    "embedding_id": "d52da8975f80b43b05618713749c249301fc5e5c"
+  },
+  {
+    "faiss_row": 782,
+    "item_id": "collusion-grey-marl-cuffed-jogger-view-1-3f73583347",
+    "embedding_id": "8d12adba7de60187b3eae883f56b314663e6b2de"
+  },
+  {
+    "faiss_row": 783,
+    "item_id": "topman-rigid-barrel-jean-in-light-brown-view-1-c4699e7329",
+    "embedding_id": "a728ea6ddb0e9422ec9536d5deab6b83a392457c"
+  },
+  {
+    "faiss_row": 784,
+    "item_id": "asos-design-slim-fit-chino-shorts-in-mid-length-in-1-c2c0663ea0",
+    "embedding_id": "d532c86f061829746238a064159084760aaa0434"
+  },
+  {
+    "faiss_row": 785,
+    "item_id": "adpt-wide-fit-cut-off-denim-shorts-in-light-blue-1-10475eec7f",
+    "embedding_id": "a9647fcd085a69fa5e771f51998abe6fe6a06b4c"
+  },
+  {
+    "faiss_row": 786,
+    "item_id": "asos-design-muscle-fit-t-shirt-with-henley-neck-in-1-8a2ca65f89",
+    "embedding_id": "79d372d499646028b1f1f37490f1828da2239383"
+  },
+  {
+    "faiss_row": 787,
+    "item_id": "asos-design-skinny-chino-short-in-short-length-in-d8eae242c6",
+    "embedding_id": "56cd35e02b30f3adbba0a7a6ec7823ce53c5b3be"
+  },
+  {
+    "faiss_row": 788,
+    "item_id": "abercrombie-fitch-3-pack-icon-logo-henley-collar-t-1-e399f29a0a",
+    "embedding_id": "6ee6120717b33950ec54f315bd6ffe0c25de6e9a"
+  },
+  {
+    "faiss_row": 789,
+    "item_id": "jack-jones-glenn-slim-leg-jeans-in-light-wash-deni-9b980a7d1a",
+    "embedding_id": "a606f26a238e9e6f40e3420dcd190e8002026ddb"
+  },
+  {
+    "faiss_row": 790,
+    "item_id": "jack-jones-3-pack-tennis-sock-with-palm-blossom-wa-1-0d15d0ac31",
+    "embedding_id": "38bb47a4c3053c58552108cbd1908046ae6a40da"
+  },
+  {
+    "faiss_row": 791,
+    "item_id": "topman-rigid-barrel-jean-in-white-view-1-e5d9052c5d",
+    "embedding_id": "336900e2843adc057723d71a2d01fc867945f1e9"
+  },
+  {
+    "faiss_row": 792,
+    "item_id": "polo-ralph-lauren-icon-logo-slim-lounge-shorts-in-226e0f2ff5",
+    "embedding_id": "a64d0b03defcb7d78079744bfa3ad15f34484879"
+  },
+  {
+    "faiss_row": 793,
+    "item_id": "jj-rebel-5-pack-trainer-socks-in-white-view-2-4a2faa2d75",
+    "embedding_id": "7079e9914dba63f445bf637df3b0120edeb9bcd3"
+  },
+  {
+    "faiss_row": 794,
+    "item_id": "asos-design-baseball-cap-in-washed-navy-view-1-05418fe2f3",
+    "embedding_id": "7232cc1bbefe3f52fe9db7fbd1bb5f2b977a6e29"
+  },
+  {
+    "faiss_row": 795,
+    "item_id": "asos-design-premium-heavyweight-extreme-oversized-2-3c618dbf82",
+    "embedding_id": "8889515415010b8295c9a0bf8317e4939c1a111d"
+  },
+  {
+    "faiss_row": 796,
+    "item_id": "asos-design-smart-wide-leg-trouser-with-elasticate-1-2645a81a20",
+    "embedding_id": "296b74ef6b206b30be45305548a6cade74b5fe11"
+  },
+  {
+    "faiss_row": 797,
+    "item_id": "asos-design-mule-slippers-in-grey-marl-view-2-e1906e9f19",
+    "embedding_id": "f6e92575732bddc054e1684977253d6b089da94d"
+  },
+  {
+    "faiss_row": 798,
+    "item_id": "adpt-wide-fit-cut-off-denim-shorts-in-light-blue-badc8681aa",
+    "embedding_id": "a3b39784b44c50b04b0489215826fabda95251bd"
+  },
+  {
+    "faiss_row": 799,
+    "item_id": "adidas-originals-adilette-sliders-in-black-view-f640751a84",
+    "embedding_id": "13a3caef8157cfa960925a028aa8094f1197406a"
+  },
+  {
+    "faiss_row": 800,
+    "item_id": "french-connection-2-pack-cotton-long-sleeve-polo-s-1-159892c632",
+    "embedding_id": "99c888b2dd858c5df2e7b6cabfa4a2c016122cc4"
+  },
+  {
+    "faiss_row": 801,
+    "item_id": "south-beach-linen-blend-beach-shorts-in-black-vi-1-96550f6ba8",
+    "embedding_id": "c5eba1e5f3a639e990eb47ba0e4c9c4f7bfb9a91"
+  },
+  {
+    "faiss_row": 802,
+    "item_id": "only-sons-cargo-short-in-grey-view-1-4203427557",
+    "embedding_id": "61ee1cde737b743cfa3890822d5b4252c6c40943"
+  },
+  {
+    "faiss_row": 803,
+    "item_id": "only-sons-linen-mix-tie-waist-shorts-in-beige-vi-1-544d1a8320",
+    "embedding_id": "0436f0c64fd911d5fecdf6901a99f74aa0c66a3d"
+  },
+  {
+    "faiss_row": 804,
+    "item_id": "polo-ralph-lauren-bear-graphic-sleep-trouser-in-gr-00dd5b2137",
+    "embedding_id": "18d85c1703561da04164788550b60f66dfaa3df8"
+  },
+  {
+    "faiss_row": 805,
+    "item_id": "nike-training-totality-dri-fit-tapered-joggers-in-ca6e981153",
+    "embedding_id": "719ac210e3a27227b91217621b32ca2785c1b4b1"
+  },
+  {
+    "faiss_row": 806,
+    "item_id": "jack-jones-alex-baggy-fit-rigid-jeans-in-black-v-37cc55a3e5",
+    "embedding_id": "bd72c868c3c2ab4c6380173d15f8ea7840005205"
+  },
+  {
+    "faiss_row": 807,
+    "item_id": "jack-jones-eddie-loose-jeans-in-washed-black-vie-1-28cc8145f8",
+    "embedding_id": "f23288d55374c3bd97b38a3aba9c807ff36e3d2c"
+  },
+  {
+    "faiss_row": 808,
+    "item_id": "asos-design-baggy-jeans-in-washed-black-view-1-1-717bf170d4",
+    "embedding_id": "9fb0aad01f079dd517584c484582ec3d372226ea"
+  },
+  {
+    "faiss_row": 809,
+    "item_id": "asos-design-tapered-chinos-in-grey-view-1-6d46acd346",
+    "embedding_id": "a6e566fd90d2be5adb59c8855b365c6688a8b0b2"
+  },
+  {
+    "faiss_row": 810,
+    "item_id": "threadbare-quarter-zip-sweatshirt-in-navy-view-2-014d3bf821",
+    "embedding_id": "a3e885f7ab23e6209cccf4e06035b044706d7d16"
+  },
+  {
+    "faiss_row": 811,
+    "item_id": "jack-jones-glenn-slim-leg-jeans-in-light-wash-deni-1-e59bd0015d",
+    "embedding_id": "8fd3cd99ee44b1198667f4e060dcd5e548183391"
+  },
+  {
+    "faiss_row": 812,
+    "item_id": "only-sons-cargo-short-in-grey-view-2-96c6f9d27a",
+    "embedding_id": "ac9f5855e8eb42c6e3f61d5d7e7f3277ca7343d7"
+  },
+  {
+    "faiss_row": 813,
+    "item_id": "asos-design-premium-heavyweight-oversized-hoodie-i-5-6f854ae0a3",
+    "embedding_id": "47210dffa3c234279862359188d1ae2eee1b97cd"
+  },
+  {
+    "faiss_row": 814,
+    "item_id": "asos-design-premium-heavyweight-wide-leg-jogger-in-3-76b28b8bbe",
+    "embedding_id": "637bef8d60f0daeaabc7b970720b4e613623ae79"
+  },
+  {
+    "faiss_row": 815,
+    "item_id": "adidas-performance-italy-originals-shorts-in-night-1-82f1c9fee7",
+    "embedding_id": "71369c75b767b6f46623224a187026199443b37b"
+  },
+  {
+    "faiss_row": 816,
+    "item_id": "topman-heavyweight-straight-leg-jogger-in-charcoal-ca61580b4c",
+    "embedding_id": "cc03e9f77be0b8d4e07777cb411bfeffebee4173"
+  },
+  {
+    "faiss_row": 817,
+    "item_id": "south-beach-linen-blend-beach-shorts-in-black-vi-fb350d9ef4",
+    "embedding_id": "025c64b31ce7f85e51165b324d3f6fab5d0d2f70"
+  },
+  {
+    "faiss_row": 818,
+    "item_id": "adidas-originals-adilette-sliders-in-white-view-621a43e74a",
+    "embedding_id": "ae9894864ce2df370b8d2ff00784f5e7645e6926"
+  },
+  {
+    "faiss_row": 819,
+    "item_id": "threadbare-quarter-zip-sweatshirt-in-navy-view-1-423efcfb40",
+    "embedding_id": "7ebccb92a283e6e3847546c82d754352f9545c2e"
+  },
+  {
+    "faiss_row": 820,
+    "item_id": "asos-design-straight-jeans-in-washed-black-view-f8d149ee81",
+    "embedding_id": "693ce3fd8c24693d4e7437c2f4581f0ae468b51b"
+  },
+  {
+    "faiss_row": 821,
+    "item_id": "cabin-max-20l-metz-underseat-backpack-40x20x25cm-i-1-04d65c0dfa",
+    "embedding_id": "af4acaec8ca4b94563b2f0f99baba8bcc8c3ce80"
+  },
+  {
+    "faiss_row": 822,
+    "item_id": "barbour-sports-polo-in-light-blue-view-2-d6659d44be",
+    "embedding_id": "2c896eec20f2cf642647c68215b22208009b413c"
+  },
+  {
+    "faiss_row": 823,
+    "item_id": "jack-jones-slider-in-black-view-1-306560d22c",
+    "embedding_id": "c6c2da80c6e559229e430ab720123292078c29f5"
+  },
+  {
+    "faiss_row": 824,
+    "item_id": "cabin-max-20l-metz-underseat-backpack-40x20x25cm-i-5b30cdd690",
+    "embedding_id": "93596466ab2b4e21acd41e6cfd7bbb0bf4153b51"
+  },
+  {
+    "faiss_row": 825,
+    "item_id": "adidas-performance-germany-originals-track-top-in-e1862a8daf",
+    "embedding_id": "7647c8866f1fe256187dfb4783bb08f316357e2d"
+  },
+  {
+    "faiss_row": 826,
+    "item_id": "nike-training-form-dri-fit-jacket-in-black-view-78fb1bb35c",
+    "embedding_id": "93800be92d5226c8e2b42205437eb35590eb833c"
+  },
+  {
+    "faiss_row": 827,
+    "item_id": "nike-tech-fleece-reflective-joggers-in-dark-green-34768b1a12",
+    "embedding_id": "d0641c2275aa7430758e3f66625ea5c9b2e15b78"
+  },
+  {
+    "faiss_row": 828,
+    "item_id": "pullbear-heavy-weight-joggers-in-grey-marl-view-1-bb7b1802cb",
+    "embedding_id": "5976b684cabab3b3233579ba4e60a33afbce1728"
+  },
+  {
+    "faiss_row": 829,
+    "item_id": "french-connection-2-pack-cotton-long-sleeve-polo-s-d7566dae00",
+    "embedding_id": "561b7ea59c01a25ffb95795601a2a3b85cbf1e3a"
+  },
+  {
+    "faiss_row": 830,
+    "item_id": "asos-design-tapered-chinos-in-black-view-1-008861df0c",
+    "embedding_id": "8104834dacfee73b151a409407e7b95a9ef8df3f"
+  },
+  {
+    "faiss_row": 831,
+    "item_id": "bershka-baggy-jeans-in-grey-view-2-7f85662795",
+    "embedding_id": "fb9e68714b070c0eb3299001e4c3c5fa1e0664ae"
+  },
+  {
+    "faiss_row": 832,
+    "item_id": "nike-striped-tapered-joggers-in-navy-view-2-a38e2fcd97",
+    "embedding_id": "4192802118a26a5fc84cef2269a1cdcb84ab7fd1"
+  },
+  {
+    "faiss_row": 833,
+    "item_id": "bershka-clogs-with-buckle-detail-in-beig-view-2-6e98a61508",
+    "embedding_id": "145b931873375c38fedeea2fb3c499663e3cbae9"
+  },
+  {
+    "faiss_row": 834,
+    "item_id": "asos-design-heavyweight-tapered-jogger-in-scuba-st-7268c26e5c",
+    "embedding_id": "01b7ae23ed364e74fafa166d4b9f9cf025a60f8c"
+  },
+  {
+    "faiss_row": 835,
+    "item_id": "olend-nico-large-nylon-shoulder-bag-in-chocolate-b-1-6b0b2531a2",
+    "embedding_id": "59062ba9c37ed6d27f03ed6aa7031ea2dadb3d80"
+  },
+  {
+    "faiss_row": 836,
+    "item_id": "asos-design-baggy-jeans-in-light-wash-blue-view-1-a6aaf6f6e2",
+    "embedding_id": "5e71bb56b2d5fd89c80a267b5bf58be32d29efa2"
+  },
+  {
+    "faiss_row": 837,
+    "item_id": "asos-design-straight-fit-jeans-in-grey-view-1-97d900224d",
+    "embedding_id": "800357fcb0f1746ff4aa2cd1f2ebc2e884533b8a"
+  },
+  {
+    "faiss_row": 838,
+    "item_id": "asos-design-panelled-trainers-in-off-white-leather-b882c98a59",
+    "embedding_id": "5afefc5feb319f8c7078369c11b7b22ebec64202"
+  },
+  {
+    "faiss_row": 839,
+    "item_id": "bershka-super-baggy-jeans-in-black-view-2-982fdbcda6",
+    "embedding_id": "5dd54b10cba8050917f5afd8f5e2f3e29b099def"
+  },
+  {
+    "faiss_row": 840,
+    "item_id": "bershka-short-sleeve-t-shirt-in-white-view-2-a3162db2bd",
+    "embedding_id": "c4c03da27e24f9be80be6afd6747c8b68c68c49f"
+  },
+  {
+    "faiss_row": 841,
+    "item_id": "relaxed-fit-cotton-twill-button-up-overshirt-vie-c51ebb765d",
+    "embedding_id": "80e9708169d109779465f182b4357f824dd95403"
+  },
+  {
+    "faiss_row": 842,
+    "item_id": "french-connection-nylon-tech-cuffed-trousers-in-bl-1-40359b66d8",
+    "embedding_id": "8d7535ef8f5b81ca64b76c37e5f537a893e1f31f"
+  },
+  {
+    "faiss_row": 843,
+    "item_id": "hollister-cotton-linen-blend-loose-fit-trousers-in-1-d1a2062537",
+    "embedding_id": "4f8ae7f137f6f7a995ebb5a1414c9b2a623e03fe"
+  },
+  {
+    "faiss_row": 844,
+    "item_id": "asos-design-oversized-textured-check-shirt-in-blue-cc06ee0363",
+    "embedding_id": "95c1b045f3277354d2d95b242cfd22f014f603e5"
+  },
+  {
+    "faiss_row": 845,
+    "item_id": "pullbear-lightweight-hooded-raincoat-in-black-vi-1-3f40d24651",
+    "embedding_id": "d6d230f151cec5ead9060262d650e701df178605"
+  },
+  {
+    "faiss_row": 846,
+    "item_id": "asos-design-smart-straight-leg-trousers-in-black-28e0b7e499",
+    "embedding_id": "6cf67fb48aa6fa08c013cb02437dea238413cf83"
+  },
+  {
+    "faiss_row": 847,
+    "item_id": "asos-design-premium-heavyweight-oversized-jogger-i-50623d69fa",
+    "embedding_id": "a655d1c924629f674cac56d03bd13b1f946d5fcb"
+  },
+  {
+    "faiss_row": 848,
+    "item_id": "adidas-training-adilette-aqua-sliders-in-white-and-1-656f814fb9",
+    "embedding_id": "14f6e87810e402385361327b81abdd87514cf321"
+  },
+  {
+    "faiss_row": 849,
+    "item_id": "bershka-baggy-jeans-in-grey-view-1-ce14f8b520",
+    "embedding_id": "7c00d61a7a5bb5b62c9436cf99b30489565e7977"
+  },
+  {
+    "faiss_row": 850,
+    "item_id": "asos-design-smart-straight-leg-trousers-in-black-1-96cf0c540f",
+    "embedding_id": "6857710c51c39cb9ed09fb43995e972b64a7121b"
+  },
+  {
+    "faiss_row": 851,
+    "item_id": "bershka-basic-fleece-bermuda-shorts-in-black-vie-25c44d37a2",
+    "embedding_id": "0795f8b54260c00511199a5a6d229e22241408f0"
+  },
+  {
+    "faiss_row": 852,
+    "item_id": "adidas-training-adilette-aqua-slides-in-black-vi-3-2f5758dd82",
+    "embedding_id": "018719963351f799a7500a766fe37156abd4e580"
+  },
+  {
+    "faiss_row": 853,
+    "item_id": "bershka-long-sleeve-slim-fit-henley-collar-t-shirt-4694f34464",
+    "embedding_id": "6e97fe1ba0e8a9625356b0fd76640be1c31967e4"
+  },
+  {
+    "faiss_row": 854,
+    "item_id": "bershka-embroidered-barrel-leg-jeans-in-black-vi-1-2d96ab6db5",
+    "embedding_id": "935e71d7560d4d745f0c4e0f3e346b06f1799928"
+  },
+  {
+    "faiss_row": 855,
+    "item_id": "bershka-basic-sleeveless-t-shirt-in-black-view-1-dec55a2e9b",
+    "embedding_id": "e3874efa2d589c83a298d47cb06487d48f1c5822"
+  },
+  {
+    "faiss_row": 856,
+    "item_id": "bershka-oversize-neoprene-effect-bermuda-shorts-in-632698e66b",
+    "embedding_id": "7d27b8fc8998816ad52518d5aca9ad6233dc8683"
+  },
+  {
+    "faiss_row": 857,
+    "item_id": "adidas-training-essentials-t-shirt-in-grey-view-1-d6d11a236c",
+    "embedding_id": "c69920e3452458befed1ad490370c0bbff78ba3e"
+  },
+  {
+    "faiss_row": 858,
+    "item_id": "french-connection-nylon-tech-cuffed-trousers-in-bl-886cf292d4",
+    "embedding_id": "667402291165409645dead71eaf75beab52ac9f9"
+  },
+  {
+    "faiss_row": 859,
+    "item_id": "pullbear-lightweight-hooded-raincoat-in-black-vi-4ae74efe73",
+    "embedding_id": "8eb9e58c5007a87390281f8cb5a533afa99de3f8"
+  },
+  {
+    "faiss_row": 860,
+    "item_id": "bershka-long-sleeve-slim-fit-henley-collar-t-shirt-1-e5766192a8",
+    "embedding_id": "1bb9957b6376e22610902661c8ad06b8f79da5e6"
+  },
+  {
+    "faiss_row": 861,
+    "item_id": "nike-tech-fleece-joggers-in-black-view-2-0ddb076b42",
+    "embedding_id": "fb416ba85ccf6b34ba273b0478820a438b122470"
+  },
+  {
+    "faiss_row": 862,
+    "item_id": "tommy-hilfiger-denton-essential-twill-trousers-in-1-3a829440fe",
+    "embedding_id": "4db8a7597a5872be8003d2459a42a5c6e8f29780"
+  },
+  {
+    "faiss_row": 863,
+    "item_id": "pullbear-heavy-weight-joggers-in-grey-marl-view-e75ab9b169",
+    "embedding_id": "0a061588549c98b70587e3e52aa6324a76fb8056"
+  },
+  {
+    "faiss_row": 864,
+    "item_id": "asos-design-smart-pleated-bermuda-shorts-in-brown-1-425aa2408e",
+    "embedding_id": "e7452f3274392e253eda2cbfb0bf4768e04523c3"
+  },
+  {
+    "faiss_row": 865,
+    "item_id": "bershka-boxy-faux-leather-jacket-in-black-view-1-a934108f94",
+    "embedding_id": "cdf98f11f867f564b538205c95d2c9b416f5015d"
+  },
+  {
+    "faiss_row": 866,
+    "item_id": "bershka-basic-sleeveless-t-shirt-in-black-view-2-0b2713adf6",
+    "embedding_id": "974d12461028a1f73bdbf58fd97149dd03dfbf5f"
+  },
+  {
+    "faiss_row": 867,
+    "item_id": "bershka-wide-leg-trousers-in-black-view-2-bcbffb5f7e",
+    "embedding_id": "a619469553752517ae72a477790355d9af3fcba9"
+  },
+  {
+    "faiss_row": 868,
+    "item_id": "bershka-embroidered-barrel-leg-jeans-in-black-vi-8d1f9be5f5",
+    "embedding_id": "2b40780269806a3b69a5842a8d7e81678b44f5a0"
+  },
+  {
+    "faiss_row": 869,
+    "item_id": "seqwl-mamun-thong-flip-flops-in-black-view-1-ae821cfea1",
+    "embedding_id": "fa4a8d38107f9cf9bfa1c8ffb5aa7677c18c0d93"
+  },
+  {
+    "faiss_row": 870,
+    "item_id": "bershka-technical-hooded-jacket-in-black-view-2-74c97b5093",
+    "embedding_id": "088731bdb74f0a2c53762248e2461d6d46196a6b"
+  },
+  {
+    "faiss_row": 871,
+    "item_id": "bershka-wide-leg-trousers-in-black-view-1-335debc0e7",
+    "embedding_id": "117cd8bf51280f6ba55890ee92c31aab8c219c2a"
+  },
+  {
+    "faiss_row": 872,
+    "item_id": "bershka-oversize-neoprene-effect-bermuda-shorts-in-1-19689322b4",
+    "embedding_id": "fcf16e6765168c12d6f139e5392341b67008af08"
+  },
+  {
+    "faiss_row": 873,
+    "item_id": "adidas-performance-italy-originals-shorts-in-night-a8a982a78d",
+    "embedding_id": "0de9cadd70710567ff86787f09e856b3d829cf7f"
+  },
+  {
+    "faiss_row": 874,
+    "item_id": "bershka-boxy-faux-leather-jacket-in-black-view-2-0fd337f660",
+    "embedding_id": "02140d8a16a06ae5f386cb6df9accdd8b90b55bf"
+  },
+  {
+    "faiss_row": 875,
+    "item_id": "relaxed-fit-cotton-twill-button-up-overshirt-vie-1-ab81d83b67",
+    "embedding_id": "e94d88558bb8993c095904ba9f70a780d344f7dc"
+  },
+  {
+    "faiss_row": 876,
+    "item_id": "bershka-basic-fleece-bermuda-shorts-in-black-vie-e941ee64ae",
+    "embedding_id": "9c35cac5e57ad930f49355d977b33b0a37e9dfab"
+  },
+  {
+    "faiss_row": 877,
+    "item_id": "bershka-technical-hooded-jacket-in-black-view-1-846f1663c3",
+    "embedding_id": "74061e75b6369afa433f556c1e797878475b9e82"
+  },
+  {
+    "faiss_row": 878,
+    "item_id": "adidas-performance-germany-originals-track-top-in-1-445d2b27fe",
+    "embedding_id": "0de379be12f944f2c76a7d904efafb4602aa75fc"
+  },
+  {
+    "faiss_row": 879,
+    "item_id": "bershka-short-sleeve-t-shirt-in-white-view-1-18cb4123a8",
+    "embedding_id": "703ee9d9d29b5b78c1adbf53651a74579445c41c"
+  },
+  {
+    "faiss_row": 880,
+    "item_id": "kingsley-ryan-4-point-star-stud-earrings-in-sterli-714927827f",
+    "embedding_id": "3e67cf10737b26281b25bfb3f8ea5a4e72fd67cf"
+  },
+  {
+    "faiss_row": 881,
+    "item_id": "adidas-training-adilette-aqua-sliders-in-white-and-0a69674ef1",
+    "embedding_id": "3c21b965c009af3b4cf821102735e47aae447621"
+  },
+  {
+    "faiss_row": 882,
+    "item_id": "hollister-cotton-linen-blend-loose-fit-trousers-in-3aa9076397",
+    "embedding_id": "daa03a46576d7d4e833ff7c9ae0e4966428ea350"
+  },
+  {
+    "faiss_row": 883,
+    "item_id": "pullbear-heavy-weight-joggers-in-black-view-1-5c6b77c57d",
+    "embedding_id": "774b14f23aecee709e3d562ec48b29722ed426e9"
+  },
+  {
+    "faiss_row": 884,
+    "item_id": "kingsley-ryan-dainty-band-ring-in-sterling-silver-1-b90b95c3fe",
+    "embedding_id": "9d6e30a9a74f6e207ba78c832d42f5e1ad2816f4"
+  },
+  {
+    "faiss_row": 885,
+    "item_id": "michael-kors-mens-blake-three-hand-date-black-stai-93340b256c",
+    "embedding_id": "0b48fb503b21707c9490b8df77663f4eab099c56"
+  },
+  {
+    "faiss_row": 886,
+    "item_id": "skagen-mens-mellem-three-hand-black-stainless-stee-1-322108aec3",
+    "embedding_id": "9f81c042bb029fd8ea875b86083c2d76995919f5"
+  },
+  {
+    "faiss_row": 887,
+    "item_id": "asos-design-loose-straight-jeans-in-black-view-2-0adb6f4dd3",
+    "embedding_id": "ca57488d0a7288c056bd49a643eb16ab98c5dfcc"
+  },
+  {
+    "faiss_row": 888,
+    "item_id": "bershka-clogs-with-buckle-detail-in-beig-view-1-3704e09c18",
+    "embedding_id": "a230fb7755e687d02f6af00e6a6663ee3f797c4f"
+  },
+  {
+    "faiss_row": 889,
+    "item_id": "skagen-mens-mellem-three-hand-black-stainless-stee-1509c8cf50",
+    "embedding_id": "685539bd2f60f6e599a2792239a76a95bbf6d2cd"
+  },
+  {
+    "faiss_row": 890,
+    "item_id": "michael-kors-mens-blake-three-hand-date-black-stai-1-27ad9c2439",
+    "embedding_id": "ac10bde161b2225272a3c42907c960898b4223ae"
+  },
+  {
+    "faiss_row": 891,
+    "item_id": "kingsley-ryan-4-point-star-stud-earrings-in-sterli-1-9d7eaffd0b",
+    "embedding_id": "5b606eba372e13797f8f349c043001c1f46d0ded"
+  },
+  {
+    "faiss_row": 892,
+    "item_id": "kingsley-ryan-crystal-pack-of-2-stud-earrings-in-s-ec54dd00b1",
+    "embedding_id": "8e10e7c9594f320b092d42d7b2b71fd9091d75a4"
+  },
+  {
+    "faiss_row": 893,
+    "item_id": "image-320x365-73-43938ba966",
+    "embedding_id": "c36bb161ef2df1d67c3795bc1ca7e83f8c13cd0f"
+  },
+  {
+    "faiss_row": 894,
+    "item_id": "image-320x365-75-83466d711d",
+    "embedding_id": "8a1cdcc5dba7a4600d4dcf0af21ced3300443a1a"
+  },
+  {
+    "faiss_row": 895,
+    "item_id": "image-320x365-74-b4c29cbdca",
+    "embedding_id": "b2679a0f93939c91f23168e1d1be6572beac233d"
+  },
+  {
+    "faiss_row": 896,
+    "item_id": "company-logo-675319b82e",
+    "embedding_id": "7e88b2e4fc6a3e14bd68fd70156de82c7123d59e"
+  },
+  {
+    "faiss_row": 897,
+    "item_id": "australia-489876b2e1",
+    "embedding_id": "1e48e19ff3f70e4c1bc735abdb7ae6a4536e2a06"
+  },
+  {
+    "faiss_row": 898,
+    "item_id": "spain-d9b5bced57",
+    "embedding_id": "b396d7b5e2917262d37fa9990a1ad34746c70f9a"
+  },
+  {
+    "faiss_row": 899,
+    "item_id": "united-kingdom-d2c8bd8e4c",
+    "embedding_id": "7a3f2019d28bb20b316b74ae25b2a03e0c057696"
+  },
+  {
+    "faiss_row": 900,
+    "item_id": "united-states-6edeb11130",
+    "embedding_id": "b5eaa45acbca2fc422e24cfb938db46fb16aa79c"
+  },
+  {
+    "faiss_row": 901,
+    "item_id": "netherlands-1d02d0bf9c",
+    "embedding_id": "bd17a4da2e9907b165e2932af7bc028c20b9fcbd"
+  },
+  {
+    "faiss_row": 902,
+    "item_id": "italy-8dd941f521",
+    "embedding_id": "389bdaa461c24d47bf254b14d0e61ccd992d5bb0"
+  },
+  {
+    "faiss_row": 903,
+    "item_id": "france-5ab9882a03",
+    "embedding_id": "b3e61ec7a4646a2e8b605222fb7eb77c70bd72c5"
+  },
+  {
+    "faiss_row": 904,
+    "item_id": "poland-0f32f40efc",
+    "embedding_id": "02df80126987574b56f9db9b816a0b8cfbdb2b2c"
+  },
+  {
+    "faiss_row": 905,
+    "item_id": "sweden-3478879c96",
+    "embedding_id": "281227e9b0b797151aff1b941e9fea8db17394b6"
+  },
+  {
+    "faiss_row": 906,
+    "item_id": "denmark-bbb004e4cc",
+    "embedding_id": "52f770217cab195797b63a5cc2e9a753287de553"
+  },
+  {
+    "faiss_row": 907,
+    "item_id": "germany-f297bcdb85",
+    "embedding_id": "fe966e9ee2f6ba6ab43084923f45f16de3fc40dd"
+  },
+  {
+    "faiss_row": 908,
+    "item_id": "mastercard-bcf99a03fa",
+    "embedding_id": "457de990a0e472663e03bfa3187711767eb3bd14"
+  },
+  {
+    "faiss_row": 909,
+    "item_id": "maestro-189f944b9d",
+    "embedding_id": "487976ff53b6360dcd48550f920ad8dea838495a"
+  },
+  {
+    "faiss_row": 910,
+    "item_id": "visa-electron-fc64c649bb",
+    "embedding_id": "6ea391723221b65231338793e3c669af62cdbbe8"
+  },
+  {
+    "faiss_row": 911,
+    "item_id": "american-express-92f9fc58de",
+    "embedding_id": "122f788b371fd610c9228910ad4a58f042fbe914"
+  },
+  {
+    "faiss_row": 912,
+    "item_id": "klarna-1d334a156b",
+    "embedding_id": "3834b2082c50be81399feff46c19aedf69c28279"
+  },
+  {
+    "faiss_row": 913,
+    "item_id": "paypal-036fdf4e63",
+    "embedding_id": "a8ced4b7012687cbef09adbce7813bbf12d2665e"
+  },
+  {
+    "faiss_row": 914,
+    "item_id": "visa-d88244c7bc",
+    "embedding_id": "3366341dc7ca1e36da1868636948059091fcbb8e"
+  },
+  {
+    "faiss_row": 915,
+    "item_id": "apple-pay-b07d094a6c",
+    "embedding_id": "d56b493bd35a546a8c02e0976df7745828fed910"
+  },
+  {
+    "faiss_row": 916,
+    "item_id": "clearpay-e3c0cb7906",
+    "embedding_id": "137bae7d519858cf2859319b9b398b02c86383ed"
+  }
+]

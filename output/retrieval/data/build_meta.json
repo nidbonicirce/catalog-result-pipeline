@@ -1,0 +1,10 @@
+{
+  "catalog_records": 917,
+  "invalid_records": 0,
+  "embedded": 917,
+  "embedding_failed": 0,
+  "sqlite_upserted": 917,
+  "index_rows": 917,
+  "index_dim": 1280,
+  "embedding_model": "torchvision/efficientnet_b0"
+}

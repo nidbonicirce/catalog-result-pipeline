@@ -7,9 +7,22 @@ __pycache__/
 .ruff_cache/
 
 output/
+!output/
+!output/data/
+!output/data/manifests/
+!output/data/manifests/catalog_clean.jsonl
+!output/retrieval/
+!output/retrieval/data/
+!output/retrieval/data/catalog_retrieval.sqlite3
+!output/retrieval/data/catalog.faiss
+!output/retrieval/data/id_map.json
+!output/retrieval/data/build_meta.json
 
 dist/
 build/
 
 .DS_Store
 Thumbs.db
+
+!data/reference_images/
+!data/reference_images/**
