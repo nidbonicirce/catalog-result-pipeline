@@ -1,0 +1,23 @@
+[
+  {
+    "id": "taste_set_01",
+    "selectedImages": ["0001.jpg", "0002.jpg", "0003.jpg", "0004.jpg", "0005.jpg"],
+    "topK": 20,
+    "budget": 400,
+    "currency": "USD"
+  },
+  {
+    "id": "taste_set_02",
+    "selectedImages": ["0010.jpg", "0011.jpg", "0012.jpg", "0013.jpg", "0014.jpg"],
+    "topK": 20,
+    "budget": 400,
+    "currency": "USD"
+  },
+  {
+    "id": "taste_set_03",
+    "selectedImages": ["0020.jpg", "0021.jpg", "0022.jpg", "0023.jpg", "0024.jpg"],
+    "topK": 20,
+    "budget": 400,
+    "currency": "USD"
+  }
+]

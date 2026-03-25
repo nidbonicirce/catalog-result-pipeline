@@ -1,0 +1,50 @@
+{
+  "caseId": "taste_set_01",
+  "labels": [
+    {
+      "itemId": "replace_me",
+      "label": "relevant",
+      "wearable": true,
+      "versatile": true,
+      "can_fit_capsule": true,
+      "budget_appropriate": true,
+      "note": "Strong fit for the taste set"
+    },
+    {
+      "itemId": "replace_me_2",
+      "label": "borderline",
+      "wearable": true,
+      "versatile": false,
+      "can_fit_capsule": false,
+      "budget_appropriate": true,
+      "note": "Visually close but less practical"
+    },
+    {
+      "itemId": "replace_me_3",
+      "label": "not_relevant",
+      "wearable": false,
+      "versatile": false,
+      "can_fit_capsule": false,
+      "budget_appropriate": false,
+      "note": "Should not be in the pool"
+    }
+  ],
+  "pairLabels": [
+    {
+      "itemAId": "replace_me",
+      "itemBId": "replace_me_2",
+      "compatible": true,
+      "borderline": false,
+      "incompatible": false,
+      "note": "Good core pair for a compact wardrobe"
+    },
+    {
+      "itemAId": "replace_me",
+      "itemBId": "replace_me_3",
+      "compatible": false,
+      "borderline": true,
+      "incompatible": false,
+      "note": "Visually close, but weak practical pairing"
+    }
+  ]
+}

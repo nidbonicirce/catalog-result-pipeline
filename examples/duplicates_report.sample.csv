@@ -1,0 +1,2 @@
+duplicate_type,master_item_id,duplicate_item_id,master_path,duplicate_path,moved_to,sha1,phash,phash_distance
+exact,sample-item-001,sample-item-002,D:\Project\catalog_result\a.jpg,D:\Project\catalog_result\b.jpg,D:\Project\catalog_result_pipeline\output\duplicates\exact\b.jpg,abc123,ff00aa11,0
